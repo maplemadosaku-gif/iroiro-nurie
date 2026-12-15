@@ -94,8 +94,6 @@ tap_text "ほし"
 tap_text "きめる"
 sleep 2
 shot editor_bg
-adb shell input keyevent 4
-sleep 2
 tap_text "できた"
 sleep 2
 shot dlg_done
