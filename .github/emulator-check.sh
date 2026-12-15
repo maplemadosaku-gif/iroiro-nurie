@@ -77,3 +77,57 @@ shot imported_editor2
 adb logcat -d -b crash > crash.txt || true
 adb logcat -d AndroidRuntime:E ActivityManager:I nurie:I '*:S' > runtime.txt || true
 grep -E 'SELFTEST' runtime.txt > selftest.txt || true
+
+# ---- ここから: ふつうに使ったときの流れ（背景・できた・ギャラリー・保護者）----
+adb shell am force-stop $PKG
+adb shell am start -W -n $ACT
+sleep 3
+tap_text "どうぶつ"
+tap_text "ぱおーん ぞう"
+sleep 2
+adb shell input tap 540 1100
+sleep 1
+tap_text "はいけい"
+sleep 1
+shot dlg_background
+tap_text "ほし"
+tap_text "きめる"
+sleep 2
+shot editor_bg
+adb shell input keyevent 4
+sleep 2
+tap_text "できた"
+sleep 2
+shot dlg_done
+tap_text "ギャラリーへ"
+sleep 3
+shot gallery
+adb shell input tap 300 520
+sleep 3
+shot gallery_dialog
+adb shell input keyevent 4
+sleep 1
+adb shell input keyevent 4
+sleep 2
+shot back_home
+tap_text "保護者の方へ"
+sleep 2
+shot gate
+adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+adb pull /sdcard/ui.xml ui.xml >/dev/null 2>&1
+ANS=$(python3 - <<'PY'
+import re
+x=open('ui.xml',encoding='utf-8').read()
+m=re.search(r'(\d+) \+ (\d+) = \?',x)
+print(int(m.group(1))+int(m.group(2)) if m else '')
+PY
+)
+echo "gate answer $ANS" >> taps.txt
+[ -n "$ANS" ] && tap_text "$ANS"
+sleep 2
+shot settings
+tap_text "途中の絵と完成作品"
+sleep 1
+shot dlg_clear
+adb logcat -d -b crash > crash.txt || true
+adb logcat -d AndroidRuntime:E ActivityManager:I nurie:I '*:S' > runtime.txt || true
