@@ -1,0 +1,5 @@
+12-15 09:20:16.482  4667  4727 I nurie   : SELFTEST decode=57ms convert=5200ms render=390ms regions=56 svgKB=227
+12-15 09:20:37.683  5123  5159 I nurie   : SELFTEST decode=38ms convert=2964ms render=119ms regions=14 svgKB=41
+12-15 09:21:01.886  5736  5769 I nurie   : SELFTEST decode=68ms convert=3823ms render=167ms regions=27 svgKB=148
+12-15 09:21:22.511  6288  6312 I nurie   : SELFTEST decode=22ms convert=2129ms render=359ms regions=190 svgKB=275
+12-15 09:21:45.573  6374  6417 I nurie   : SELFTEST decode=19ms convert=3011ms render=188ms regions=54 svgKB=128

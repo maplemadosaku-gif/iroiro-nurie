@@ -1,0 +1,335 @@
+--------- beginning of system
+12-15 09:19:34.952   520  2259 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10125. pid: 2224
+12-15 09:19:35.283   520  2374 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10086. pid: 2045
+12-15 09:19:35.302   520  1938 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1000. pid: 2314
+12-15 09:19:35.410   520   549 W ActivityManager: Slow operation: 51ms so far, now at startProcess: returned from zygote!
+12-15 09:19:35.434   520   549 W ActivityManager: Slow operation: 83ms so far, now at startProcess: done updating battery stats
+12-15 09:19:35.434   520   549 W ActivityManager: Slow operation: 83ms so far, now at startProcess: building log message
+12-15 09:19:35.434   520   549 I ActivityManager: Start proc 2537:jp.iroiro.nurie2/u0a192 for next-top-activity {jp.iroiro.nurie2/jp.iroiro.nurie.MainActivity}
+12-15 09:19:35.434   520   549 W ActivityManager: Slow operation: 83ms so far, now at startProcess: starting to update pids map
+12-15 09:19:35.507   520   549 W ActivityManager: Slow operation: 156ms so far, now at startProcess: done updating pids map
+12-15 09:19:35.700   520  2255 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 2537
+12-15 09:19:35.796   520  2258 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10119; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<9df66be android.intent.action.LOCKED_BOOT_COMPLETED/u0,reasonCode:LOCKED_BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-15 09:19:36.391   520   549 I ActivityManager: Start proc 2615:com.android.imsserviceentitlement/u0a117 for broadcast {com.android.imsserviceentitlement/com.android.imsserviceentitlement.ImsEntitlementReceiver}
+12-15 09:19:36.553   520   549 W ActivityManager: Slow operation: 148ms so far, now at startProcess: returned from zygote!
+12-15 09:19:36.680   520   549 W ActivityManager: Slow operation: 274ms so far, now at startProcess: done updating battery stats
+12-15 09:19:36.680   520   549 W ActivityManager: Slow operation: 274ms so far, now at startProcess: building log message
+12-15 09:19:36.680   520   549 I ActivityManager: Start proc 2634:com.android.chrome/u0a150 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-15 09:19:36.680   520   549 W ActivityManager: Slow operation: 274ms so far, now at startProcess: starting to update pids map
+12-15 09:19:36.681   520   549 W ActivityManager: Slow operation: 276ms so far, now at startProcess: done updating pids map
+--------- beginning of main
+12-15 09:19:36.706   520   538 I ActivityManager: Broadcast completed: result=0
+12-15 09:19:37.000   520   949 W ActivityManager: Slow operation: 55ms so far, now at finishAttachApplicationInner: after dispatching broadcasts
+12-15 09:19:37.547   520  1938 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10131. pid: 1767
+12-15 09:19:37.780   520   535 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10155. pid: 1754
+12-15 09:19:37.844   520  2258 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10117. pid: 2615
+12-15 09:19:38.086   520  1938 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10150. pid: 2634
+12-15 09:19:38.113   520   549 I ActivityManager: Start proc 2763:com.google.android.dialer/u0a128 for broadcast {com.google.android.dialer/com.android.dialer.theme.base.ThemeSettingReceiver}
+12-15 09:19:38.785   520   548 I ActivityManager: com.google.android.packageinstaller is exempt from freezer
+12-15 09:19:38.809   520   549 I ActivityManager: Start proc 2867:com.google.android.packageinstaller/u0a94 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver}
+12-15 09:19:39.152   520  2513 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10128. pid: 2763
+12-15 09:19:39.710   520  2259 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10094. pid: 2867
+12-15 09:19:39.710   520   549 I ActivityManager: Start proc 2955:com.android.externalstorage/u0a84 for broadcast {com.android.externalstorage/com.android.externalstorage.MountReceiver}
+12-15 09:19:39.710   520   549 W ActivityManager: Slow operation: 118ms so far, now at startProcess: starting to update pids map
+12-15 09:19:39.710   520   549 W ActivityManager: Slow operation: 119ms so far, now at startProcess: done updating pids map
+12-15 09:19:40.089   520   549 I ActivityManager: Start proc 2991:com.google.android.documentsui/u0a98 for broadcast {com.google.android.documentsui/com.android.documentsui.PreBootReceiver}
+12-15 09:19:40.108   520   549 I ActivityManager: Start proc 3003:com.google.android.gms.unstable/u0a132 for service {com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}
+12-15 09:19:40.113   520   596 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10144; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-15 09:19:40.123   520  1938 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-15 09:19:40.190   520   549 I ActivityManager: Start proc 3019:com.google.android.tts/u0a148 for service {com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}
+12-15 09:19:40.215   520  2849 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10084. pid: 2955
+12-15 09:19:40.463   520  2849 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10098. pid: 2991
+12-15 09:19:40.737   520  2260 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10142. pid: 2381
+12-15 09:19:41.025   520   596 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10148. pid: 3019
+12-15 09:19:41.253   520   538 I ActivityManager: Posting BOOT_COMPLETED user #0
+12-15 09:19:41.886   520   549 I ActivityManager: Start proc 3175:com.android.traceur/u0a116 for broadcast {com.android.traceur/com.android.traceur.Receiver}
+12-15 09:19:42.140   520  2112 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 3003
+12-15 09:19:42.636   520   549 W ActivityManager: Slow operation: 205ms so far, now at startProcess: done updating battery stats
+12-15 09:19:42.637   520   549 W ActivityManager: Slow operation: 206ms so far, now at startProcess: building log message
+12-15 09:19:42.644   520   549 I ActivityManager: Start proc 3210:com.google.android.apps.wallpaper/u0a161 for content provider {com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.provider.RecentWallpapersProvider}
+12-15 09:19:42.644   520   549 W ActivityManager: Slow operation: 212ms so far, now at startProcess: starting to update pids map
+12-15 09:19:42.644   520   549 W ActivityManager: Slow operation: 212ms so far, now at startProcess: done updating pids map
+12-15 09:19:42.671   520  2375 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10116. pid: 3175
+12-15 09:19:43.205   520   549 W ActivityManager: Slow operation: 79ms so far, now at startProcess: returned from zygote!
+12-15 09:19:43.265   520   549 W ActivityManager: Slow operation: 139ms so far, now at startProcess: done updating battery stats
+12-15 09:19:43.265   520   549 W ActivityManager: Slow operation: 139ms so far, now at startProcess: building log message
+12-15 09:19:43.265   520   549 I ActivityManager: Start proc 3268:com.google.android.onetimeinitializer/u0a126 for broadcast {com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}
+12-15 09:19:43.265   520   549 W ActivityManager: Slow operation: 139ms so far, now at startProcess: starting to update pids map
+12-15 09:19:43.265   520   549 W ActivityManager: Slow operation: 139ms so far, now at startProcess: done updating pids map
+12-15 09:19:43.547   520  2729 W ActivityManager: Slow operation: 85ms so far, now at attachApplicationLocked: before bindApplication
+12-15 09:19:43.547   520  2729 W ActivityManager: Slow operation: 86ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-15 09:19:43.576   520  1749 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10161. pid: 3210
+12-15 09:19:43.612   520  2729 W ActivityManager: Slow operation: 150ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-15 09:19:43.612   520  2729 W ActivityManager: Slow operation: 150ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-15 09:19:43.945   520  1749 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10126. pid: 3268
+12-15 09:19:44.410   520   549 W ActivityManager: Slow operation: 230ms so far, now at startProcess: returned from zygote!
+12-15 09:19:44.412   520   549 W ActivityManager: Slow operation: 233ms so far, now at startProcess: done updating battery stats
+12-15 09:19:44.412   520   549 W ActivityManager: Slow operation: 233ms so far, now at startProcess: building log message
+12-15 09:19:44.412   520   549 I ActivityManager: Start proc 3368:com.android.camera2/u0a146 for broadcast {com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}
+12-15 09:19:44.412   520   549 W ActivityManager: Slow operation: 233ms so far, now at startProcess: starting to update pids map
+12-15 09:19:44.412   520   549 W ActivityManager: Slow operation: 233ms so far, now at startProcess: done updating pids map
+12-15 09:19:44.624   520   549 I ActivityManager: Start proc 3387:com.android.dynsystem/1000 for broadcast {com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}
+12-15 09:19:45.322   520  2395 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10146. pid: 3368
+12-15 09:19:45.494   520  2373 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1000. pid: 3387
+12-15 09:19:45.582   520   549 I ActivityManager: Start proc 3431:com.android.dynsystem:dynsystem/1000 for service {com.android.dynsystem/com.android.dynsystem.DynamicSystemInstallationService}
+12-15 09:19:45.857   520   549 W ActivityManager: Slow operation: 83ms so far, now at startProcess: done updating battery stats
+12-15 09:19:45.857   520   549 W ActivityManager: Slow operation: 83ms so far, now at startProcess: building log message
+12-15 09:19:45.857   520   549 I ActivityManager: Start proc 3446:com.android.intentresolver/u0a92 for broadcast {com.android.intentresolver/com.android.intentresolver.ChooserActivityReEnabler}
+12-15 09:19:45.857   520   549 W ActivityManager: Slow operation: 83ms so far, now at startProcess: starting to update pids map
+12-15 09:19:45.857   520   549 W ActivityManager: Slow operation: 83ms so far, now at startProcess: done updating pids map
+12-15 09:19:46.087   520  2513 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1000. pid: 3431
+12-15 09:19:46.296   520  3004 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10092. pid: 3446
+12-15 09:19:46.357   520   574 I ActivityManager: Killing 3446:com.android.intentresolver/u0a92 (adj 905): change com.android.intentresolver
+12-15 09:19:46.383   520   549 I ActivityManager: Start proc 3486:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcBootCompletedReceiver}
+12-15 09:19:46.706   520   548 I ActivityManager: reportOnUserCompletedEvent(0): stored=10, eligible=111
+12-15 09:19:47.075   520   548 I ActivityManager: com.android.shell is exempt from freezer
+12-15 09:19:47.599   520   549 W ActivityManager: Slow operation: 524ms so far, now at startProcess: returned from zygote!
+12-15 09:19:47.599   520   549 W ActivityManager: Slow operation: 524ms so far, now at startProcess: done updating battery stats
+12-15 09:19:47.599   520   549 W ActivityManager: Slow operation: 525ms so far, now at startProcess: building log message
+12-15 09:19:47.599   520   549 I ActivityManager: Start proc 3504:com.android.shell/2000 for broadcast {com.android.shell/com.android.shell.HeapDumpReceiver}
+12-15 09:19:47.599   520   549 W ActivityManager: Slow operation: 525ms so far, now at startProcess: starting to update pids map
+12-15 09:19:47.599   520   549 W ActivityManager: Slow operation: 525ms so far, now at startProcess: done updating pids map
+12-15 09:19:47.621   520  2371 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1027. pid: 3486
+12-15 09:19:47.627   520   574 I ActivityManager: Killing 3486:com.android.nfc/1027 (adj 0): change com.android.nfc
+12-15 09:19:47.652   520  1857 W ActivityManager: finishReceiver: no app for android.os.BinderProxy@2b38345
+12-15 09:19:47.814   520  2395 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 2000. pid: 3504
+12-15 09:19:47.897   520   549 I ActivityManager: Start proc 3537:com.google.android.configupdater/u0a129 for broadcast {com.google.android.configupdater/com.google.android.configupdater.MainReceiver}
+12-15 09:19:48.036   520  1749 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10129. pid: 3537
+12-15 09:19:48.229   520   549 I ActivityManager: Start proc 3603:com.google.android.projection.gearhead:shared/u0a123 for broadcast {com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}
+12-15 09:19:48.444   520  2343 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10123. pid: 3603
+12-15 09:19:48.446   520   549 I ActivityManager: Start proc 3627:com.google.android.rkpdapp/u0a185 for broadcast {com.google.android.rkpdapp/com.android.rkpdapp.BootReceiver}
+12-15 09:19:48.544   520   549 I ActivityManager: Start proc 3643:com.google.android.settings.intelligence/u0a118 for broadcast {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.battery.impl.usage.BootBroadcastReceiver}
+12-15 09:19:48.585   520  2849 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10185. pid: 3627
+12-15 09:19:48.863   520  2395 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 3643
+12-15 09:19:48.873   520   574 E ActivityManager: Unable to freeze binder for 3643: -11
+12-15 09:19:48.873   520   574 I ActivityManager: Killing 3643:com.google.android.settings.intelligence/u0a118 (adj 0): change com.google.android.settings.intelligence
+12-15 09:19:49.035   520   574 I ActivityManager: Killing 0:com.google.android.settings.intelligence/u0a118 (adj -10000): change com.google.android.settings.intelligence
+12-15 09:19:49.037   520   549 W ActivityManager: ProcessRecord{31ab7c3 0:com.google.android.settings.intelligence/u0a118} start not valid, killing pid=3716, killedByAm=true;No entry in mProcessNames;pendingStart=false;
+12-15 09:19:49.246   520   549 I ActivityManager: Start proc 3719:com.google.android.settings.intelligence/u0a118 for broadcast {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}
+12-15 09:19:49.516   520   574 E ActivityManager: Unable to freeze binder for 2381: -11
+12-15 09:19:49.525   520   574 I ActivityManager: Killing 2381:com.google.android.gm/u0a142 (adj 0): change com.google.android.gm
+12-15 09:19:49.528   520   574 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.UpgradeJob$UpgradeJobService in 1000ms for connection
+12-15 09:19:49.530   520  2260 W ActivityManager: finishReceiver: no app for android.os.BinderProxy@962fd98
+12-15 09:19:49.609   520   548 W ActivityManager: ProcessRecord{dd9e287 0:com.google.android.gm/u0a142} is attached to a previous process 2381
+12-15 09:19:50.087   520  1749 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 3719
+12-15 09:19:50.603   520  1365 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10119; uidState: RCVR; uidBFSL: n/a; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<2c9642c android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-15 09:19:50.943   520   549 W ActivityManager: Slow operation: 1334ms so far, now at startProcess: asking zygote to start proc
+12-15 09:19:50.951   520   549 W ActivityManager: Slow operation: 1341ms so far, now at startProcess: returned from zygote!
+12-15 09:19:50.951   520   549 W ActivityManager: Slow operation: 1342ms so far, now at startProcess: done updating battery stats
+12-15 09:19:50.951   520   549 W ActivityManager: Slow operation: 1342ms so far, now at startProcess: building log message
+12-15 09:19:50.951   520   549 I ActivityManager: Start proc 3825:com.google.android.gm/u0a142 for broadcast {com.google.android.gm/com.google.android.libraries.internal.growth.growthkit.tiktok.GrowthKitBootCompletedListener_Receiver}
+12-15 09:19:50.951   520   549 W ActivityManager: Slow operation: 1342ms so far, now at startProcess: starting to update pids map
+12-15 09:19:50.951   520   549 W ActivityManager: Slow operation: 1342ms so far, now at startProcess: done updating pids map
+12-15 09:19:51.590   520   549 I ActivityManager: Start proc 3862:com.google.android.webview:webview_service/u0a135 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-15 09:19:52.069   520  2849 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10142. pid: 3825
+12-15 09:19:52.287   520  2371 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10135. pid: 3862
+12-15 09:19:52.430   520  2114 E ActivityManager: Sending non-protected broadcast com.android.settings.battery.action.PERIODIC_JOB_RECHECK from system 1048:com.android.settings/1000 pkg com.android.settings
+12-15 09:19:52.430   520  2114 E ActivityManager: java.lang.Throwable
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at com.android.server.am.ActivityManagerService.checkBroadcastFromSystem(ActivityManagerService.java:14306)
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at com.android.server.am.ActivityManagerService.broadcastIntentLockedTraced(ActivityManagerService.java:15131)
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at com.android.server.am.ActivityManagerService.broadcastIntentLocked(ActivityManagerService.java:14370)
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at com.android.server.am.ActivityManagerService.broadcastIntentWithFeature(ActivityManagerService.java:15336)
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2653)
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-15 09:19:52.430   520  2114 E ActivityManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-15 09:19:53.243   520   549 W ActivityManager: Slow operation: 51ms so far, now at startProcess: done updating battery stats
+12-15 09:19:53.243   520   549 W ActivityManager: Slow operation: 51ms so far, now at startProcess: building log message
+12-15 09:19:53.243   520   549 I ActivityManager: Start proc 4041:com.android.emergency/u0a163 for content provider {com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}
+12-15 09:19:53.243   520   549 W ActivityManager: Slow operation: 51ms so far, now at startProcess: starting to update pids map
+12-15 09:19:53.243   520   549 W ActivityManager: Slow operation: 51ms so far, now at startProcess: done updating pids map
+12-15 09:19:53.271   520   549 W ActivityManager: Slow operation: 52ms so far, now at startProcess: done updating battery stats
+12-15 09:19:53.272   520   549 W ActivityManager: Slow operation: 52ms so far, now at startProcess: building log message
+12-15 09:19:53.272   520   549 I ActivityManager: Start proc 4043:com.google.android.apps.messaging/u0a130 for content provider {com.google.android.apps.messaging/com.google.android.apps.messaging.settings.search.MessagesSearchIndexablesProvider}
+12-15 09:19:53.272   520   549 W ActivityManager: Slow operation: 52ms so far, now at startProcess: starting to update pids map
+12-15 09:19:53.272   520   549 W ActivityManager: Slow operation: 52ms so far, now at startProcess: done updating pids map
+12-15 09:19:53.291   520   549 I ActivityManager: Start proc 4048:com.google.android.gms.ui/u0a132 for content provider {com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}
+12-15 09:19:53.367   520   549 W ActivityManager: Slow operation: 73ms so far, now at startProcess: done updating battery stats
+12-15 09:19:53.367   520   549 W ActivityManager: Slow operation: 74ms so far, now at startProcess: building log message
+12-15 09:19:53.370   520   549 I ActivityManager: Start proc 4050:com.google.android.healthconnect.controller/u0a180 for content provider {com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}
+12-15 09:19:53.370   520   549 W ActivityManager: Slow operation: 77ms so far, now at startProcess: starting to update pids map
+12-15 09:19:53.371   520   549 W ActivityManager: Slow operation: 77ms so far, now at startProcess: done updating pids map
+12-15 09:19:53.486   520   549 W ActivityManager: Slow operation: 80ms so far, now at startProcess: returned from zygote!
+12-15 09:19:53.486   520   549 W ActivityManager: Slow operation: 80ms so far, now at startProcess: done updating battery stats
+12-15 09:19:53.486   520   549 W ActivityManager: Slow operation: 81ms so far, now at startProcess: building log message
+12-15 09:19:53.486   520   549 I ActivityManager: Start proc 4054:com.google.android.marvin.talkback/u0a139 for content provider {com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}
+12-15 09:19:53.486   520   549 W ActivityManager: Slow operation: 81ms so far, now at startProcess: starting to update pids map
+12-15 09:19:53.486   520   549 W ActivityManager: Slow operation: 81ms so far, now at startProcess: done updating pids map
+12-15 09:19:54.033   520   949 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10163. pid: 4041
+12-15 09:19:54.106   520  2255 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10180. pid: 4050
+12-15 09:19:54.158   520  2260 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-15 09:19:54.180   520  1115 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@41cb406
+12-15 09:19:54.185   520  2114 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10139. pid: 4054
+12-15 09:19:54.255   520   976 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 4048
+12-15 09:19:54.278   520  1962 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10130. pid: 4043
+12-15 09:19:55.456   520  1115 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10130; uidState: CEM ; uidBFSL: n/a; intent: Intent { cmp=com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_FGS_PERMISSION; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-15 09:19:55.521   520  2371 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService
+12-15 09:19:57.752   520   538 I ActivityManager: Finished processing BOOT_COMPLETED for u0
+12-15 09:20:09.462   520   549 I ActivityManager: Start proc 4621:com.google.android.apps.messaging:rcs/u0a130 for broadcast {com.google.android.apps.messaging/com.google.android.ims.receiver.ProvisioningEventReceiver}
+12-15 09:20:09.522   520   897 I ActivityManager: Force stopping jp.iroiro.nurie2 appid=10192 user=0: from pid 4624
+12-15 09:20:09.531   520   897 I ActivityManager: Killing 2537:jp.iroiro.nurie2/u0a192 (adj 0): stop jp.iroiro.nurie2 due to from pid 4624
+12-15 09:20:09.780   520   549 I ActivityManager: Start proc 4667:jp.iroiro.nurie2/u0a192 for next-top-activity {jp.iroiro.nurie2/jp.iroiro.nurie.MainActivity}
+12-15 09:20:10.131   520  1850 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10130. pid: 4621
+12-15 09:20:10.134   520  1749 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 4667
+12-15 09:20:10.464   520   541 W ActivityManager: setHasOverlayUi called on unknown pid: 2537
+12-15 09:20:16.482  4667  4727 I nurie   : SELFTEST decode=57ms convert=5200ms render=390ms regions=56 svgKB=227
+12-15 09:20:19.716   520   549 I ActivityManager: Start proc 4844:com.google.android.googlequicksearchbox/u0a131 for broadcast {com.google.android.googlequicksearchbox/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-15 09:20:20.073   520   823 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10131. pid: 4844
+12-15 09:20:24.773   520  2373 W ActivityManager: Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE pkg=com.android.vending } U=0: not found
+12-15 09:20:25.570   520  1850 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10144; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-15 09:20:25.572   520  1850 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-15 09:20:25.676   520   549 I ActivityManager: Start proc 4957:com.google.android.webview/u0a135 for broadcast {com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-15 09:20:26.051   520   823 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10135. pid: 4957
+12-15 09:20:27.540   520  2374 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:20:27.922   520  1850 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.googlequicksearchbox; callingUid: 10131; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.googlequicksearchbox/com.google.android.libraries.mdi.download.foreground.sting.ForegroundDownloadService (has extras) }; code:ACTIVITY_STARTER; tempAllowListReason:<null>; targetSdkVersion:31; callerTargetSdkVersion:31; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-15 09:20:28.535   520   592 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:20:31.334   520  2259 W ActivityManager: Unable to start service Intent { act=android.settings.hats.START_SERVICE pkg=com.google.android.settings.intelligence (has extras) } U=0: not found
+12-15 09:20:31.371   520   574 E ActivityManager: Unable to freeze binder for 3719: -11
+12-15 09:20:31.394   520   574 I ActivityManager: Killing 3719:com.google.android.settings.intelligence/u0a118 (adj 0): change com.google.android.settings.intelligence
+12-15 09:20:31.396   520   574 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 1000ms for connection
+12-15 09:20:31.396   520   574 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 11000ms for connection
+12-15 09:20:31.396   520   574 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 21000ms for connection
+12-15 09:20:32.432   520   549 I ActivityManager: Start proc 5060:com.google.android.settings.intelligence/u0a118 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.ComputeNewInferencesJobService}
+12-15 09:20:32.791   520  1938 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 5060
+12-15 09:20:33.269   520   596 I ActivityManager: Force stopping jp.iroiro.nurie2 appid=10192 user=0: from pid 5107
+12-15 09:20:33.272   520   596 I ActivityManager: Killing 4667:jp.iroiro.nurie2/u0a192 (adj 0): stop jp.iroiro.nurie2 due to from pid 5107
+12-15 09:20:33.598   520   549 I ActivityManager: Start proc 5123:jp.iroiro.nurie2/u0a192 for next-top-activity {jp.iroiro.nurie2/jp.iroiro.nurie.MainActivity}
+12-15 09:20:33.602   520   541 W ActivityManager: setHasOverlayUi called on unknown pid: 4667
+12-15 09:20:34.400   520  2374 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 5123
+12-15 09:20:37.683  5123  5159 I nurie   : SELFTEST decode=38ms convert=2964ms render=119ms regions=14 svgKB=41
+12-15 09:20:39.740   520   592 I ActivityManager: Process com.google.android.gms (pid 1451) has died: fg  BFGS
+12-15 09:20:39.744   520   592 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 1000ms for start-requested
+12-15 09:20:39.745   520   592 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.WakeUpService in 10999ms for connection
+12-15 09:20:39.745   520   592 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 20998ms for start-requested
+12-15 09:20:39.745   520   592 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 30998ms for connection
+12-15 09:20:39.745   520   592 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 40998ms for connection
+12-15 09:20:40.401   520  1365 I ActivityManager: Process com.google.android.gms.persistent (pid 1397) has died: fg  BFGS
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 50324ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 60324ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 70323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 80323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 90323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.auth.GetToken in 100323ms for connection
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 110323ms for connection
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 120323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 130323ms for connection
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 140323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 150323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 160323ms for connection
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 170323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 180323ms for connection
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 190323ms for connection
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 200323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 210323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 220323ms for start-requested
+12-15 09:20:40.420   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 230323ms for connection
+12-15 09:20:40.421   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 240323ms for connection
+12-15 09:20:40.421   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 250323ms for start-requested
+12-15 09:20:40.421   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 260323ms for start-requested
+12-15 09:20:40.421   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 270323ms for start-requested
+12-15 09:20:40.421   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 280323ms for connection
+12-15 09:20:40.421   520  1365 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 290323ms for start-requested
+12-15 09:20:40.437   520   549 I ActivityManager: Start proc 5223:com.google.android.gms.persistent/u0a132 for service {com.google.android.gms/com.google.android.gms.chimera.PersistentApiService}
+12-15 09:20:40.512   520   548 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 231ms for other
+12-15 09:20:40.512   520   548 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 10231ms for other
+12-15 09:20:40.512   520   548 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 20231ms for other
+12-15 09:20:40.512   520   548 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 30231ms for other
+12-15 09:20:40.709   520  1857 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 5223
+12-15 09:20:40.753   520   549 I ActivityManager: Start proc 5278:com.google.android.gms/u0a132 for service {com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService}
+12-15 09:20:40.901   520  1857 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 5278
+12-15 09:20:41.335   520  1115 I ActivityManager: Process com.google.android.gms.ui (pid 4048) has died: fg  SVC 
+12-15 09:20:41.339   520  1115 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 1000ms for start-requested
+12-15 09:20:42.348   520   549 I ActivityManager: Start proc 5412:com.google.android.gms.ui/u0a132 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-15 09:20:42.464   520  2371 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 5412
+12-15 09:20:42.926   520  2259 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-15 09:20:42.926   520  2259 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@53d7112
+12-15 09:20:53.353   520   613 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-15 09:20:56.898   520  2513 I ActivityManager: Force stopping jp.iroiro.nurie2 appid=10192 user=0: from pid 5725
+12-15 09:20:56.902   520  2513 I ActivityManager: Killing 5123:jp.iroiro.nurie2/u0a192 (adj 0): stop jp.iroiro.nurie2 due to from pid 5725
+12-15 09:20:57.109   520   549 I ActivityManager: Start proc 5736:jp.iroiro.nurie2/u0a192 for next-top-activity {jp.iroiro.nurie2/jp.iroiro.nurie.MainActivity}
+12-15 09:20:57.402   520   541 W ActivityManager: setHasOverlayUi called on unknown pid: 5123
+12-15 09:20:57.463   520  2513 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 5736
+12-15 09:21:01.886  5736  5769 I nurie   : SELFTEST decode=68ms convert=3823ms render=167ms regions=27 svgKB=148
+12-15 09:21:14.308   520   903 W ActivityManager: Unable to start service Intent { act=android.settings.hats.START_SERVICE pkg=com.google.android.settings.intelligence (has extras) } U=0: not found
+12-15 09:21:15.401   520   823 I ActivityManager: Process com.android.emergency (pid 4041) early provider death
+12-15 09:21:15.403   520   823 I ActivityManager: Process com.android.emergency (pid 4041) has died: cch+99 CEM 
+12-15 09:21:15.433   520   549 I ActivityManager: Start proc 5995:com.android.emergency/u0a163 for content provider {com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}
+12-15 09:21:15.433   520  1850 I ActivityManager: Process com.android.traceur (pid 3175) early provider death
+12-15 09:21:15.433   520  1850 I ActivityManager: Process com.android.traceur (pid 3175) has died: cch+99 CEM 
+12-15 09:21:15.451   520  2513 I ActivityManager: Process com.google.android.cellbroadcastreceiver (pid 1293) early provider death
+12-15 09:21:15.451   520  2513 I ActivityManager: Process com.google.android.cellbroadcastreceiver (pid 1293) has died: cch+95 CEM 
+12-15 09:21:15.453   520  2513 W ActivityManager: ProcessRecord{dc17d2a 0:com.google.android.cellbroadcastreceiver/u0a170} is attached to a previous process 1293
+12-15 09:21:15.459   520   823 I ActivityManager: Process com.google.android.marvin.talkback (pid 4054) early provider death
+12-15 09:21:15.459   520   823 I ActivityManager: Process com.google.android.marvin.talkback (pid 4054) has died: cch+45 CEM 
+12-15 09:21:15.467   520   903 W ActivityManager: ProcessRecord{a3839ed 0:com.google.android.marvin.talkback/u0a139} is attached to a previous process 4054
+12-15 09:21:15.468   520  1962 I ActivityManager: Process com.google.android.gms.ui (pid 5412) early provider death
+12-15 09:21:15.468   520  1962 I ActivityManager: Process com.google.android.gms.ui (pid 5412) has died: cch+55 CEM 
+12-15 09:21:15.470   520  1962 W ActivityManager: ProcessRecord{62d3336 0:com.google.android.gms.ui/u0a132} is attached to a previous process 5412
+12-15 09:21:15.481   520  1938 W ActivityManager: ProcessRecord{62d3336 0:com.google.android.gms.ui/u0a132} is attached to a previous process 5412
+12-15 09:21:15.482   520  1850 I ActivityManager: Process com.google.android.healthconnect.controller (pid 4050) early provider death
+12-15 09:21:15.485   520  1850 I ActivityManager: Process com.google.android.healthconnect.controller (pid 4050) has died: cch+85 CEM 
+12-15 09:21:15.488   520  1365 W ActivityManager: ProcessRecord{1057b33 0:com.google.android.healthconnect.controller/u0a180} is attached to a previous process 4050
+12-15 09:21:15.491   520   549 I ActivityManager: Start proc 5998:com.android.traceur/u0a116 for content provider {com.android.traceur/com.android.traceur.SearchProvider}
+12-15 09:21:15.496   520   549 W ActivityManager: Slow operation: 51ms so far, now at startProcess: done updating pids map
+12-15 09:21:15.540   520   549 W ActivityManager: Slow operation: 88ms so far, now at startProcess: returned from zygote!
+12-15 09:21:15.541   520   549 W ActivityManager: Slow operation: 89ms so far, now at startProcess: done updating battery stats
+12-15 09:21:15.541   520   549 W ActivityManager: Slow operation: 89ms so far, now at startProcess: building log message
+12-15 09:21:15.541   520   549 I ActivityManager: Start proc 6013:com.google.android.cellbroadcastreceiver/u0a170 for content provider {com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastSearchIndexableProvider}
+12-15 09:21:15.541   520   549 W ActivityManager: Slow operation: 89ms so far, now at startProcess: starting to update pids map
+12-15 09:21:15.541   520   549 W ActivityManager: Slow operation: 89ms so far, now at startProcess: done updating pids map
+12-15 09:21:15.542   520   549 W ActivityManager: Slow operation: 74ms so far, now at startProcess: asking zygote to start proc
+12-15 09:21:15.547   520   549 W ActivityManager: Slow operation: 80ms so far, now at startProcess: returned from zygote!
+12-15 09:21:15.547   520   549 W ActivityManager: Slow operation: 80ms so far, now at startProcess: done updating battery stats
+12-15 09:21:15.547   520   549 W ActivityManager: Slow operation: 80ms so far, now at startProcess: building log message
+12-15 09:21:15.547   520   549 I ActivityManager: Start proc 6015:com.google.android.marvin.talkback/u0a139 for content provider {com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}
+12-15 09:21:15.547   520   549 W ActivityManager: Slow operation: 80ms so far, now at startProcess: starting to update pids map
+12-15 09:21:15.547   520   549 W ActivityManager: Slow operation: 80ms so far, now at startProcess: done updating pids map
+12-15 09:21:15.547   520   549 W ActivityManager: Slow operation: 77ms so far, now at startProcess: asking zygote to start proc
+12-15 09:21:15.579   520   549 W ActivityManager: Slow operation: 109ms so far, now at startProcess: returned from zygote!
+12-15 09:21:15.582   520   549 W ActivityManager: Slow operation: 112ms so far, now at startProcess: done updating battery stats
+12-15 09:21:15.582   520   549 W ActivityManager: Slow operation: 112ms so far, now at startProcess: building log message
+12-15 09:21:15.582   520   549 I ActivityManager: Start proc 6038:com.google.android.gms.ui/u0a132 for content provider {com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}
+12-15 09:21:15.584   520   549 W ActivityManager: Slow operation: 113ms so far, now at startProcess: starting to update pids map
+12-15 09:21:15.584   520   549 W ActivityManager: Slow operation: 113ms so far, now at startProcess: done updating pids map
+12-15 09:21:15.584   520   549 W ActivityManager: Slow operation: 97ms so far, now at startProcess: asking zygote to start proc
+12-15 09:21:15.606   520   549 W ActivityManager: Slow operation: 119ms so far, now at startProcess: returned from zygote!
+12-15 09:21:15.607   520   549 W ActivityManager: Slow operation: 120ms so far, now at startProcess: done updating battery stats
+12-15 09:21:15.607   520   549 W ActivityManager: Slow operation: 120ms so far, now at startProcess: building log message
+12-15 09:21:15.607   520   549 I ActivityManager: Start proc 6048:com.google.android.healthconnect.controller/u0a180 for content provider {com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}
+12-15 09:21:15.607   520   549 W ActivityManager: Slow operation: 120ms so far, now at startProcess: starting to update pids map
+12-15 09:21:15.607   520   549 W ActivityManager: Slow operation: 120ms so far, now at startProcess: done updating pids map
+12-15 09:21:15.737   520   596 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10163. pid: 5995
+12-15 09:21:15.899   520  3004 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10180. pid: 6048
+12-15 09:21:15.907   520  1962 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10116. pid: 5998
+12-15 09:21:15.916   520   903 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10139. pid: 6015
+12-15 09:21:15.918   520  1962 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10170. pid: 6013
+12-15 09:21:16.051   520  2371 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 6038
+12-15 09:21:19.380   520  2371 I ActivityManager: Force stopping jp.iroiro.nurie2 appid=10192 user=0: from pid 6277
+12-15 09:21:19.384   520  2371 I ActivityManager: Killing 5736:jp.iroiro.nurie2/u0a192 (adj 0): stop jp.iroiro.nurie2 due to from pid 6277
+12-15 09:21:19.517   520   549 I ActivityManager: Start proc 6288:jp.iroiro.nurie2/u0a192 for next-top-activity {jp.iroiro.nurie2/jp.iroiro.nurie.MainActivity}
+12-15 09:21:19.786   520   541 W ActivityManager: setHasOverlayUi called on unknown pid: 5736
+12-15 09:21:19.899   520  1365 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 6288
+12-15 09:21:22.511  6288  6312 I nurie   : SELFTEST decode=22ms convert=2129ms render=359ms regions=190 svgKB=275
+12-15 09:21:41.382   520  1850 I ActivityManager: Force stopping jp.iroiro.nurie2 appid=10192 user=0: from pid 6361
+12-15 09:21:41.383   520  1850 I ActivityManager: Killing 6288:jp.iroiro.nurie2/u0a192 (adj 0): stop jp.iroiro.nurie2 due to from pid 6361
+12-15 09:21:41.648   520   549 I ActivityManager: Start proc 6374:jp.iroiro.nurie2/u0a192 for next-top-activity {jp.iroiro.nurie2/jp.iroiro.nurie.MainActivity}
+12-15 09:21:41.654   520   541 W ActivityManager: setHasOverlayUi called on unknown pid: 6288
+12-15 09:21:42.174   520  2513 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 6374
+12-15 09:21:45.573  6374  6417 I nurie   : SELFTEST decode=19ms convert=3011ms render=188ms regions=54 svgKB=128
+12-15 09:22:06.093   520   897 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:22:13.909   520   534 I ActivityManager: Force stopping jp.iroiro.nurie2 appid=10192 user=0: from pid 6612
+12-15 09:22:13.910   520   534 I ActivityManager: Killing 6374:jp.iroiro.nurie2/u0a192 (adj 0): stop jp.iroiro.nurie2 due to from pid 6612
+12-15 09:22:14.114   520   549 I ActivityManager: Start proc 6624:jp.iroiro.nurie2/u0a192 for next-top-activity {jp.iroiro.nurie2/jp.iroiro.nurie.MainActivity}
+12-15 09:22:14.278   520   535 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 6624
+12-15 09:22:14.315   520   541 W ActivityManager: setHasOverlayUi called on unknown pid: 6374
+12-15 09:22:19.250   520   976 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:22:23.593   520   897 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:22:30.723   520  2371 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:22:36.276   520  2395 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:22:40.376   520  2114 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:22:46.899   520   976 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:22:53.420   520   976 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:23:07.878   520  2373 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:23:14.395   520   903 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:23:16.468   520  2371 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-15 09:23:23.005   520   976 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
