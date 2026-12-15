@@ -1,12 +1,18 @@
 #!/bin/bash
 # エミュレータで起動 → 画面を順に操作 → 小さなスクリーンショットを記録する
 PKG=jp.iroiro.nurie2
+ACT=$PKG/jp.iroiro.nurie.MainActivity
+pip install -q pillow >/dev/null 2>&1
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb logcat -c
 
 shot() {
   adb exec-out screencap -p > "$1.png" || return
-  convert "$1.png" -resize 300x -quality 40 "$1.jpg" 2>/dev/null && base64 -w0 "$1.jpg" > "shot_$1.b64"
+  python3 -c "
+from PIL import Image
+im=Image.open('$1.png').convert('RGB'); w=320; im=im.resize((w,int(im.height*w/im.width)))
+im.save('$1.jpg',quality=45)
+" && base64 -w0 "$1.jpg" > "shot_$1.b64"
 }
 
 # 画面の文字から場所を探してタップする
@@ -31,7 +37,7 @@ PY
   sleep 2
 }
 
-adb shell am start -W -n $PKG/.MainActivity
+adb shell am start -W -n $ACT
 sleep 4
 shot home
 tap_text "どうぶつ"
@@ -54,7 +60,7 @@ for T in "photo.jpg 1" "line.jpg 0" "photo_big.jpg 1"; do
   adb push ".github/testdata/$1" /data/local/tmp/$1 >/dev/null
   adb shell "run-as $PKG sh -c 'cat /data/local/tmp/$1 > files/$1'"
   adb shell am force-stop $PKG
-  adb shell am start -W -n $PKG/.MainActivity --es selftest "$1" --ei mode $2
+  adb shell am start -W -n $ACT --es selftest "$1" --ei mode $2
   sleep 20
   shot "import_${1%.*}"
 done
