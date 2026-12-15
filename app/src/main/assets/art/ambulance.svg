@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>やさしい きゅうきゅうしゃ</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M52,161Q52,140 76,140H269L318,202H345V291H52Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M260,157 L289,157 L320,206 L260,206Z" fill="#FFFFFF"/>
+  <path id="light" data-label="サイレン" data-paintable="true" d="M137,114h64v26h-64Z" fill="#FFFFFF"/>
+  <path id="cross" data-label="じゅうじ" data-paintable="true" d="M134,188 L162,188 L162,211 L185,211 L185,239 L162,239 L162,262 L134,262 L134,239 L111,239 L111,211 L134,211Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M74,299a31,31 0 1,0 62,0a31,31 0 1,0 -62,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M261,299a31,31 0 1,0 62,0a31,31 0 1,0 -62,0Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="しま" data-paintable="true" d="M52,271h293v16h-293Z" fill="#FFFFFF"/>
+  <path id="door" data-label="" data-paintable="false" d="M247,151V269" fill="none"/>
+</svg>

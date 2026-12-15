@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ゆめの メリーゴーランド</title>
+  <path id="roof" data-label="やね" data-paintable="true" d="M39,126L200,48L361,126Z" fill="#FFFFFF"/>
+  <path id="roof_panel" data-label="やねの もよう" data-paintable="true" d="M200,48 L155,126 L246,126Z" fill="#FFFFFF"/>
+  <path id="pole" data-label="はしら" data-paintable="true" d="M192,127h16v200h-16Z" fill="#FFFFFF"/>
+  <path id="base" data-label="だい" data-paintable="true" d="M47,342a153,22 0 1,0 306,0a153,22 0 1,0 -306,0Z" fill="#FFFFFF"/>
+  <path id="horse" data-label="おうま" data-paintable="true" d="M119,214L123,171L148,150L173,173L168,213H249L271,244L253,280H225L213,257H168L152,282H122L129,242L98,231Z" fill="#FFFFFF"/>
+  <path id="saddle" data-label="くら" data-paintable="true" d="M174,210h51v34h-51Z" fill="#FFFFFF"/>
+  <path id="mane" data-label="たてがみ" data-paintable="true" d="M148,150 L176,159 L183,205 L166,213 L157,171Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M252,220Q302,201 313,256L290,260Q288,230 263,245Z" fill="#FFFFFF"/>
+  <path id="flag" data-label="はた" data-paintable="true" d="M200,48 L200,23 L250,31 L200,41Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M139,182a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

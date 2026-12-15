@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うちゅうへ ロケット</title>
+  <path id="wing_l" data-label="つばさ" data-paintable="true" d="M145,217L105,269L100,320L156,291Z" fill="#FFFFFF"/>
+  <path id="wing_r" data-label="つばさ" data-paintable="true" d="M255,217L295,269L300,320L244,291Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ロケット" data-paintable="true" d="M148,294V162Q148,91 200,43Q252,91 252,162V294Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="さき" data-paintable="true" d="M159,121Q170,79 200,43Q230,79 241,121Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M167,177a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="rim" data-label="まどの なか" data-paintable="true" d="M178,177a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="flame" data-label="ほのお" data-paintable="true" d="M167,294Q153,344 185,337L200,378L215,337Q247,344 233,294Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="しま" data-paintable="true" d="M148,263h104v22h-104Z" fill="#FFFFFF"/>
+</svg>

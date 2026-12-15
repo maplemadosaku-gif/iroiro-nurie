@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あめあめ ふれふれ</title>
+  <path id="cloud" data-label="くも" data-paintable="true" d="M74,198Q28,174 63,139Q46,96 93,84Q118,42 166,73Q210,34 252,73Q301,55 313,104Q361,113 343,155Q375,194 329,210H96Z" fill="#FFFFFF"/>
+  <path id="drop0" data-label="あめ" data-paintable="true" d="M87,240Q64,274 87,284Q110,274 87,240Z" fill="#FFFFFF"/>
+  <path id="drop1" data-label="あめ" data-paintable="true" d="M158,278Q135,312 158,322Q181,312 158,278Z" fill="#FFFFFF"/>
+  <path id="drop2" data-label="あめ" data-paintable="true" d="M234,234Q211,268 234,278Q257,268 234,234Z" fill="#FFFFFF"/>
+  <path id="drop3" data-label="あめ" data-paintable="true" d="M308,281Q285,315 308,325Q331,315 308,281Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,139a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,139a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,169Q200,186 212,169" fill="none"/>
+</svg>

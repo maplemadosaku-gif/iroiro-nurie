@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ながれぼしに おねがい</title>
+  <path id="tail1" data-label="ながれぼしの しっぽ" data-paintable="true" d="M137,205Q226,89 370,103Q286,160 194,236Z" fill="#FFFFFF"/>
+  <path id="tail2" data-label="しっぽの もよう" data-paintable="true" d="M144,222Q256,145 370,103Q314,195 200,259Z" fill="#FFFFFF"/>
+  <path id="star" data-label="ほし" data-paintable="true" d="M126.0,163.0 L150.33,221.51 L213.5,226.57 L165.37,267.79 L180.08,329.43 L126.0,296.4 L71.92,329.43 L86.63,267.79 L38.5,226.57 L101.67,221.51Z" fill="#FFFFFF"/>
+  <path id="tiny1" data-label="ちいさな ほし" data-paintable="true" d="M77.0,56.0 L83.35,71.26 L99.83,72.58 L87.27,83.34 L91.11,99.42 L77.0,90.8 L62.89,99.42 L66.73,83.34 L54.17,72.58 L70.65,71.26Z" fill="#FFFFFF"/>
+  <path id="tiny2" data-label="ちいさな ほし" data-paintable="true" d="M299.0,285.0 L306.67,303.44 L326.58,305.04 L311.41,318.03 L316.05,337.46 L299.0,327.05 L281.95,337.46 L286.59,318.03 L271.42,305.04 L291.33,303.44Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M97,250a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M147,250a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M114,268Q126,280 138,268" fill="none"/>
+</svg>

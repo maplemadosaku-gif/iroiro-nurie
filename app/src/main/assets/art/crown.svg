@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>きらり おうかん</title>
+  <path id="crown" data-label="おうかん" data-paintable="true" d="M86,281L62,129L139,187L200,91L261,187L338,129L314,281Z" fill="#FFFFFF"/>
+  <path id="band" data-label="おうかんの ふち" data-paintable="true" d="M83,281h234v43h-234Z" fill="#FFFFFF"/>
+  <path id="gem" data-label="ほうせき" data-paintable="true" d="M200,197 L227,234 L200,271 L173,234Z" fill="#FFFFFF"/>
+  <path id="gem_l" data-label="ほうせき" data-paintable="true" d="M105,242a16,16 0 1,0 32,0a16,16 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="gem_r" data-label="ほうせき" data-paintable="true" d="M263,242a16,16 0 1,0 32,0a16,16 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="ball0" data-label="かざり" data-paintable="true" d="M47,121a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z" fill="#FFFFFF"/>
+  <path id="ball1" data-label="かざり" data-paintable="true" d="M185,79a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z" fill="#FFFFFF"/>
+  <path id="ball2" data-label="かざり" data-paintable="true" d="M323,121a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z" fill="#FFFFFF"/>
+</svg>

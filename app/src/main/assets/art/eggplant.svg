@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>つやつや なす</title>
+  <path id="fruit" data-label="なす" data-paintable="true" d="M189,121Q244,99 271,140Q333,266 232,329Q138,379 85,305Q66,272 109,270Q193,282 189,121Z" fill="#FFFFFF"/>
+  <path id="cap" data-label="へた" data-paintable="true" d="M177,130L173,91L198,105L218,77L230,103L261,94L256,126L286,143L244,150L230,178L211,148Z" fill="#FFFFFF"/>
+  <path id="shine" data-label="ひかり" data-paintable="true" d="M255,179Q287,250 241,279L230,263Q264,229 241,186Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M181,255a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M223,255a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M194,282Q206,299 218,282" fill="none"/>
+</svg>

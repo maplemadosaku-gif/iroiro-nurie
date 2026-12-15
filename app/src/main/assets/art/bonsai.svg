@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ちいさな ぼんさい</title>
+  <path id="pot" data-label="はち" data-paintable="true" d="M100,287H300L281,349H119Z" fill="#FFFFFF"/>
+  <path id="trunk" data-label="みき" data-paintable="true" d="M169,288L185,214L155,170L172,155L211,204L243,178L258,193L218,227L210,288Z" fill="#FFFFFF"/>
+  <path id="crown_l" data-label="はっぱ" data-paintable="true" d="M53,150a76,40 0 1,0 152,0a76,40 0 1,0 -152,0Z" fill="#FFFFFF"/>
+  <path id="crown_r" data-label="はっぱ" data-paintable="true" d="M198,173a74,38 0 1,0 148,0a74,38 0 1,0 -148,0Z" fill="#FFFFFF"/>
+  <path id="crown_top" data-label="はっぱ" data-paintable="true" d="M126,95a84,39 0 1,0 168,0a84,39 0 1,0 -168,0Z" fill="#FFFFFF"/>
+  <path id="rim" data-label="はちの ふち" data-paintable="true" d="M88,278h224v22h-224Z" fill="#FFFFFF"/>
+</svg>

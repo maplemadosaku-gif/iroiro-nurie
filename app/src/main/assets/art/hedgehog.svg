@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>とことこ はりねずみ</title>
+  <path id="quills" data-label="はり" data-paintable="true" d="M69,263L47,223L80,214L63,177L102,175L101,132L140,146L165,106L190,139L230,109L244,150L287,144L281,185L326,191L309,227L344,252L309,284Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M69,264Q77,177 166,175Q240,167 258,219L336,264Q347,297 308,309H105Q69,307 69,264Z" fill="#FFFFFF"/>
+  <path id="ear" data-label="みみ" data-paintable="true" d="M217,208a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="あし" data-paintable="true" d="M98,314a27,14 0 1,0 54,0a27,14 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="あし" data-paintable="true" d="M238,314a27,14 0 1,0 54,0a27,14 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="cheek" data-label="ほっぺ" data-paintable="true" d="M258,273a16,11 0 1,0 32,0a16,11 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="" data-paintable="false" d="M330,273a8,8 0 1,0 16,0a8,8 0 1,0 -16,0Z" fill="#494253"/>
+  <path id="eye" data-label="" data-paintable="false" d="M273,245a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+</svg>

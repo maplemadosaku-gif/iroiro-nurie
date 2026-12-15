@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あきの コスモス</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M192,188h16v168h-16Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M192,319Q124,239 124,264Q136,299 192,319Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M208,341Q275,267 275,292Q287,327 208,341Z" fill="#FFFFFF"/>
+  <path id="petal0" data-label="はなびら" data-paintable="true" d="M200,151 L301,127 L316,151 L301,175Z" fill="#FFFFFF"/>
+  <path id="petal1" data-label="はなびら" data-paintable="true" d="M200,151 L288,206 L282,233 L255,239Z" fill="#FFFFFF"/>
+  <path id="petal2" data-label="はなびら" data-paintable="true" d="M200,151 L224,252 L200,267 L176,252Z" fill="#FFFFFF"/>
+  <path id="petal3" data-label="はなびら" data-paintable="true" d="M200,151 L145,239 L118,233 L112,206Z" fill="#FFFFFF"/>
+  <path id="petal4" data-label="はなびら" data-paintable="true" d="M200,151 L99,175 L84,151 L99,127Z" fill="#FFFFFF"/>
+  <path id="petal5" data-label="はなびら" data-paintable="true" d="M200,151 L112,96 L118,69 L145,63Z" fill="#FFFFFF"/>
+  <path id="petal6" data-label="はなびら" data-paintable="true" d="M200,151 L176,50 L200,35 L224,50Z" fill="#FFFFFF"/>
+  <path id="petal7" data-label="はなびら" data-paintable="true" d="M200,151 L255,63 L282,69 L288,96Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M176,150a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+</svg>

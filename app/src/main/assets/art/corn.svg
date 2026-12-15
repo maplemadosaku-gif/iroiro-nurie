@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>つぶつぶ とうもろこし</title>
+  <path id="corn" data-label="み" data-paintable="true" d="M138,206a62,137 0 1,0 124,0a62,137 0 1,0 -124,0Z" fill="#FFFFFF"/>
+  <path id="kernels" data-label="" data-paintable="false" d="M168,91V309M199,71V340M231,91V309M146,142H254M139,176H261M139,210H261M143,244H257M153,278H247" fill="none"/>
+  <path id="leaf_l" data-label="かわ" data-paintable="true" d="M190,355Q92,308 88,156Q153,195 190,355Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="かわ" data-paintable="true" d="M210,355Q308,308 312,156Q247,195 210,355Z" fill="#FFFFFF"/>
+</svg>

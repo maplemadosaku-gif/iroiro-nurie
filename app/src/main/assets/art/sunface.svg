@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にこにこ おひさま</title>
+  <path id="rays" data-label="ひかり" data-paintable="true" d="M200,47 L229,96 L279,68 L280,125 L337,126 L309,176 L358,205 L309,234 L337,284 L280,285 L279,342 L229,314 L200,363 L171,314 L121,342 L120,285 L63,284 L91,234 L42,205 L91,176 L63,126 L120,125 L121,68 L171,96Z" fill="#FFFFFF"/>
+  <path id="sun" data-label="おひさま" data-paintable="true" d="M109,205a91,91 0 1,0 182,0a91,91 0 1,0 -182,0Z" fill="#FFFFFF"/>
+  <path id="cheek_l" data-label="ほっぺ" data-paintable="true" d="M123,223a16,10 0 1,0 32,0a16,10 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="cheek_r" data-label="ほっぺ" data-paintable="true" d="M245,223a16,10 0 1,0 32,0a16,10 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M162,188a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M230,188a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,231Q200,248 212,231" fill="none"/>
+</svg>

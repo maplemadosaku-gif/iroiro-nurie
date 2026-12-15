@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>こんにちは ユーフォー</title>
+  <path id="beam" data-label="ひかり" data-paintable="true" d="M151,233 L249,233 L304,357 L96,357Z" fill="#FFFFFF"/>
+  <path id="dome" data-label="まど" data-paintable="true" d="M108,195Q112,79 200,79Q288,79 292,195Z" fill="#FFFFFF"/>
+  <path id="alien" data-label="うちゅうじん" data-paintable="true" d="M159,141a41,42 0 1,0 82,0a41,42 0 1,0 -82,0Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ユーフォー" data-paintable="true" d="M45,209a155,47 0 1,0 310,0a155,47 0 1,0 -310,0Z" fill="#FFFFFF"/>
+  <path id="light0" data-label="ライト" data-paintable="true" d="M87,213a14,14 0 1,0 28,0a14,14 0 1,0 -28,0Z" fill="#FFFFFF"/>
+  <path id="light1" data-label="ライト" data-paintable="true" d="M152,213a14,14 0 1,0 28,0a14,14 0 1,0 -28,0Z" fill="#FFFFFF"/>
+  <path id="light2" data-label="ライト" data-paintable="true" d="M220,213a14,14 0 1,0 28,0a14,14 0 1,0 -28,0Z" fill="#FFFFFF"/>
+  <path id="light3" data-label="ライト" data-paintable="true" d="M285,213a14,14 0 1,0 28,0a14,14 0 1,0 -28,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M178,136a5,8 0 1,0 10,0a5,8 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M212,136a5,8 0 1,0 10,0a5,8 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M189,157Q200,169 211,157" fill="none"/>
+</svg>

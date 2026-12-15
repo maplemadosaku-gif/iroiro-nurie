@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うちゅうの えいせい</title>
+  <path id="body" data-label="ほんたい" data-paintable="true" d="M155,148 L237,139 L258,234 L175,251Z" fill="#FFFFFF"/>
+  <path id="panel_l" data-label="パネル" data-paintable="true" d="M43,141 L134,151 L124,250 L33,240Z" fill="#FFFFFF"/>
+  <path id="panel_r" data-label="パネル" data-paintable="true" d="M266,136 L355,112 L377,208 L288,232Z" fill="#FFFFFF"/>
+  <path id="dish" data-label="アンテナ" data-paintable="true" d="M166,126Q203,59 264,95Q229,158 166,126Z" fill="#FFFFFF"/>
+  <path id="antenna" data-label="" data-paintable="false" d="M215,109L211,67" fill="none"/>
+  <path id="tip" data-label="さき" data-paintable="true" d="M202,65a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="lines" data-label="" data-paintable="false" d="M86,146L78,245M39,189L129,201M309,124L332,220M278,184L367,160" fill="none"/>
+  <path id="engine" data-label="エンジン" data-paintable="true" d="M188,249 L232,245 L249,286 L180,295Z" fill="#FFFFFF"/>
+</svg>

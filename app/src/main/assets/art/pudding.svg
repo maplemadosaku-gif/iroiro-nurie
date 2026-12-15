@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぷるぷる プリン</title>
+  <path id="plate" data-label="おさら" data-paintable="true" d="M52,322a148,32 0 1,0 296,0a148,32 0 1,0 -296,0Z" fill="#FFFFFF"/>
+  <path id="pudding" data-label="プリン" data-paintable="true" d="M124,151H276L309,297Q200,347 91,297Z" fill="#FFFFFF"/>
+  <path id="caramel" data-label="カラメル" data-paintable="true" d="M124,151Q200,120 276,151L285,182Q268,207 250,183Q228,209 209,186Q186,209 167,184Q144,207 115,183Z" fill="#FFFFFF"/>
+  <path id="cream" data-label="クリーム" data-paintable="true" d="M166,141Q145,120 173,109Q168,84 192,90Q207,67 222,95Q248,99 234,121Q252,144 227,148Z" fill="#FFFFFF"/>
+  <path id="cherry" data-label="さくらんぼ" data-paintable="true" d="M187,69a19,19 0 1,0 38,0a19,19 0 1,0 -38,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,248a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,248a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,266Q200,278 212,266" fill="none"/>
+</svg>

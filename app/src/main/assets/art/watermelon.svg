@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>なつの すいか</title>
+  <path id="rind" data-label="かわ" data-paintable="true" d="M43,159H357Q338,337 200,341Q62,337 43,159Z" fill="#FFFFFF"/>
+  <path id="flesh" data-label="なかみ" data-paintable="true" d="M64,160H336Q316,310 200,317Q84,310 64,160Z" fill="#FFFFFF"/>
+  <path id="seed0" data-label="たね" data-paintable="true" d="M101,199a5,10 0 1,0 10,0a5,10 0 1,0 -10,0Z" fill="#FFFFFF"/>
+  <path id="seed1" data-label="たね" data-paintable="true" d="M154,207a5,10 0 1,0 10,0a5,10 0 1,0 -10,0Z" fill="#FFFFFF"/>
+  <path id="seed2" data-label="たね" data-paintable="true" d="M208,204a5,10 0 1,0 10,0a5,10 0 1,0 -10,0Z" fill="#FFFFFF"/>
+  <path id="seed3" data-label="たね" data-paintable="true" d="M273,197a5,10 0 1,0 10,0a5,10 0 1,0 -10,0Z" fill="#FFFFFF"/>
+  <path id="seed4" data-label="たね" data-paintable="true" d="M143,264a5,10 0 1,0 10,0a5,10 0 1,0 -10,0Z" fill="#FFFFFF"/>
+  <path id="seed5" data-label="たね" data-paintable="true" d="M236,264a5,10 0 1,0 10,0a5,10 0 1,0 -10,0Z" fill="#FFFFFF"/>
+  <path id="seed6" data-label="たね" data-paintable="true" d="M190,290a5,10 0 1,0 10,0a5,10 0 1,0 -10,0Z" fill="#FFFFFF"/>
+</svg>

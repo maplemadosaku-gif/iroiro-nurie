@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ながい しっぽの ディプロドクス</title>
+  <path id="tail" data-label="ながい しっぽ" data-paintable="true" d="M264,250Q327,257 368,166Q384,272 271,290Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M117,259a94,49 0 1,0 188,0a94,49 0 1,0 -188,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M130,248Q77,236 82,170L88,117H116L117,186Q112,215 151,226Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M58,108a45,27 0 1,0 90,0a45,27 0 1,0 -90,0Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M149,290h30v62h-30Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M244,290h30v62h-30Z" fill="#FFFFFF"/>
+  <path id="spot" data-label="もよう" data-paintable="true" d="M182,255a34,19 0 1,0 68,0a34,19 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M92,102a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M63,119L89,125" fill="none"/>
+</svg>

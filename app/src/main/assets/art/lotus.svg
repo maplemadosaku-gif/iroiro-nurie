@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>いけの はす</title>
+  <path id="leaf" data-label="はっぱ" data-paintable="true" d="M41,287Q65,226 172,244L203,276L217,244Q333,226 360,287Q333,339 200,330Q66,339 41,287Z" fill="#FFFFFF"/>
+  <path id="petal_l" data-label="はなびら" data-paintable="true" d="M200,249Q104,251 86,143Q153,151 200,249Z" fill="#FFFFFF"/>
+  <path id="petal_r" data-label="はなびら" data-paintable="true" d="M200,249Q296,251 314,143Q247,151 200,249Z" fill="#FFFFFF"/>
+  <path id="petal_l2" data-label="はなびら" data-paintable="true" d="M200,244Q126,217 143,102Q191,133 200,244Z" fill="#FFFFFF"/>
+  <path id="petal_r2" data-label="はなびら" data-paintable="true" d="M200,244Q274,217 257,102Q209,133 200,244Z" fill="#FFFFFF"/>
+  <path id="center" data-label="はなびら" data-paintable="true" d="M200,249Q147,194 200,69Q253,194 200,249Z" fill="#FFFFFF"/>
+</svg>

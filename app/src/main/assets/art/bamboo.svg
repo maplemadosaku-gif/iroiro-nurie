@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すくすく たけ</title>
+  <path id="stem1" data-label="たけ" data-paintable="true" d="M151,52h25v306h-25Z" fill="#FFFFFF"/>
+  <path id="stem2" data-label="たけ" data-paintable="true" d="M238,101h25v257h-25Z" fill="#FFFFFF"/>
+  <path id="nodes" data-label="" data-paintable="false" d="M151,124H176M151,202H176M151,280H176M238,167H263M238,240H263M238,313H263" fill="none"/>
+  <path id="leaf1" data-label="はっぱ" data-paintable="true" d="M151,168Q84,78 84,103Q96,138 151,168Z" fill="#FFFFFF"/>
+  <path id="leaf2" data-label="はっぱ" data-paintable="true" d="M176,206Q235,119 235,144Q247,179 176,206Z" fill="#FFFFFF"/>
+  <path id="leaf3" data-label="はっぱ" data-paintable="true" d="M263,255Q330,184 330,209Q342,244 263,255Z" fill="#FFFFFF"/>
+  <path id="leaf4" data-label="はっぱ" data-paintable="true" d="M238,303Q185,237 185,262Q197,297 238,303Z" fill="#FFFFFF"/>
+  <path id="leaf5" data-label="はっぱ" data-paintable="true" d="M151,92Q98,40 98,65Q110,100 151,92Z" fill="#FFFFFF"/>
+</svg>

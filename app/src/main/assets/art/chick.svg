@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぴよぴよ ひよこ</title>
+  <path id="feet" data-label="あし" data-paintable="true" d="M159,293L151,335L130,342L173,349L184,301H216L227,349L270,342L249,335L241,293Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M111,252a89,76 0 1,0 178,0a89,76 0 1,0 -178,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M125,155a75,75 0 1,0 150,0a75,75 0 1,0 -150,0Z" fill="#FFFFFF"/>
+  <path id="wing_l" data-label="つばさ" data-paintable="true" d="M89,240a24,42 0 1,0 48,0a24,42 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="wing_r" data-label="つばさ" data-paintable="true" d="M263,240a24,42 0 1,0 48,0a24,42 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="beak" data-label="くちばし" data-paintable="true" d="M183,169 L217,169 L200,193Z" fill="#FFFFFF"/>
+  <path id="crest" data-label="あたまの け" data-paintable="true" d="M182,85Q173,48 192,55L203,78Q221,45 230,65L217,87Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,143a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,143a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

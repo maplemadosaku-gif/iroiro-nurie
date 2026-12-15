@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>さやから えだまめ</title>
+  <path id="pod" data-label="さや" data-paintable="true" d="M56,268Q151,98 333,111Q319,293 87,303Z" fill="#FFFFFF"/>
+  <path id="inside" data-label="さやの なか" data-paintable="true" d="M89,269Q165,151 303,140Q282,270 103,282Z" fill="#FFFFFF"/>
+  <path id="pea1" data-label="まめ" data-paintable="true" d="M102,247a31,31 0 1,0 62,0a31,31 0 1,0 -62,0Z" fill="#FFFFFF"/>
+  <path id="pea2" data-label="まめ" data-paintable="true" d="M170,207a32,32 0 1,0 64,0a32,32 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="pea3" data-label="まめ" data-paintable="true" d="M241,174a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="stem" data-label="" data-paintable="false" d="M331,112L355,84" fill="none"/>
+</svg>

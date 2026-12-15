@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>さばくの サボテン</title>
+  <path id="pot" data-label="うえきばち" data-paintable="true" d="M130,267H270L254,350H146Z" fill="#FFFFFF"/>
+  <path id="plant" data-label="サボテン" data-paintable="true" d="M173,267V217H127Q91,217 91,182V141Q91,111 119,118Q139,120 139,145V172H173V103Q173,67 201,67Q229,67 229,103V158H264V132Q264,105 289,107Q311,109 311,134V179Q311,202 281,202H229V267Z" fill="#FFFFFF"/>
+  <path id="rim" data-label="はちの ふち" data-paintable="true" d="M119,264h162v22h-162Z" fill="#FFFFFF"/>
+  <path id="spines" data-label="" data-paintable="false" d="M188,109H210M187,151H210M187,197H210M187,239H210M107,155H125M278,143H297" fill="none"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>のんびり かめ</title>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M96,293a26,32 0 1,0 52,0a26,32 0 1,0 -52,0Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M224,293a26,32 0 1,0 52,0a26,32 0 1,0 -52,0Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M79,257 L41,286 L88,286Z" fill="#FFFFFF"/>
+  <path id="shell" data-label="こうら" data-paintable="true" d="M66,274Q62,132 185,132Q292,132 294,274Z" fill="#FFFFFF"/>
+  <path id="shell_center" data-label="こうらの まんなか" data-paintable="true" d="M149,189 L205,166 L248,204 L228,254 L163,254 L131,222Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M266,234a47,49 0 1,0 94,0a47,49 0 1,0 -94,0Z" fill="#FFFFFF"/>
+  <path id="shell_lines" data-label="" data-paintable="false" d="M149,189L122,151M205,166L220,139M248,204L284,187M228,254L236,273M163,254L160,273M131,222L72,222" fill="none"/>
+  <path id="eye" data-label="" data-paintable="false" d="M321,223a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M321,246Q335,259 345,243" fill="none"/>
+</svg>

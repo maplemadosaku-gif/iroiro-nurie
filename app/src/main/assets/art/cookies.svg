@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>さくさく クッキー</title>
+  <path id="plate" data-label="おさら" data-paintable="true" d="M47,295a153,43 0 1,0 306,0a153,43 0 1,0 -306,0Z" fill="#FFFFFF"/>
+  <path id="cookie_l" data-label="クッキー" data-paintable="true" d="M51,208a77,77 0 1,0 154,0a77,77 0 1,0 -154,0Z" fill="#FFFFFF"/>
+  <path id="cookie_r" data-label="クッキー" data-paintable="true" d="M198,225a69,69 0 1,0 138,0a69,69 0 1,0 -138,0Z" fill="#FFFFFF"/>
+  <path id="chip0" data-label="チョコ" data-paintable="true" d="M92,177a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip1" data-label="チョコ" data-paintable="true" d="M140,177a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip2" data-label="チョコ" data-paintable="true" d="M78,223a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip3" data-label="チョコ" data-paintable="true" d="M122,240a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip4" data-label="チョコ" data-paintable="true" d="M161,214a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip5" data-label="チョコ" data-paintable="true" d="M241,188a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip6" data-label="チョコ" data-paintable="true" d="M285,215a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip7" data-label="チョコ" data-paintable="true" d="M231,243a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="chip8" data-label="チョコ" data-paintable="true" d="M270,266a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+</svg>

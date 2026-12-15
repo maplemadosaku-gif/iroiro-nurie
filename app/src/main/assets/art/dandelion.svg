@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふわふわ たんぽぽ</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M195,181h10v176h-10Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M194,334L141,322L158,308L113,288L140,278L105,253L144,255L139,237L186,289Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M206,350L259,338L242,324L287,304L260,294L295,269L256,271L261,253L214,305Z" fill="#FFFFFF"/>
+  <path id="puff" data-label="わたげ" data-paintable="true" d="M112,144a88,88 0 1,0 176,0a88,88 0 1,0 -176,0Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M178,144a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="seeds" data-label="" data-paintable="false" d="M200,122V66M216,128L255,89M222,144H278M216,160L255,199M200,166V222M184,160L145,199M178,144H122M184,128L145,89" fill="none"/>
+</svg>

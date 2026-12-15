@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>しましま しまうま</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M124,260a96,54 0 1,0 192,0a96,54 0 1,0 -192,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M128,154H174L193,250L135,265Z" fill="#FFFFFF"/>
+  <path id="mane" data-label="たてがみ" data-paintable="true" d="M172,126L201,141L183,160L205,178L187,193L207,214L184,236L158,163Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M69,145a58,37 0 1,0 116,0a58,37 0 1,0 -116,0Z" fill="#FFFFFF"/>
+  <path id="ear" data-label="みみ" data-paintable="true" d="M133,93a13,29 0 1,0 26,0a13,29 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M150,299h26v58h-26Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M265,299h26v58h-26Z" fill="#FFFFFF"/>
+  <path id="stripe1" data-label="しま" data-paintable="true" d="M199,209 L218,207 L231,311 L211,311Z" fill="#FFFFFF"/>
+  <path id="stripe2" data-label="しま" data-paintable="true" d="M248,208 L268,216 L278,301 L259,309Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M115,136a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M76,158L100,162" fill="none"/>
+</svg>

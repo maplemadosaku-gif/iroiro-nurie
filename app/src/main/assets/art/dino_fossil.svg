@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はっけん きょうりゅうの ほね</title>
+  <path id="rock" data-label="いし" data-paintable="true" d="M61,72L297,55L350,123L334,315L260,356L70,334L35,210Z" fill="#FFFFFF"/>
+  <path id="skull" data-label="あたまの ほね" data-paintable="true" d="M94,138L145,108L180,130L166,174L96,177Z" fill="#FFFFFF"/>
+  <path id="eye_hole" data-label="めの あな" data-paintable="true" d="M131,143a13,13 0 1,0 26,0a13,13 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="spine" data-label="せぼね" data-paintable="true" d="M171,165L270,232L260,247L158,180Z" fill="#FFFFFF"/>
+  <path id="ribs" data-label="あばら" data-paintable="true" d="M185,200L172,247L189,263L214,244L229,277L248,264L233,215L219,207L220,244L203,229L200,204Z" fill="#FFFFFF"/>
+  <path id="leg1" data-label="あしの ほね" data-paintable="true" d="M183,264 L161,304 L176,313 L202,275Z" fill="#FFFFFF"/>
+  <path id="leg2" data-label="あしの ほね" data-paintable="true" d="M249,262 L273,303 L291,296 L266,253Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽの ほね" data-paintable="true" d="M271,231 L308,213 L318,228 L281,249Z" fill="#FFFFFF"/>
+</svg>

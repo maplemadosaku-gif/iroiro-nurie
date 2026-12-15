@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ころんと みかん</title>
+  <path id="fruit" data-label="みかん" data-paintable="true" d="M88,225a112,104 0 1,0 224,0a112,104 0 1,0 -224,0Z" fill="#FFFFFF"/>
+  <path id="stem" data-label="へた" data-paintable="true" d="M173,123a27,13 0 1,0 54,0a27,13 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="leaf" data-label="はっぱ" data-paintable="true" d="M207,121Q263,64 263,89Q275,124 207,121Z" fill="#FFFFFF"/>
+  <path id="shine" data-label="ひかり" data-paintable="true" d="M113,197a12,26 0 1,0 24,0a12,26 0 1,0 -24,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,227a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,227a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,261Q200,278 212,261" fill="none"/>
+</svg>

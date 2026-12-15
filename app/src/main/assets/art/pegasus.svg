@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>そらとぶ ペガサス</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M139,262a84,48 0 1,0 168,0a84,48 0 1,0 -168,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M136,148H176L190,253L141,270Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M117,100Q157,92 180,126L174,170Q114,201 81,175Q63,152 89,129Z" fill="#FFFFFF"/>
+  <path id="ear" data-label="みみ" data-paintable="true" d="M134,86a11,29 0 1,0 22,0a11,29 0 1,0 -22,0Z" fill="#FFFFFF"/>
+  <path id="wing" data-label="つばさ" data-paintable="true" d="M205,234Q208,154 295,90L279,144L324,121L295,174L341,159Q309,232 239,260Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M154,297h25v61h-25Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M263,297h25v61h-25Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M296,247Q357,240 346,326L319,323Q332,275 292,271Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M133,134a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="feathers" data-label="" data-paintable="false" d="M239,226L288,157M259,235L307,193" fill="none"/>
+</svg>

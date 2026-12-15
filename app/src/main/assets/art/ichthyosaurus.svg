@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すいすい イクチオサウルス</title>
+  <path id="tail" data-label="おびれ" data-paintable="true" d="M286,219 L347,150 L337,222 L365,292 L287,259Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M44,207L93,190Q189,128 288,220L300,254Q205,295 101,239L43,228Z" fill="#FFFFFF"/>
+  <path id="fin_top" data-label="せびれ" data-paintable="true" d="M177,169 L200,111 L229,187Z" fill="#FFFFFF"/>
+  <path id="fin_bottom" data-label="ひれ" data-paintable="true" d="M150,241 L152,313 L212,265Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M48,221Q166,196 292,244L300,254Q205,295 101,239L43,228Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M102,205a6,6 0 1,0 12,0a6,6 0 1,0 -12,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M43,220L91,226" fill="none"/>
+</svg>

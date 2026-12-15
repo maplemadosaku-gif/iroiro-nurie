@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ほしを みる ぼうえんきょう</title>
+  <path id="tube" data-label="ぼうえんきょう" data-paintable="true" d="M80,147 L292,78 L319,149 L105,218Z" fill="#FFFFFF"/>
+  <path id="lens" data-label="レンズ" data-paintable="true" d="M279,113a25,40 0 1,0 50,0a25,40 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="eyepiece" data-label="のぞく ところ" data-paintable="true" d="M63,172 L86,163 L99,198 L76,207Z" fill="#FFFFFF"/>
+  <path id="mount" data-label="だい" data-paintable="true" d="M179,198h37v35h-37Z" fill="#FFFFFF"/>
+  <path id="tripod" data-label="あし" data-paintable="true" d="M188,232L121,354H141L200,250L259,354H279L212,232Z" fill="#FFFFFF"/>
+  <path id="star" data-label="ほし" data-paintable="true" d="M84.0,49.0 L90.88,65.53 L108.73,66.97 L95.13,78.62 L99.28,96.03 L84.0,86.7 L68.72,96.03 L72.87,78.62 L59.27,66.97 L77.12,65.53Z" fill="#FFFFFF"/>
+  <path id="moon" data-label="つき" data-paintable="true" d="M325,269Q276,285 286,321Q308,356 344,333Q292,332 325,269Z" fill="#FFFFFF"/>
+</svg>

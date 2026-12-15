@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にじの ユニコーン</title>
+  <path id="mane" data-label="たてがみ" data-paintable="true" d="M244,139Q340,141 333,206Q372,253 314,276Q343,333 276,346L226,272Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M127,277a76,61 0 1,0 152,0a76,61 0 1,0 -152,0Z" fill="#FFFFFF"/>
+  <path id="legs_l" data-label="あし" data-paintable="true" d="M155,310h31v48h-31Z" fill="#FFFFFF"/>
+  <path id="legs_r" data-label="あし" data-paintable="true" d="M221,310h31v48h-31Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M221,173L178,198L166,272Q195,294 236,274Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M185,119Q219,89 252,126L273,185Q281,212 241,219L178,204Q145,183 165,158Z" fill="#FFFFFF"/>
+  <path id="ear" data-label="みみ" data-paintable="true" d="M217,118 L223,75 L246,123Z" fill="#FFFFFF"/>
+  <path id="horn" data-label="つの" data-paintable="true" d="M180,130 L162,62 L204,118Z" fill="#FFFFFF"/>
+  <path id="forelock" data-label="まえがみ" data-paintable="true" d="M173,132Q174,92 213,107L233,135L205,154L196,132Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M220,163a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M251,193Q239,203 228,195" fill="none"/>
+</svg>

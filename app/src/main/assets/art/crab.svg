@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ちょきちょき かに</title>
+  <path id="legs" data-label="あし" data-paintable="true" d="M117,238L58,216L43,236L101,256L46,272L55,293L118,273L82,318L102,331L144,283H256L298,331L318,318L282,273L345,293L354,272L299,256L357,236L342,216L283,238Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M95,244a105,66 0 1,0 210,0a105,66 0 1,0 -210,0Z" fill="#FFFFFF"/>
+  <path id="claw_l" data-label="はさみ" data-paintable="true" d="M98,225Q21,199 36,123L67,164L82,113Q125,179 98,225Z" fill="#FFFFFF"/>
+  <path id="claw_r" data-label="はさみ" data-paintable="true" d="M302,225Q379,199 364,123L333,164L318,113Q275,179 302,225Z" fill="#FFFFFF"/>
+  <path id="eye_stalk_l" data-label="め" data-paintable="true" d="M146,173a15,31 0 1,0 30,0a15,31 0 1,0 -30,0Z" fill="#FFFFFF"/>
+  <path id="eye_stalk_r" data-label="め" data-paintable="true" d="M224,173a15,31 0 1,0 30,0a15,31 0 1,0 -30,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M157,156a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M235,156a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,257Q200,274 212,257" fill="none"/>
+</svg>

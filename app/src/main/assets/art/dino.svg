@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にこにこ きょうりゅう</title>
+  <path id="spikes" data-label="せなかの とげ" data-paintable="true" d="M156,224 L141,190 L178,188 L166,150 L202,156 L209,120 L238,147 L267,124 L279,162 L309,165 L295,197Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M261,244 Q310,282 353,243 Q345,311 270,310Z" fill="#FFFFFF"/>
+  <path id="back_leg" data-label="うしろの あし" data-paintable="true" d="M233,290 H282 L292,341 Q269,357 240,341Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M125,205 Q164,158 241,169 Q309,192 293,261 Q283,318 212,326 L151,305Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くびと あたま" data-paintable="true" d="M152,288 Q104,292 104,220 L102,176 Q59,180 54,144 Q49,102 100,98 Q145,98 150,139 L165,243Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M158,221 Q203,201 240,230 Q267,259 233,297 Q199,321 158,288Z" fill="#FFFFFF"/>
+  <path id="front_leg" data-label="まえの あし" data-paintable="true" d="M116,277 Q136,270 158,285 L162,341 Q138,354 113,341Z" fill="#FFFFFF"/>
+  <path id="cheek" data-label="ほっぺ" data-paintable="true" d="M66,148a12,8 0 1,0 24,0a12,8 0 1,0 -24,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M105,125a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M60,156 Q80,172 96,157" fill="none"/>
+  <path id="toes" data-label="" data-paintable="false" d="M125,333 V343 M139,333 V345 M255,332 V344 M270,332 V346" fill="none"/>
+</svg>

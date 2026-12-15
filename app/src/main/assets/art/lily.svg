@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すらり ゆり</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M192,188h16v168h-16Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M192,319Q124,239 124,264Q136,299 192,319Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M208,341Q275,267 275,292Q287,327 208,341Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="おはな" data-paintable="true" d="M200,157Q143,114 101,99Q101,164 160,185Q126,234 151,253L200,200L249,253Q274,234 240,185Q299,164 299,99Q257,114 200,157Q219,86 200,58Q181,86 200,157Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M183,180a17,24 0 1,0 34,0a17,24 0 1,0 -34,0Z" fill="#FFFFFF"/>
+</svg>

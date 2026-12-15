@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おやすみ おつきさま</title>
+  <path id="moon" data-label="つき" data-paintable="true" d="M265,62A141,141 0 1,0 310,312Q157,327 150,194Q142,111 265,62Z" fill="#FFFFFF"/>
+  <path id="star_l" data-label="ほし" data-paintable="true" d="M299.0,88.0 L308.79,111.53 L334.19,113.57 L314.84,130.15 L320.75,154.93 L299.0,141.65 L277.25,154.93 L283.16,130.15 L263.81,113.57 L289.21,111.53Z" fill="#FFFFFF"/>
+  <path id="star_r" data-label="ほし" data-paintable="true" d="M325.0,201.0 L332.14,218.17 L350.68,219.66 L336.56,231.75 L340.87,249.84 L325.0,240.15 L309.13,249.84 L313.44,231.75 L299.32,219.66 L317.86,218.17Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M89,222Q102,231 112,219" fill="none"/>
+  <path id="smile" data-label="" data-paintable="false" d="M111,250Q126,267 142,251" fill="none"/>
+  <path id="hat" data-label="ぼうし" data-paintable="true" d="M109,137Q86,40 203,42L181,81Q131,74 133,143Z" fill="#FFFFFF"/>
+</svg>

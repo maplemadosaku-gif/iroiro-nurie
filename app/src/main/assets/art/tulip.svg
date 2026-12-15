@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はるの チューリップ</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M191,203h18v150h-18Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M191,330Q100,313 105,235Q172,252 191,330Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M209,345Q300,328 295,250Q228,267 209,345Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="おはな" data-paintable="true" d="M107,97L160,125L200,74L240,125L293,97Q303,223 200,230Q97,223 107,97Z" fill="#FFFFFF"/>
+  <path id="petals" data-label="" data-paintable="false" d="M160,125Q147,178 176,211M240,125Q253,178 224,211" fill="none"/>
+</svg>

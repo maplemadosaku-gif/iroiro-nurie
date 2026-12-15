@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>こどもと マイアサウラ</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M244,268Q314,296 352,246Q350,323 246,323Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M141,252a64,76 0 1,0 128,0a64,76 0 1,0 -128,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M162,150H203L224,219L160,235Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M101,137Q132,101 181,118L206,152L190,179H112Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M166,299L165,336H137V356H198L209,303Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M224,300L244,337H222V356H282L266,298Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M181,217L134,229L137,248L191,240Z" fill="#FFFFFF"/>
+  <path id="egg" data-label="たまご" data-paintable="true" d="M47,299a38,50 0 1,0 76,0a38,50 0 1,0 -76,0Z" fill="#FFFFFF"/>
+  <path id="baby" data-label="たまごの あかちゃん" data-paintable="true" d="M61,270a23,23 0 1,0 46,0a23,23 0 1,0 -46,0Z" fill="#FFFFFF"/>
+  <path id="shell" data-label="たまごの から" data-paintable="true" d="M49,296L68,288L85,303L104,286L123,296Q121,346 85,349Q49,343 49,296Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M156,137a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M105,163L141,171" fill="none"/>
+</svg>

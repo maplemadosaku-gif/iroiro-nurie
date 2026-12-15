@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>もーもー うし</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M120,288a80,63 0 1,0 160,0a80,63 0 1,0 -160,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="ひだりの あし" data-paintable="true" d="M117,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="みぎの あし" data-paintable="true" d="M219,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="horn_l" data-label="つの" data-paintable="true" d="M140,108 L129,64 L166,101Z" fill="#FFFFFF"/>
+  <path id="horn_r" data-label="つの" data-paintable="true" d="M260,108 L271,64 L234,101Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M71,149a37,19 0 1,0 74,0a37,19 0 1,0 -74,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M255,149a37,19 0 1,0 74,0a37,19 0 1,0 -74,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M113,170a87,78 0 1,0 174,0a87,78 0 1,0 -174,0Z" fill="#FFFFFF"/>
+  <path id="patch" data-label="もよう" data-paintable="true" d="M126,146a25,31 0 1,0 50,0a25,31 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="muzzle" data-label="くちもと" data-paintable="true" d="M138,218a62,30 0 1,0 124,0a62,30 0 1,0 -124,0Z" fill="#FFFFFF"/>
+  <path id="nostril_l" data-label="" data-paintable="false" d="M176,213a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="nostril_r" data-label="" data-paintable="false" d="M214,213a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,161a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,161a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

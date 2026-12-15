@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すいすい とんぼ</title>
+  <path id="wing_l1" data-label="はね" data-paintable="true" d="M35,141a77,27 0 1,0 154,0a77,27 0 1,0 -154,0Z" fill="#FFFFFF"/>
+  <path id="wing_l2" data-label="はね" data-paintable="true" d="M35,208a77,27 0 1,0 154,0a77,27 0 1,0 -154,0Z" fill="#FFFFFF"/>
+  <path id="wing_r1" data-label="はね" data-paintable="true" d="M211,141a77,27 0 1,0 154,0a77,27 0 1,0 -154,0Z" fill="#FFFFFF"/>
+  <path id="wing_r2" data-label="はね" data-paintable="true" d="M211,208a77,27 0 1,0 154,0a77,27 0 1,0 -154,0Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M182,239a18,100 0 1,0 36,0a18,100 0 1,0 -36,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M167,112a33,31 0 1,0 66,0a33,31 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="め" data-paintable="true" d="M158,97a19,19 0 1,0 38,0a19,19 0 1,0 -38,0Z" fill="#FFFFFF"/>
+  <path id="eye_r" data-label="め" data-paintable="true" d="M204,97a19,19 0 1,0 38,0a19,19 0 1,0 -38,0Z" fill="#FFFFFF"/>
+  <path id="pupil_l" data-label="" data-paintable="false" d="M172,97a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="pupil_r" data-label="" data-paintable="false" d="M218,97a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="segments" data-label="" data-paintable="false" d="M184,207H216M183,241H217M185,275H215M190,308H210" fill="none"/>
+</svg>

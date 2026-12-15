@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おさんぽ アロサウルス</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M244,268Q314,296 352,246Q350,323 246,323Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M141,252a64,76 0 1,0 128,0a64,76 0 1,0 -128,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M162,150H203L224,219L160,235Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M74,136Q114,91 185,112Q219,141 187,175L89,175Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M166,299L165,336H137V356H198L209,303Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M224,300L244,337H222V356H282L266,298Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M181,217L134,229L137,248L191,240Z" fill="#FFFFFF"/>
+  <path id="ridge" data-label="めのうえの とさか" data-paintable="true" d="M138,113 L151,90 L169,113Z" fill="#FFFFFF"/>
+  <path id="spots" data-label="もよう" data-paintable="true" d="M208,251a18,30 0 1,0 36,0a18,30 0 1,0 -36,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M148,132a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="teeth" data-label="" data-paintable="false" d="M84,158L96,170L108,158L120,170L132,158" fill="none"/>
+</svg>

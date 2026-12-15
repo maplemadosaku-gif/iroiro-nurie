@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>とげとげ パイナップル</title>
+  <path id="leaves" data-label="はっぱ" data-paintable="true" d="M157,136L100,71L170,88L176,33L207,80L251,40L243,96L300,80L247,144Z" fill="#FFFFFF"/>
+  <path id="fruit" data-label="み" data-paintable="true" d="M131,133Q200,104 269,133L284,279Q279,347 200,353Q121,347 116,279Z" fill="#FFFFFF"/>
+  <path id="pattern" data-label="" data-paintable="false" d="M124,181L251,329M137,143L280,288M119,235L210,349M149,329L276,181M120,288L263,143M190,349L281,235" fill="none"/>
+  <path id="label" data-label="まんなかの もよう" data-paintable="true" d="M159,245a41,32 0 1,0 82,0a41,32 0 1,0 -82,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M179,239a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M213,239a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,260Q200,277 212,260" fill="none"/>
+</svg>

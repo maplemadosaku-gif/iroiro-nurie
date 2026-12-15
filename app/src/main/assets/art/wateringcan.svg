@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おはなに じょうろ</title>
+  <path id="handle" data-label="とって" data-paintable="true" d="M244,156Q340,128 338,226Q327,276 267,247L273,226Q308,242 316,215Q321,165 268,178Z" fill="#FFFFFF"/>
+  <path id="can" data-label="じょうろ" data-paintable="true" d="M122,147h151v165h-151Z" fill="#FFFFFF"/>
+  <path id="spout" data-label="そそぎぐち" data-paintable="true" d="M122,224 L71,171 L55,184 L122,279Z" fill="#FFFFFF"/>
+  <path id="nozzle" data-label="はすくち" data-paintable="true" d="M72,166 L51,194 L32,179 L52,151Z" fill="#FFFFFF"/>
+  <path id="lid" data-label="ふた" data-paintable="true" d="M122,145a76,19 0 1,0 152,0a76,19 0 1,0 -152,0Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="マーク" data-paintable="true" d="M197.0,195.0 L208.37,222.35 L237.9,224.71 L215.4,243.98 L222.27,272.79 L197.0,257.35 L171.73,272.79 L178.6,243.98 L156.1,224.71 L185.63,222.35Z" fill="#FFFFFF"/>
+  <path id="water" data-label="" data-paintable="false" d="M40,218L25,247M58,234L45,266M76,249L64,281" fill="none"/>
+</svg>

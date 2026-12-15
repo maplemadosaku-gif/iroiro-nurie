@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あめの ながぐつ</title>
+  <path id="boot_l" data-label="ひだりの ながぐつ" data-paintable="true" d="M82,114H167L157,266Q223,269 203,318H69L66,293Z" fill="#FFFFFF"/>
+  <path id="boot_r" data-label="みぎの ながぐつ" data-paintable="true" d="M239,96H320L314,253Q367,258 355,308H226L222,281Z" fill="#FFFFFF"/>
+  <path id="rim_l" data-label="ふち" data-paintable="true" d="M74,107h101v23h-101Z" fill="#FFFFFF"/>
+  <path id="rim_r" data-label="ふち" data-paintable="true" d="M231,89h97v23h-97Z" fill="#FFFFFF"/>
+  <path id="star" data-label="もよう" data-paintable="true" d="M117.0,182.0 L124.14,199.17 L142.68,200.66 L128.56,212.75 L132.87,230.84 L117.0,221.15 L101.13,230.84 L105.44,212.75 L91.32,200.66 L109.86,199.17Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="もよう" data-paintable="true" d="M249,186a25,25 0 1,0 50,0a25,25 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="sole_l" data-label="くつぞこ" data-paintable="true" d="M68,309h135v16h-135Z" fill="#FFFFFF"/>
+  <path id="sole_r" data-label="くつぞこ" data-paintable="true" d="M226,300h130v16h-130Z" fill="#FFFFFF"/>
+</svg>

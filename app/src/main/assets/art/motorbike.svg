@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぶんぶん オートバイ</title>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M43,291a46,46 0 1,0 92,0a46,46 0 1,0 -92,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M69.68,291a19.32,19.32 0 1,0 38.64,0a19.32,19.32 0 1,0 -38.64,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M263,291a46,46 0 1,0 92,0a46,46 0 1,0 -92,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M289.68,291a19.32,19.32 0 1,0 38.64,0a19.32,19.32 0 1,0 -38.64,0Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M94,243L159,184H224L255,226L215,284H148Z" fill="#FFFFFF"/>
+  <path id="seat" data-label="シート" data-paintable="true" d="M107,178h103v17h-103Z" fill="#FFFFFF"/>
+  <path id="fork" data-label="ハンドルの ぼう" data-paintable="true" d="M276,165 L291,161 L317,291 L302,294Z" fill="#FFFFFF"/>
+  <path id="tank" data-label="タンク" data-paintable="true" d="M174,212a43,27 0 1,0 86,0a43,27 0 1,0 -86,0Z" fill="#FFFFFF"/>
+  <path id="handle" data-label="" data-paintable="false" d="M285,165L268,134H247" fill="none"/>
+  <path id="light" data-label="ライト" data-paintable="true" d="M273,184a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="engine" data-label="エンジン" data-paintable="true" d="M158,239h54v40h-54Z" fill="#FFFFFF"/>
+</svg>

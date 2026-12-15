@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すっぱい レモン</title>
+  <path id="fruit" data-label="レモン" data-paintable="true" d="M72,211Q95,122 195,133Q267,130 315,212Q346,221 329,239L309,244Q255,320 162,306Q93,289 77,245Q46,234 72,211Z" fill="#FFFFFF"/>
+  <path id="leaf" data-label="はっぱ" data-paintable="true" d="M157,135Q156,72 229,72Q224,123 157,135Z" fill="#FFFFFF"/>
+  <path id="shine" data-label="ひかり" data-paintable="true" d="M106,200a13,27 0 1,0 26,0a13,27 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,226a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,226a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,255Q200,272 212,255" fill="none"/>
+</svg>

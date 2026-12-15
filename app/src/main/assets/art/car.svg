@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おでかけ くるま</title>
+  <path id="roof" data-label="やね" data-paintable="true" d="M103,204 L137,128 Q143,115 163,115 H244 Q261,115 270,132 L305,204Z" fill="#FFFFFF"/>
+  <path id="left_window" data-label="ひだりの まど" data-paintable="true" d="M126,193 L150,138 H190 V193Z" fill="#FFFFFF"/>
+  <path id="right_window" data-label="みぎの まど" data-paintable="true" d="M209,138 H248 L279,193 H209Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M72,203 H316 Q343,203 349,228 L352,285 Q345,299 326,299 H76 Q49,299 48,278 V231 Q48,206 72,203Z" fill="#FFFFFF"/>
+  <path id="left_light" data-label="ひだりの ライト" data-paintable="true" d="M49,227 H79 Q91,227 91,241 Q91,255 79,255 H49Z" fill="#FFFFFF"/>
+  <path id="right_light" data-label="みぎの ライト" data-paintable="true" d="M321,226 H347 L350,255 H321 Q307,241 321,226Z" fill="#FFFFFF"/>
+  <path id="left_wheel" data-label="ひだりの タイヤ" data-paintable="true" d="M77,297a35,35 0 1,0 70,0a35,35 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="right_wheel" data-label="みぎの タイヤ" data-paintable="true" d="M254,297a35,35 0 1,0 70,0a35,35 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="left_hub" data-label="ひだりの ホイール" data-paintable="true" d="M97,297a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z" fill="#FFFFFF"/>
+  <path id="right_hub" data-label="みぎの ホイール" data-paintable="true" d="M274,297a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z" fill="#FFFFFF"/>
+  <path id="door" data-label="" data-paintable="false" d="M201,205 V281 M214,222 H236" fill="none"/>
+  <path id="bumper" data-label="" data-paintable="false" d="M53,275 H73 M330,275 H350" fill="none"/>
+</svg>

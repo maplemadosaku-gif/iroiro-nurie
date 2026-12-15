@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>こんがり トースト</title>
+  <path id="crust" data-label="パンのみみ" data-paintable="true" d="M90,144Q64,83 125,66Q200,43 275,66Q336,83 310,144V330H90Z" fill="#FFFFFF"/>
+  <path id="bread" data-label="パン" data-paintable="true" d="M111,143Q87,103 137,87Q200,69 263,87Q313,103 289,143V310H111Z" fill="#FFFFFF"/>
+  <path id="butter" data-label="バター" data-paintable="true" d="M167,132 L227,123 L240,177 L179,189Z" fill="#FFFFFF"/>
+  <path id="face" data-label="" data-paintable="false" d="M149,226Q161,214 173,226M227,226Q239,214 251,226M177,255Q200,279 223,255" fill="none"/>
+</svg>

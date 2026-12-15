@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すいすい キックボード</title>
+  <path id="deck" data-label="のる ところ" data-paintable="true" d="M92,276h198v22h-198Z" fill="#FFFFFF"/>
+  <path id="stem" data-label="ハンドルの ぼう" data-paintable="true" d="M272,276 L250,100 L267,98 L289,276Z" fill="#FFFFFF"/>
+  <path id="handle" data-label="ハンドル" data-paintable="true" d="M216,87h82v18h-82Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M85,307a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M98.92,307a10.08,10.08 0 1,0 20.16,0a10.08,10.08 0 1,0 -20.16,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M262,307a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M275.92,307a10.08,10.08 0 1,0 20.16,0a10.08,10.08 0 1,0 -20.16,0Z" fill="#FFFFFF"/>
+  <path id="grip" data-label="にぎる ところ" data-paintable="true" d="M213,85h25v23h-25Z" fill="#FFFFFF"/>
+</svg>

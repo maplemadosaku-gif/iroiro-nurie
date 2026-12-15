@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>みなみの やし</title>
+  <path id="trunk" data-label="みき" data-paintable="true" d="M169,351L191,159L215,154L221,351Z" fill="#FFFFFF"/>
+  <path id="leaves" data-label="はっぱ" data-paintable="true" d="M200,154Q112,140 58,197Q74,95 167,121Q97,75 80,87Q124,30 200,115Q270,38 324,66Q263,93 236,128Q329,88 356,168Q289,138 230,157Q284,173 293,232Q237,199 200,154Z" fill="#FFFFFF"/>
+  <path id="coconut_l" data-label="やしの み" data-paintable="true" d="M158,166a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="coconut_r" data-label="やしの み" data-paintable="true" d="M200,173a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="bark" data-label="" data-paintable="false" d="M183,222L217,230M178,270L219,278M174,319L221,327" fill="none"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>こんにちは ロボット</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M135,204h130v104h-130Z" fill="#FFFFFF"/>
+  <path id="arm_l" data-label="うで" data-paintable="true" d="M89,215h37v79h-37Z" fill="#FFFFFF"/>
+  <path id="arm_r" data-label="うで" data-paintable="true" d="M274,215h37v79h-37Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M145,306h38v53h-38Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M217,306h38v53h-38Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M112,89h176v111h-176Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="め" data-paintable="true" d="M138,132a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="eye_r" data-label="め" data-paintable="true" d="M220,132a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="mouth" data-label="くち" data-paintable="true" d="M160,169h80v17h-80Z" fill="#FFFFFF"/>
+  <path id="panel" data-label="おなか" data-paintable="true" d="M155,228h90v55h-90Z" fill="#FFFFFF"/>
+  <path id="antenna" data-label="アンテナ" data-paintable="true" d="M193,60h14v29h-14Z" fill="#FFFFFF"/>
+  <path id="tip" data-label="アンテナの さき" data-paintable="true" d="M187,47a13,13 0 1,0 26,0a13,13 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="button" data-label="ボタン" data-paintable="true" d="M187,255a13,13 0 1,0 26,0a13,13 0 1,0 -26,0Z" fill="#FFFFFF"/>
+</svg>

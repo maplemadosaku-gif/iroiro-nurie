@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おひめさまの ドレス</title>
+  <path id="skirt" data-label="スカート" data-paintable="true" d="M171,217H229L300,350Q200,379 100,350Z" fill="#FFFFFF"/>
+  <path id="bodice" data-label="ドレス" data-paintable="true" d="M165,177 L235,177 L229,217 L171,217Z" fill="#FFFFFF"/>
+  <path id="hair" data-label="かみ" data-paintable="true" d="M134,117a66,69 0 1,0 132,0a66,69 0 1,0 -132,0Z" fill="#FFFFFF"/>
+  <path id="face" data-label="かお" data-paintable="true" d="M156,131a44,49 0 1,0 88,0a44,49 0 1,0 -88,0Z" fill="#FFFFFF"/>
+  <path id="crown" data-label="おうかん" data-paintable="true" d="M165,84L156,49L185,63L200,33L215,63L244,49L235,84Z" fill="#FFFFFF"/>
+  <path id="ribbon" data-label="リボン" data-paintable="true" d="M200,222L160,201V243L200,222L240,201V243Z" fill="#FFFFFF"/>
+  <path id="panel" data-label="スカートの もよう" data-paintable="true" d="M184,243 L216,243 L241,359 L159,359Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M179,127a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M213,127a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,150Q200,167 212,150" fill="none"/>
+  <path id="arms" data-label="" data-paintable="false" d="M165,185L124,226M235,185L276,226" fill="none"/>
+</svg>

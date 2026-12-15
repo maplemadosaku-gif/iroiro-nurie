@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ゆらゆら くらげ</title>
+  <path id="tentacle0" data-label="あし" data-paintable="true" d="M107,227Q83,277 111,304Q127,331 105,355L121,358Q149,325 127,296Q104,267 125,227Z" fill="#FFFFFF"/>
+  <path id="tentacle1" data-label="あし" data-paintable="true" d="M157,227Q133,277 161,304Q177,331 155,355L171,358Q199,325 177,296Q154,267 175,227Z" fill="#FFFFFF"/>
+  <path id="tentacle2" data-label="あし" data-paintable="true" d="M207,227Q183,277 211,304Q227,331 205,355L221,358Q249,325 227,296Q204,267 225,227Z" fill="#FFFFFF"/>
+  <path id="tentacle3" data-label="あし" data-paintable="true" d="M257,227Q233,277 261,304Q277,331 255,355L271,358Q299,325 277,296Q254,267 275,227Z" fill="#FFFFFF"/>
+  <path id="bell" data-label="かさ" data-paintable="true" d="M65,222Q78,85 200,85Q322,85 335,222L307,238L279,222L252,239L225,223L199,240L173,224L145,240L118,223L92,237Z" fill="#FFFFFF"/>
+  <path id="shine" data-label="ひかり" data-paintable="true" d="M111,145a20,13 0 1,0 40,0a20,13 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,178a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,178a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,201Q200,218 212,201" fill="none"/>
+</svg>

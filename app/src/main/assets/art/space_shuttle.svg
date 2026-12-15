@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うちゅうの スペースシャトル</title>
+  <path id="boost_l" data-label="ロケット" data-paintable="true" d="M111,150h35v179h-35Z" fill="#FFFFFF"/>
+  <path id="boost_r" data-label="ロケット" data-paintable="true" d="M254,150h35v179h-35Z" fill="#FFFFFF"/>
+  <path id="wing_l" data-label="つばさ" data-paintable="true" d="M168,194 L63,318 L168,303Z" fill="#FFFFFF"/>
+  <path id="wing_r" data-label="つばさ" data-paintable="true" d="M232,194 L337,318 L232,303Z" fill="#FFFFFF"/>
+  <path id="body" data-label="きたい" data-paintable="true" d="M169,309V153Q169,86 200,48Q231,86 231,153V309Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M177,126H223V153H177Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="おびれ" data-paintable="true" d="M200,232 L185,322 L215,322Z" fill="#FFFFFF"/>
+  <path id="flame" data-label="ほのお" data-paintable="true" d="M181,325H219L226,365L200,350L174,365Z" fill="#FFFFFF"/>
+</svg>

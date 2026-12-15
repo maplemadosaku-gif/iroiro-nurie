@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おすわり ねこ</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M267,319 C345,336 365,259 326,245 C304,238 295,263 313,274 C331,286 303,301 272,282Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M147,220 Q113,252 126,330 Q200,363 274,330 Q287,252 253,220Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M157,293a43,49 0 1,0 86,0a43,49 0 1,0 -86,0Z" fill="#FFFFFF"/>
+  <path id="left_paw" data-label="ひだりの あし" data-paintable="true" d="M106,334a35,20 0 1,0 70,0a35,20 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="right_paw" data-label="みぎの あし" data-paintable="true" d="M224,334a35,20 0 1,0 70,0a35,20 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M112,152 L102,65 Q102,51 117,60 L163,92 Q200,77 237,92 L283,60 Q298,51 298,65 L288,152 Q309,234 200,247 Q91,234 112,152Z" fill="#FFFFFF"/>
+  <path id="left_ear" data-label="ひだりの みみ" data-paintable="true" d="M119,81 L151,103 L124,125Z" fill="#FFFFFF"/>
+  <path id="right_ear" data-label="みぎの みみ" data-paintable="true" d="M281,81 L249,103 L276,125Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="おはな" data-paintable="true" d="M188,174 Q200,166 212,174 L200,187Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M151,159a5,8 0 1,0 10,0a5,8 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M239,159a5,8 0 1,0 10,0a5,8 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M200,187 L200,196 Q188,213 177,198 M200,196 Q212,213 223,198" fill="none"/>
+  <path id="whiskers" data-label="" data-paintable="false" d="M132,185 L94,177 M132,199 L96,207 M268,185 L306,177 M268,199 L304,207" fill="none"/>
+  <path id="toes" data-label="" data-paintable="false" d="M136,332 V342 M148,332 V342 M253,332 V342 M265,332 V342" fill="none"/>
+</svg>

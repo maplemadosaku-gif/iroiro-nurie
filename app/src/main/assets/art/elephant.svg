@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぱおーん ぞう</title>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M39,184a66,79 0 1,0 132,0a66,79 0 1,0 -132,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M229,184a66,79 0 1,0 132,0a66,79 0 1,0 -132,0Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M111,285a89,61 0 1,0 178,0a89,61 0 1,0 -178,0Z" fill="#FFFFFF"/>
+  <path id="feet_l" data-label="あし" data-paintable="true" d="M125,309h51v40h-51Z" fill="#FFFFFF"/>
+  <path id="feet_r" data-label="あし" data-paintable="true" d="M224,309h51v40h-51Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M108,166a92,88 0 1,0 184,0a92,88 0 1,0 -184,0Z" fill="#FFFFFF"/>
+  <path id="trunk" data-label="はな" data-paintable="true" d="M174,195H226V274Q226,311 257,285L275,305Q205,361 174,291Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M148,164a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M242,164a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="creases" data-label="" data-paintable="false" d="M182,228H214M182,248H214" fill="none"/>
+</svg>

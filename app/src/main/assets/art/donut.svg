@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>まあるい ドーナツ</title>
+  <path id="dough" data-label="ドーナツ" data-paintable="true" d="M74,209a126,126 0 1,0 252,0a126,126 0 1,0 -252,0Z" fill="#FFFFFF"/>
+  <path id="icing" data-label="クリーム" data-paintable="true" d="M89,204Q78,139 131,115Q199,72 267,112Q327,145 309,206Q280,239 267,214Q239,246 219,221Q191,244 166,222Q137,248 120,217Q102,235 89,204Z" fill="#FFFFFF"/>
+  <path id="hole" data-label="あな" data-paintable="true" d="M160,209a40,40 0 1,0 80,0a40,40 0 1,0 -80,0Z" fill="#FFFFFF"/>
+  <path id="sprinkle0" data-label="かざり" data-paintable="true" d="M131,149h18v8h-18Z" fill="#FFFFFF"/>
+  <path id="sprinkle1" data-label="かざり" data-paintable="true" d="M190,122h18v8h-18Z" fill="#FFFFFF"/>
+  <path id="sprinkle2" data-label="かざり" data-paintable="true" d="M251,155h18v8h-18Z" fill="#FFFFFF"/>
+  <path id="sprinkle3" data-label="かざり" data-paintable="true" d="M106,192h18v8h-18Z" fill="#FFFFFF"/>
+  <path id="sprinkle4" data-label="かざり" data-paintable="true" d="M274,194h18v8h-18Z" fill="#FFFFFF"/>
+</svg>

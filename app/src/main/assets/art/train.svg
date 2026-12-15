@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>しゅっぽっぽ きかんしゃ</title>
+  <path id="engine" data-label="きかんしゃ" data-paintable="true" d="M61,176h173v108h-173Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M223,117h109v167h-109Z" fill="#FFFFFF"/>
+  <path id="roof" data-label="やね" data-paintable="true" d="M211,102h133v21h-133Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M245,138h65v58h-65Z" fill="#FFFFFF"/>
+  <path id="chimney" data-label="えんとつ" data-paintable="true" d="M89,124h33v52h-33Z" fill="#FFFFFF"/>
+  <path id="rim" data-label="えんとつの ふち" data-paintable="true" d="M80,113h51v17h-51Z" fill="#FFFFFF"/>
+  <path id="front" data-label="さき" data-paintable="true" d="M62,259 L28,303 L74,303Z" fill="#FFFFFF"/>
+  <path id="wheel0" data-label="しゃりん" data-paintable="true" d="M77,290a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="wheel1" data-label="しゃりん" data-paintable="true" d="M170,290a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="wheel2" data-label="しゃりん" data-paintable="true" d="M263,290a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="smoke" data-label="けむり" data-paintable="true" d="M97,80Q60,55 87,34Q108,14 128,39Q166,23 171,53Q165,85 129,70Z" fill="#FFFFFF"/>
+  <path id="rod" data-label="" data-paintable="false" d="M109,290H294" fill="none"/>
+</svg>

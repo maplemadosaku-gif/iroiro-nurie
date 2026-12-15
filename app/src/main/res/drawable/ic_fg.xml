@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- パレットのアイコン（108dpのうち中央66dpが見える範囲） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,28 C38,28 26,39 26,53 C26,67 37,79 52,79 C57,79 59,76 59,73 C59,70 57,68 57,65 C57,62 59,60 62,60 L69,60 C75,60 80,56 80,50 C80,38 69,28 54,28 Z" />
+    <path android:fillColor="#EF5350" android:pathData="M38,48 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+    <path android:fillColor="#FFB300" android:pathData="M49,38 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+    <path android:fillColor="#66BB6A" android:pathData="M62,40 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+    <path android:fillColor="#42A5F5" android:pathData="M34,62 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+</vector>

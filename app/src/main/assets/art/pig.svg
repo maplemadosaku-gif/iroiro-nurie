@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぶうぶう こぶた</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M270,284Q337,283 310,249Q286,241 288,266L302,269Q300,287 272,304Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M119,287a81,64 0 1,0 162,0a81,64 0 1,0 -162,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="ひだりの あし" data-paintable="true" d="M117,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="みぎの あし" data-paintable="true" d="M219,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M127,128 L105,69 L173,105Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M273,128 L295,69 L227,105Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M106,177a94,78 0 1,0 188,0a94,78 0 1,0 -188,0Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="はな" data-paintable="true" d="M158,206a42,27 0 1,0 84,0a42,27 0 1,0 -84,0Z" fill="#FFFFFF"/>
+  <path id="nostril_l" data-label="" data-paintable="false" d="M181,206a4,8 0 1,0 8,0a4,8 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="nostril_r" data-label="" data-paintable="false" d="M211,206a4,8 0 1,0 8,0a4,8 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M160,164a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M232,164a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

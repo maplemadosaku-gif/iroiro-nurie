@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>かぜと ふね</title>
+  <path id="hull" data-label="ふね" data-paintable="true" d="M49,266H351L309,329H91Z" fill="#FFFFFF"/>
+  <path id="sail_l" data-label="ひだりの ほ" data-paintable="true" d="M188,75V242H67Z" fill="#FFFFFF"/>
+  <path id="sail_r" data-label="みぎの ほ" data-paintable="true" d="M210,96L325,242H210Z" fill="#FFFFFF"/>
+  <path id="flag" data-label="はた" data-paintable="true" d="M200,54 L263,65 L200,86Z" fill="#FFFFFF"/>
+  <path id="mast" data-label="" data-paintable="false" d="M200,54V266" fill="none"/>
+  <path id="water" data-label="なみ" data-paintable="true" d="M36,351Q64,329 92,351Q120,329 148,351Q176,329 204,351Q232,329 260,351Q288,329 316,351Q344,329 372,351V369H36Z" fill="#FFFFFF"/>
+</svg>

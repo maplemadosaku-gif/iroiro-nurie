@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふんわり さくら</title>
+  <path id="petal0" data-label="はなびら" data-paintable="true" d="M200,200 L157,98 L175,66 L200,82 L224,66 L242,98Z" fill="#FFFFFF"/>
+  <path id="petal1" data-label="はなびら" data-paintable="true" d="M200,200 L283,127 L319,135 L312,163 L334,181 L309,209Z" fill="#FFFFFF"/>
+  <path id="petal2" data-label="はなびら" data-paintable="true" d="M200,200 L294,256 L298,293 L269,295 L258,322 L224,307Z" fill="#FFFFFF"/>
+  <path id="petal3" data-label="はなびら" data-paintable="true" d="M200,200 L175,307 L141,322 L130,295 L101,293 L105,256Z" fill="#FFFFFF"/>
+  <path id="petal4" data-label="はなびら" data-paintable="true" d="M200,200 L90,209 L65,181 L87,163 L80,135 L116,127Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M165,200a35,35 0 1,0 70,0a35,35 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="stamens" data-label="" data-paintable="false" d="M200,180V163M219,192L237,185M213,216L224,233M187,216L177,232M181,192L163,185" fill="none"/>
+</svg>

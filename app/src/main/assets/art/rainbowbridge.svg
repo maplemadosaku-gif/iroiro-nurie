@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にじの はし</title>
+  <path id="band1" data-label="にじ" data-paintable="true" d="M45,296A155,155 0 0,1 355,296H324A124,124 0 0,0 76,296Z" fill="#FFFFFF"/>
+  <path id="band2" data-label="にじ" data-paintable="true" d="M76,296A124,124 0 0,1 324,296H293A93,93 0 0,0 107,296Z" fill="#FFFFFF"/>
+  <path id="band3" data-label="にじ" data-paintable="true" d="M107,296A93,93 0 0,1 293,296H262A62,62 0 0,0 138,296Z" fill="#FFFFFF"/>
+  <path id="cloud_l" data-label="くも" data-paintable="true" d="M30,321Q12,296 38,280Q30,252 59,248Q85,218 105,248Q136,241 142,271Q164,293 141,321Z" fill="#FFFFFF"/>
+  <path id="cloud_r" data-label="くも" data-paintable="true" d="M259,321Q236,293 258,271Q264,241 295,248Q315,218 341,248Q370,252 362,280Q388,296 370,321Z" fill="#FFFFFF"/>
+  <path id="star" data-label="ほし" data-paintable="true" d="M200.0,51.0 L208.46,71.35 L230.43,73.11 L213.7,87.45 L218.81,108.89 L200.0,97.4 L181.19,108.89 L186.3,87.45 L169.57,73.11 L191.54,71.35Z" fill="#FFFFFF"/>
+</svg>

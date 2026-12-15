@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うちゅう ステーション</title>
+  <path id="beam" data-label="ほねぐみ" data-paintable="true" d="M43,199h314v15h-314Z" fill="#FFFFFF"/>
+  <path id="panel_l" data-label="ソーラーパネル" data-paintable="true" d="M36,108h95v192h-95Z" fill="#FFFFFF"/>
+  <path id="panel_r" data-label="ソーラーパネル" data-paintable="true" d="M269,108h95v192h-95Z" fill="#FFFFFF"/>
+  <path id="core" data-label="まんなか" data-paintable="true" d="M156,147h88v118h-88Z" fill="#FFFFFF"/>
+  <path id="module" data-label="へや" data-paintable="true" d="M156,146a44,27 0 1,0 88,0a44,27 0 1,0 -88,0Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M176,216a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="grid" data-label="" data-paintable="false" d="M83,108V300M36,155H131M36,204H131M36,253H131M317,108V300M269,155H364M269,204H364M269,253H364" fill="none"/>
+  <path id="antenna" data-label="アンテナ" data-paintable="true" d="M190,119 L174,74 L228,74 L210,119Z" fill="#FFFFFF"/>
+</svg>

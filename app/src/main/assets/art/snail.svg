@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ゆっくり かたつむり</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M42,305Q100,276 156,280H271L285,213H320L328,288L363,314H42Z" fill="#FFFFFF"/>
+  <path id="shell" data-label="から" data-paintable="true" d="M74,223a91,91 0 1,0 182,0a91,91 0 1,0 -182,0Z" fill="#FFFFFF"/>
+  <path id="spiral" data-label="からの もよう" data-paintable="true" d="M109,223a56,56 0 1,0 112,0a56,56 0 1,0 -112,0Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M143,223a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="eye_stalk_l" data-label="めの ぼう" data-paintable="true" d="M285,163h11v58h-11Z" fill="#FFFFFF"/>
+  <path id="eye_stalk_r" data-label="めの ぼう" data-paintable="true" d="M315,163h11v58h-11Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="め" data-paintable="true" d="M273,157a17,17 0 1,0 34,0a17,17 0 1,0 -34,0Z" fill="#FFFFFF"/>
+  <path id="eye_r" data-label="め" data-paintable="true" d="M303,157a17,17 0 1,0 34,0a17,17 0 1,0 -34,0Z" fill="#FFFFFF"/>
+  <path id="pupil_l" data-label="" data-paintable="false" d="M286,157a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="pupil_r" data-label="" data-paintable="false" d="M316,157a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M296,257Q308,270 319,257" fill="none"/>
+</svg>

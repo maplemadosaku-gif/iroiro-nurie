@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぷかぷか らっこ</title>
+  <path id="water" data-label="なみ" data-paintable="true" d="M40,300a160,48 0 1,0 320,0a160,48 0 1,0 -320,0Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M137,263a63,98 0 1,0 126,0a63,98 0 1,0 -126,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="あし" data-paintable="true" d="M133,336a28,16 0 1,0 56,0a28,16 0 1,0 -56,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="あし" data-paintable="true" d="M211,336a28,16 0 1,0 56,0a28,16 0 1,0 -56,0Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M124,119a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M234,119a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M127,161a73,59 0 1,0 146,0a73,59 0 1,0 -146,0Z" fill="#FFFFFF"/>
+  <path id="muzzle" data-label="くちもと" data-paintable="true" d="M163,183a37,22 0 1,0 74,0a37,22 0 1,0 -74,0Z" fill="#FFFFFF"/>
+  <path id="shell" data-label="かいがら" data-paintable="true" d="M173,281Q151,254 168,237Q184,223 200,240Q216,223 232,237Q249,254 227,281Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="" data-paintable="false" d="M193,176a7,7 0 1,0 14,0a7,7 0 1,0 -14,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,151a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,151a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

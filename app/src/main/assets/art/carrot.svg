@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はたけの にんじん</title>
+  <path id="leaves" data-label="はっぱ" data-paintable="true" d="M166,126L127,49L174,83L189,26L210,82L250,40L237,108L210,143Z" fill="#FFFFFF"/>
+  <path id="root" data-label="にんじん" data-paintable="true" d="M134,131Q200,100 266,131Q255,261 190,365Q132,267 134,131Z" fill="#FFFFFF"/>
+  <path id="lines" data-label="" data-paintable="false" d="M136,170L172,175M226,205L255,200M148,245L179,250M205,298L225,294" fill="none"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M175,190a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M213,190a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M186,224Q198,241 210,224" fill="none"/>
+</svg>

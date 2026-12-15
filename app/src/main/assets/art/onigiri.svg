@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ほかほか おにぎり</title>
+  <path id="plate" data-label="おさら" data-paintable="true" d="M49,326a151,28 0 1,0 302,0a151,28 0 1,0 -302,0Z" fill="#FFFFFF"/>
+  <path id="rice" data-label="ごはん" data-paintable="true" d="M167,89Q200,60 233,89L331,264Q359,312 305,316H95Q41,312 69,264Z" fill="#FFFFFF"/>
+  <path id="seaweed" data-label="のり" data-paintable="true" d="M157,225h86v91h-86Z" fill="#FFFFFF"/>
+  <path id="plum" data-label="うめぼし" data-paintable="true" d="M173,159a27,27 0 1,0 54,0a27,27 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="grains" data-label="" data-paintable="false" d="M128,245L134,239M264,255L270,249M136,186L141,181M259,187L264,192" fill="none"/>
+</svg>

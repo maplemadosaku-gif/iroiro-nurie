@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>まちの タクシー</title>
+  <path id="roof" data-label="やね" data-paintable="true" d="M108,212L144,132H246L289,212Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M59,211H325L345,243V290H49V238Z" fill="#FFFFFF"/>
+  <path id="window_l" data-label="まど" data-paintable="true" d="M132,199 L156,148 L189,148 L189,199Z" fill="#FFFFFF"/>
+  <path id="window_r" data-label="まど" data-paintable="true" d="M208,148 L237,148 L267,199 L208,199Z" fill="#FFFFFF"/>
+  <path id="sign" data-label="タクシーの かんばん" data-paintable="true" d="M172,109h58v23h-58Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="しま" data-paintable="true" d="M55,252h286v18h-286Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M81,296a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M97.82,296a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M260,296a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M276.82,296a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+</svg>

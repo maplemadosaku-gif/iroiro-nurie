@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>まほうの ぼうし</title>
+  <path id="brim" data-label="ぼうしの ふち" data-paintable="true" d="M49,302a151,43 0 1,0 302,0a151,43 0 1,0 -302,0Z" fill="#FFFFFF"/>
+  <path id="hat" data-label="ぼうし" data-paintable="true" d="M100,286L171,73L250,48L231,110L300,286Q200,324 100,286Z" fill="#FFFFFF"/>
+  <path id="band" data-label="リボン" data-paintable="true" d="M119,233Q200,264 281,233L294,273Q200,311 106,273Z" fill="#FFFFFF"/>
+  <path id="star" data-label="ほし" data-paintable="true" d="M192.0,150.0 L199.94,169.08 L220.53,170.73 L204.84,184.17 L209.63,204.27 L192.0,193.5 L174.37,204.27 L179.16,184.17 L163.47,170.73 L184.06,169.08Z" fill="#FFFFFF"/>
+  <path id="moon" data-label="つき" data-paintable="true" d="M210,104Q170,111 183,143Q202,157 220,139Q184,139 210,104Z" fill="#FFFFFF"/>
+  <path id="buckle" data-label="かざり" data-paintable="true" d="M178,260h44v30h-44Z" fill="#FFFFFF"/>
+</svg>

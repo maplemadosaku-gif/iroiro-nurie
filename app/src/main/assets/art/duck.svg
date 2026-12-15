@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すいすい あひる</title>
+  <path id="water" data-label="なみ" data-paintable="true" d="M43,311a157,27 0 1,0 314,0a157,27 0 1,0 -314,0Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M272,248 L338,211 L324,282 L274,294Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M118,263a100,57 0 1,0 200,0a100,57 0 1,0 -200,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M118,181H172L182,259H121Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M76,150a61,61 0 1,0 122,0a61,61 0 1,0 -122,0Z" fill="#FFFFFF"/>
+  <path id="beak" data-label="くちばし" data-paintable="true" d="M88,155Q31,143 35,172Q44,190 94,180Z" fill="#FFFFFF"/>
+  <path id="wing" data-label="つばさ" data-paintable="true" d="M195,260a49,30 0 1,0 98,0a49,30 0 1,0 -98,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M114,135a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="wing_lines" data-label="" data-paintable="false" d="M222,258L262,263" fill="none"/>
+</svg>

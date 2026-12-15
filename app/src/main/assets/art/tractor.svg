@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はたけの トラクター</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M72,219h226v65h-226Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M90,124h106v95h-106Z" fill="#FFFFFF"/>
+  <path id="roof" data-label="やね" data-paintable="true" d="M77,108h133v20h-133Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M109,142h66v60h-66Z" fill="#FFFFFF"/>
+  <path id="chimney" data-label="えんとつ" data-paintable="true" d="M247,155h18v64h-18Z" fill="#FFFFFF"/>
+  <path id="bigwheel" data-label="タイヤ" data-paintable="true" d="M64,289a51,51 0 1,0 102,0a51,51 0 1,0 -102,0Z" fill="#FFFFFF"/>
+  <path id="bigwheel_hub" data-label="ホイール" data-paintable="true" d="M93.58,289a21.419999999999998,21.419999999999998 0 1,0 42.839999999999996,0a21.419999999999998,21.419999999999998 0 1,0 -42.839999999999996,0Z" fill="#FFFFFF"/>
+  <path id="smallwheel" data-label="タイヤ" data-paintable="true" d="M259,305a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="smallwheel_hub" data-label="ホイール" data-paintable="true" d="M278.14,305a13.86,13.86 0 1,0 27.72,0a13.86,13.86 0 1,0 -27.72,0Z" fill="#FFFFFF"/>
+  <path id="grill" data-label="まえ" data-paintable="true" d="M285,230h31v44h-31Z" fill="#FFFFFF"/>
+</svg>

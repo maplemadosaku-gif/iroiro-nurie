@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ころころ スケートボード</title>
+  <path id="board" data-label="ボード" data-paintable="true" d="M47,213Q52,176 92,188Q201,230 310,188Q351,176 355,213Q345,253 200,256Q56,253 47,213Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="ボードの もよう" data-paintable="true" d="M159,210H241V254H159Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M81,279a27,27 0 1,0 54,0a27,27 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M96.66,279a11.34,11.34 0 1,0 22.68,0a11.34,11.34 0 1,0 -22.68,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M265,279a27,27 0 1,0 54,0a27,27 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M280.66,279a11.34,11.34 0 1,0 22.68,0a11.34,11.34 0 1,0 -22.68,0Z" fill="#FFFFFF"/>
+  <path id="star" data-label="マーク" data-paintable="true" d="M200.0,215.0 L204.5,225.81 L216.17,226.75 L207.28,234.36 L209.99,245.75 L200.0,239.65 L190.01,245.75 L192.72,234.36 L183.83,226.75 L195.5,225.81Z" fill="#FFFFFF"/>
+</svg>

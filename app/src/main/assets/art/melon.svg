@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あみあみ メロン</title>
+  <path id="fruit" data-label="メロン" data-paintable="true" d="M85,226a115,115 0 1,0 230,0a115,115 0 1,0 -230,0Z" fill="#FFFFFF"/>
+  <path id="stem" data-label="えだ" data-paintable="true" d="M190,112V79H153V64H245V79H210V112Z" fill="#FFFFFF"/>
+  <path id="net" data-label="" data-paintable="false" d="M107,161Q200,220 293,161M87,218Q200,276 313,218M102,280Q200,329 298,280M151,122Q110,231 152,332M202,112Q163,230 202,341M252,126Q217,235 252,327" fill="none"/>
+  <path id="shine" data-label="ひかり" data-paintable="true" d="M108,194a11,19 0 1,0 22,0a11,19 0 1,0 -22,0Z" fill="#FFFFFF"/>
+</svg>

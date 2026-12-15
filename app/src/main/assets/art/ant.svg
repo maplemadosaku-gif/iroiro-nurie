@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>えっさほいさ あり</title>
+  <path id="legs" data-label="" data-paintable="false" d="M147,227L99,272L76,272M190,249L175,308L143,324M235,249L255,306L284,316" fill="none"/>
+  <path id="abdomen" data-label="おなか" data-paintable="true" d="M223,220a61,49 0 1,0 122,0a61,49 0 1,0 -122,0Z" fill="#FFFFFF"/>
+  <path id="middle" data-label="むね" data-paintable="true" d="M163,210a38,38 0 1,0 76,0a38,38 0 1,0 -76,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M78,180a48,48 0 1,0 96,0a48,48 0 1,0 -96,0Z" fill="#FFFFFF"/>
+  <path id="leaf" data-label="はこぶ はっぱ" data-paintable="true" d="M84,138Q66,65 161,66Q171,134 84,138Z" fill="#FFFFFF"/>
+  <path id="antennae" data-label="" data-paintable="false" d="M108,137L89,111M146,139L169,119" fill="none"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M103,176a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M141,176a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M114,201Q126,218 138,201" fill="none"/>
+</svg>

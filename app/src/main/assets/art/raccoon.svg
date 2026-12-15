@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>しましま あらいぐま</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M258,312Q358,350 344,238Q319,213 305,240L302,282L256,272Z" fill="#FFFFFF"/>
+  <path id="tail_band1" data-label="しっぽの しま" data-paintable="true" d="M306,247h38v20h-38Z" fill="#FFFFFF"/>
+  <path id="tail_band2" data-label="しっぽの しま" data-paintable="true" d="M298,282L343,289L335,311L288,303Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M127,285a73,60 0 1,0 146,0a73,60 0 1,0 -146,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="ひだりの あし" data-paintable="true" d="M117,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="みぎの あし" data-paintable="true" d="M219,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M105,105a28,28 0 1,0 56,0a28,28 0 1,0 -56,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M239,105a28,28 0 1,0 56,0a28,28 0 1,0 -56,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M105,169a95,73 0 1,0 190,0a95,73 0 1,0 -190,0Z" fill="#FFFFFF"/>
+  <path id="mask" data-label="めの もよう" data-paintable="true" d="M113,150Q200,119 287,150L274,183Q200,161 126,183Z" fill="#FFFFFF"/>
+  <path id="muzzle" data-label="くちもと" data-paintable="true" d="M169,205a31,23 0 1,0 62,0a31,23 0 1,0 -62,0Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="" data-paintable="false" d="M193,196a7,7 0 1,0 14,0a7,7 0 1,0 -14,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,159a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,159a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

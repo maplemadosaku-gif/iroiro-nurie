@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>わぎりの キウイ</title>
+  <path id="skin" data-label="かわ" data-paintable="true" d="M76,215a124,124 0 1,0 248,0a124,124 0 1,0 -248,0Z" fill="#FFFFFF"/>
+  <path id="fruit" data-label="み" data-paintable="true" d="M95,215a105,105 0 1,0 210,0a105,105 0 1,0 -210,0Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M166,215a34,58 0 1,0 68,0a34,58 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="seed0" data-label="たね" data-paintable="true" d="M265.0,215.0a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed1" data-label="たね" data-paintable="true" d="M251.82,255.56a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed2" data-label="たね" data-paintable="true" d="M217.32,280.62a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed3" data-label="たね" data-paintable="true" d="M174.68,280.62a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed4" data-label="たね" data-paintable="true" d="M140.18,255.56a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed5" data-label="たね" data-paintable="true" d="M127.0,215.0a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed6" data-label="たね" data-paintable="true" d="M140.18,174.44a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed7" data-label="たね" data-paintable="true" d="M174.68,149.38a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed8" data-label="たね" data-paintable="true" d="M217.32,149.38a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+  <path id="seed9" data-label="たね" data-paintable="true" d="M251.82,174.44a4,7 0 1,0 8,0a4,7 0 1,0 -8,0Z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にょろにょろ たこ</title>
+  <path id="arms" data-label="あし" data-paintable="true" d="M103,224L76,275Q47,296 40,270Q23,289 44,315Q76,340 109,304Q109,347 144,350Q165,351 176,319Q182,365 207,363Q230,359 230,324Q250,356 273,345Q301,332 285,304Q326,334 350,304Q369,281 353,266Q342,300 313,277L292,223Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M104,226Q67,94 200,77Q333,94 296,226Q200,268 104,226Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M159,176a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M233,176a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="mouth" data-label="くち" data-paintable="true" d="M185,214a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z" fill="#FFFFFF"/>
+  <path id="cheek_l" data-label="ほっぺ" data-paintable="true" d="M117,202a17,11 0 1,0 34,0a17,11 0 1,0 -34,0Z" fill="#FFFFFF"/>
+  <path id="cheek_r" data-label="ほっぺ" data-paintable="true" d="M249,202a17,11 0 1,0 34,0a17,11 0 1,0 -34,0Z" fill="#FFFFFF"/>
+</svg>

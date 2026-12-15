@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>くるくる ヘリコプター</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M239,214L332,173L358,179L336,248L242,263Z" fill="#FFFFFF"/>
+  <path id="body" data-label="きたい" data-paintable="true" d="M62,232a110,64 0 1,0 220,0a110,64 0 1,0 -220,0Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M87,218Q99,186 152,182V238H81Z" fill="#FFFFFF"/>
+  <path id="rotor" data-label="プロペラ" data-paintable="true" d="M48,122a140,12 0 1,0 280,0a140,12 0 1,0 -280,0Z" fill="#FFFFFF"/>
+  <path id="shaft" data-label="" data-paintable="false" d="M188,134V170" fill="none"/>
+  <path id="skid" data-label="" data-paintable="false" d="M103,289L92,321H262M228,292V321" fill="none"/>
+  <path id="door" data-label="ドア" data-paintable="true" d="M172,202h52v58h-52Z" fill="#FFFFFF"/>
+  <path id="tail_rotor" data-label="うしろの プロペラ" data-paintable="true" d="M315,191a25,25 0 1,0 50,0a25,25 0 1,0 -50,0Z" fill="#FFFFFF"/>
+</svg>

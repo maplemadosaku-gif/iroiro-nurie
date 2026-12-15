@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おおきな モササウルス</title>
+  <path id="tail" data-label="おびれ" data-paintable="true" d="M276,234L356,167L344,229L374,283L287,273Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M39,214Q124,161 224,198Q272,208 302,248L292,280Q195,315 68,265L33,247Z" fill="#FFFFFF"/>
+  <path id="fin_l" data-label="ひれ" data-paintable="true" d="M133,259 L143,328 L197,283Z" fill="#FFFFFF"/>
+  <path id="fin_r" data-label="ひれ" data-paintable="true" d="M219,218 L245,163 L271,239Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M39,242L136,243Q219,284 298,261L292,280Q195,315 68,265Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M91,218a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M38,243L112,253" fill="none"/>
+</svg>

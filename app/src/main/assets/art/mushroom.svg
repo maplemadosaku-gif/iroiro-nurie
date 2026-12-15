@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>もりの きのこ</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M156,201H244L256,329Q200,355 144,329Z" fill="#FFFFFF"/>
+  <path id="cap" data-label="かさ" data-paintable="true" d="M49,220Q71,69 200,69Q329,69 351,220Q202,252 49,220Z" fill="#FFFFFF"/>
+  <path id="spot_l" data-label="もよう" data-paintable="true" d="M97,161a25,25 0 1,0 50,0a25,25 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="spot_m" data-label="もよう" data-paintable="true" d="M179,119a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="spot_r" data-label="もよう" data-paintable="true" d="M259,171a25,25 0 1,0 50,0a25,25 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,282a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,282a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,300Q200,312 212,300" fill="none"/>
+</svg>

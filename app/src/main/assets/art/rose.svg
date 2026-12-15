@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふんわり ばら</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M192,188h16v168h-16Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M192,319Q124,239 124,264Q136,299 192,319Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M208,341Q275,267 275,292Q287,327 208,341Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="おはな" data-paintable="true" d="M118,173Q85,121 128,95Q139,55 181,80Q218,51 246,84Q291,85 287,127Q317,166 277,192Q242,225 200,209Q155,224 118,173Z" fill="#FFFFFF"/>
+  <path id="petal" data-label="まんなかの はなびら" data-paintable="true" d="M154,144Q149,102 195,110Q238,84 252,132Q278,159 231,182Q187,199 154,144Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M180,143Q187,122 210,130Q230,148 207,163Q190,169 180,143Z" fill="#FFFFFF"/>
+</svg>

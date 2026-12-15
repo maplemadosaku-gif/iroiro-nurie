@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あつあつ ラーメン</title>
+  <path id="bowl" data-label="どんぶり" data-paintable="true" d="M57,209H343Q322,341 200,351Q78,341 57,209Z" fill="#FFFFFF"/>
+  <path id="soup" data-label="スープ" data-paintable="true" d="M57,206a143,48 0 1,0 286,0a143,48 0 1,0 -286,0Z" fill="#FFFFFF"/>
+  <path id="egg" data-label="たまご" data-paintable="true" d="M98,199a35,29 0 1,0 70,0a35,29 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="yolk" data-label="きみ" data-paintable="true" d="M117,199a16,16 0 1,0 32,0a16,16 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="nori" data-label="のり" data-paintable="true" d="M238,196 L231,133 L278,128 L286,194Z" fill="#FFFFFF"/>
+  <path id="naruto" data-label="なると" data-paintable="true" d="M177,212a28,28 0 1,0 56,0a28,28 0 1,0 -56,0Z" fill="#FFFFFF"/>
+  <path id="spiral" data-label="" data-paintable="false" d="M194,212Q192,196 207,198Q221,207 207,223Q187,228 183,211" fill="none"/>
+  <path id="steam" data-label="" data-paintable="false" d="M114,126Q95,105 117,80M177,117Q159,97 181,71" fill="none"/>
+  <path id="chopsticks" data-label="おはし" data-paintable="true" d="M258,125 L349,61 L356,70 L265,134Z" fill="#FFFFFF"/>
+</svg>

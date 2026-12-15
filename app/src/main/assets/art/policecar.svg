@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>パトロール パトカー</title>
+  <path id="roof" data-label="やね" data-paintable="true" d="M103,207L143,130H244L291,207Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M59,205H322L347,242V290H49V237Z" fill="#FFFFFF"/>
+  <path id="window_l" data-label="まど" data-paintable="true" d="M130,195 L155,145 L188,145 L188,195Z" fill="#FFFFFF"/>
+  <path id="window_r" data-label="まど" data-paintable="true" d="M209,145 L236,145 L267,195 L209,195Z" fill="#FFFFFF"/>
+  <path id="light" data-label="サイレン" data-paintable="true" d="M168,103h68v27h-68Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="もよう" data-paintable="true" d="M50,254h296v36h-296Z" fill="#FFFFFF"/>
+  <path id="badge" data-label="マーク" data-paintable="true" d="M203.0,223.0 L208.55,236.35 L222.97,237.51 L211.99,246.92 L215.34,260.99 L203.0,253.45 L190.66,260.99 L194.01,246.92 L183.03,237.51 L197.45,236.35Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M81,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M97.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M261,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M277.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+</svg>

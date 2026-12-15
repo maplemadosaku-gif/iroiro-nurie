@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぐるぐる ミキサーしゃ</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M53,208h200v76h-200Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M243,166H302L343,215V283H243Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M256,182 L294,182 L320,213 L256,213Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M79,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M95.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M265,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M281.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="drum" data-label="ミキサー" data-paintable="true" d="M62,171Q87,105 160,124L240,173L218,237L127,236Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="ミキサーの もよう" data-paintable="true" d="M117,120L159,123L139,237L108,225Z" fill="#FFFFFF"/>
+  <path id="chute" data-label="すべりだい" data-paintable="true" d="M48,207 L75,204 L85,248 L43,266 L34,247 L63,233Z" fill="#FFFFFF"/>
+</svg>

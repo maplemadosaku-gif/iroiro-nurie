@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あさの あさがお</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M192,188h16v168h-16Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M192,319Q124,239 124,264Q136,299 192,319Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M208,341Q275,267 275,292Q287,327 208,341Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="おはな" data-paintable="true" d="M200,70Q240,106 291,105Q280,155 302,198Q250,200 217,240Q181,207 130,216Q138,168 106,127Q157,120 200,70Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M200.0,106.0 L213.75,139.07 L249.45,141.93 L222.25,165.23 L230.56,200.07 L200.0,181.4 L169.44,200.07 L177.75,165.23 L150.55,141.93 L186.25,139.07Z" fill="#FFFFFF"/>
+</svg>

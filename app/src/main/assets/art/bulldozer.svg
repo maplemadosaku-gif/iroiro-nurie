@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ちからもち ブルドーザー</title>
+  <path id="track" data-label="キャタピラ" data-paintable="true" d="M72,269H275Q308,269 308,304Q308,338 275,338H72Q39,338 39,304Q39,269 72,269Z" fill="#FFFFFF"/>
+  <path id="inside" data-label="キャタピラの なか" data-paintable="true" d="M79,287h188v33h-188Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M99,213h175v56h-175Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M114,127h106v86h-106Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M131,143h70v54h-70Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M257,244 L313,256 L321,280 L266,267Z" fill="#FFFFFF"/>
+  <path id="blade" data-label="ブレード" data-paintable="true" d="M315,219L351,224V330L305,318Z" fill="#FFFFFF"/>
+</svg>

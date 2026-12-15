@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はやい しんかんせん</title>
+  <path id="train" data-label="しゃたい" data-paintable="true" d="M47,165H252Q315,165 365,268V293H47Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="しま" data-paintable="true" d="M47,250H352L362,273H47Z" fill="#FFFFFF"/>
+  <path id="driver" data-label="うんてんせき" data-paintable="true" d="M252,184Q287,191 315,226H249Z" fill="#FFFFFF"/>
+  <path id="window0" data-label="まど" data-paintable="true" d="M68,184h36v43h-36Z" fill="#FFFFFF"/>
+  <path id="window1" data-label="まど" data-paintable="true" d="M121,184h36v43h-36Z" fill="#FFFFFF"/>
+  <path id="window2" data-label="まど" data-paintable="true" d="M174,184h36v43h-36Z" fill="#FFFFFF"/>
+  <path id="rail" data-label="" data-paintable="false" d="M32,319H377M57,335H351" fill="none"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M80,295a19,19 0 1,0 38,0a19,19 0 1,0 -38,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M91.02,295a7.9799999999999995,7.9799999999999995 0 1,0 15.959999999999999,0a7.9799999999999995,7.9799999999999995 0 1,0 -15.959999999999999,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M249,295a19,19 0 1,0 38,0a19,19 0 1,0 -38,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M260.02,295a7.9799999999999995,7.9799999999999995 0 1,0 15.959999999999999,0a7.9799999999999995,7.9799999999999995 0 1,0 -15.959999999999999,0Z" fill="#FFFFFF"/>
+</svg>

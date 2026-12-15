@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>しっぽの アンキロサウルス</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M270,236Q325,248 336,203L350,213Q350,285 274,278Z" fill="#FFFFFF"/>
+  <path id="club" data-label="しっぽの たま" data-paintable="true" d="M320,200a29,25 0 1,0 58,0a29,25 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="spikes" data-label="とげ" data-paintable="true" d="M88,225L79,186L118,198L134,157L166,182L199,147L221,177L258,157L268,200L301,185L297,238Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M86,242a113,68 0 1,0 226,0a113,68 0 1,0 -226,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M28,249a48,39 0 1,0 96,0a48,39 0 1,0 -96,0Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M113,285h37v51h-37Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M240,285h37v51h-37Z" fill="#FFFFFF"/>
+  <path id="armor1" data-label="こうら" data-paintable="true" d="M127,224a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="armor2" data-label="こうら" data-paintable="true" d="M183,211a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="armor3" data-label="こうら" data-paintable="true" d="M236,234a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M57,239a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M37,261Q57,277 70,262" fill="none"/>
+</svg>

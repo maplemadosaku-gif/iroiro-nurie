@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>わくわく たからばこ</title>
+  <path id="lid" data-label="ふた" data-paintable="true" d="M75,159Q78,65 200,65Q322,65 325,159Z" fill="#FFFFFF"/>
+  <path id="lid_inside" data-label="ふたの なか" data-paintable="true" d="M98,153Q109,90 200,90Q291,90 302,153Z" fill="#FFFFFF"/>
+  <path id="box" data-label="はこ" data-paintable="true" d="M75,221H325V342H75Z" fill="#FFFFFF"/>
+  <path id="band_l" data-label="おび" data-paintable="true" d="M107,221h25v121h-25Z" fill="#FFFFFF"/>
+  <path id="band_r" data-label="おび" data-paintable="true" d="M268,221h25v121h-25Z" fill="#FFFFFF"/>
+  <path id="lock" data-label="かぎ" data-paintable="true" d="M178,251h44v49h-44Z" fill="#FFFFFF"/>
+  <path id="gem" data-label="ほうせき" data-paintable="true" d="M138,214 L161,169 L217,169 L240,214Z" fill="#FFFFFF"/>
+  <path id="coin_l" data-label="コイン" data-paintable="true" d="M79,205a23,23 0 1,0 46,0a23,23 0 1,0 -46,0Z" fill="#FFFFFF"/>
+  <path id="coin_r" data-label="コイン" data-paintable="true" d="M255,207a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="keyhole" data-label="" data-paintable="false" d="M200,264V283" fill="none"/>
+</svg>

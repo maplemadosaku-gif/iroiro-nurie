@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふわふわ ホットケーキ</title>
+  <path id="plate" data-label="おさら" data-paintable="true" d="M49,326a151,29 0 1,0 302,0a151,29 0 1,0 -302,0Z" fill="#FFFFFF"/>
+  <path id="cake1" data-label="いちばん した" data-paintable="true" d="M82,271H318V302Q200,341 82,302Z" fill="#FFFFFF"/>
+  <path id="cake2" data-label="まんなか" data-paintable="true" d="M82,224H318V269Q200,308 82,269Z" fill="#FFFFFF"/>
+  <path id="cake3" data-label="いちばん うえ" data-paintable="true" d="M82,177H318V222Q200,263 82,222Z" fill="#FFFFFF"/>
+  <path id="top" data-label="てっぺん" data-paintable="true" d="M82,177a118,37 0 1,0 236,0a118,37 0 1,0 -236,0Z" fill="#FFFFFF"/>
+  <path id="syrup" data-label="シロップ" data-paintable="true" d="M119,154Q195,130 270,154L285,190L263,194V249Q249,265 237,249V199H176V225Q160,242 149,225V192L115,186Z" fill="#FFFFFF"/>
+  <path id="butter" data-label="バター" data-paintable="true" d="M171,143 L217,130 L241,154 L195,171Z" fill="#FFFFFF"/>
+</svg>

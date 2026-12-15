@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ころころ あざらし</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M273,285Q330,250 353,275L332,297L353,315Q310,338 272,310Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M85,264a111,63 0 1,0 222,0a111,63 0 1,0 -222,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M62,199a69,69 0 1,0 138,0a69,69 0 1,0 -138,0Z" fill="#FFFFFF"/>
+  <path id="flipper" data-label="ひれ" data-paintable="true" d="M176,261Q206,303 167,327Q140,304 150,275Z" fill="#FFFFFF"/>
+  <path id="cheek" data-label="ほっぺ" data-paintable="true" d="M79,224a14,10 0 1,0 28,0a14,10 0 1,0 -28,0Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="" data-paintable="false" d="M119,217a7,7 0 1,0 14,0a7,7 0 1,0 -14,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M102,182a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M152,182a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="whiskers" data-label="" data-paintable="false" d="M103,219L69,210M102,230L67,236M151,219L184,210M151,230L186,236" fill="none"/>
+</svg>

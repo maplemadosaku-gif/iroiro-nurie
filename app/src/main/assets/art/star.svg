@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>きらきら おほしさま</title>
+  <path id="star" data-label="ほし" data-paintable="true" d="M200.0,77.0 L233.86,158.4 L321.74,165.45 L254.78,222.8 L275.24,308.55 L200.0,262.6 L124.76,308.55 L145.22,222.8 L78.26,165.45 L166.14,158.4Z" fill="#FFFFFF"/>
+  <path id="little_l" data-label="ちいさな ほし" data-paintable="true" d="M63.0,47.0 L70.41,64.81 L89.63,66.35 L74.98,78.89 L79.46,97.65 L63.0,87.6 L46.54,97.65 L51.02,78.89 L36.37,66.35 L55.59,64.81Z" fill="#FFFFFF"/>
+  <path id="little_r" data-label="ちいさな ほし" data-paintable="true" d="M335.0,65.0 L342.41,82.81 L361.63,84.35 L346.98,96.89 L351.46,115.65 L335.0,105.6 L318.54,115.65 L323.02,96.89 L308.37,84.35 L327.59,82.81Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,194a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,194a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,212Q200,224 212,212" fill="none"/>
+</svg>

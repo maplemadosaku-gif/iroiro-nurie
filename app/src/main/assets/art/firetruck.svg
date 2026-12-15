@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はしごの しょうぼうしゃ</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M49,202h224v91h-224Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M273,174H325L355,224V293H273Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M287,189 L316,189 L337,224 L287,224Z" fill="#FFFFFF"/>
+  <path id="ladder" data-label="はしご" data-paintable="true" d="M62,146h255v31h-255Z" fill="#FFFFFF"/>
+  <path id="rung0" data-label="" data-paintable="false" d="M80,146V177" fill="none"/>
+  <path id="rung1" data-label="" data-paintable="false" d="M115,146V177" fill="none"/>
+  <path id="rung2" data-label="" data-paintable="false" d="M150,146V177" fill="none"/>
+  <path id="rung3" data-label="" data-paintable="false" d="M185,146V177" fill="none"/>
+  <path id="rung4" data-label="" data-paintable="false" d="M220,146V177" fill="none"/>
+  <path id="rung5" data-label="" data-paintable="false" d="M255,146V177" fill="none"/>
+  <path id="rung6" data-label="" data-paintable="false" d="M290,146V177" fill="none"/>
+  <path id="light" data-label="サイレン" data-paintable="true" d="M288,155h34v19h-34Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M79,299a31,31 0 1,0 62,0a31,31 0 1,0 -62,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M276,299a31,31 0 1,0 62,0a31,31 0 1,0 -62,0Z" fill="#FFFFFF"/>
+  <path id="panel" data-label="どうぐいれ" data-paintable="true" d="M153,221h93v54h-93Z" fill="#FFFFFF"/>
+  <path id="panel_lines" data-label="" data-paintable="false" d="M153,237H246M153,251H246" fill="none"/>
+</svg>

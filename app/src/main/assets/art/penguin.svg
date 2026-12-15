@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>よちよち ペンギン</title>
+  <path id="flipper_l" data-label="つばさ" data-paintable="true" d="M124,200Q65,221 84,292Q117,276 143,234Z" fill="#FFFFFF"/>
+  <path id="flipper_r" data-label="つばさ" data-paintable="true" d="M276,200Q335,221 316,292Q283,276 257,234Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M111,222a89,113 0 1,0 178,0a89,113 0 1,0 -178,0Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M143,257a57,67 0 1,0 114,0a57,67 0 1,0 -114,0Z" fill="#FFFFFF"/>
+  <path id="face" data-label="かお" data-paintable="true" d="M140,168a60,47 0 1,0 120,0a60,47 0 1,0 -120,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="あし" data-paintable="true" d="M109,338a40,16 0 1,0 80,0a40,16 0 1,0 -80,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="あし" data-paintable="true" d="M211,338a40,16 0 1,0 80,0a40,16 0 1,0 -80,0Z" fill="#FFFFFF"/>
+  <path id="beak" data-label="くちばし" data-paintable="true" d="M180,184 L220,184 L200,205Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M174,163a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M218,163a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

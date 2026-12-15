@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はたらく ショベルカー</title>
+  <path id="track" data-label="キャタピラ" data-paintable="true" d="M58,277H233Q271,277 271,309Q271,341 233,341H58Q24,341 24,309Q24,277 58,277Z" fill="#FFFFFF"/>
+  <path id="track_in" data-label="キャタピラの なか" data-paintable="true" d="M64,297h163v25h-163Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M69,223h174v54h-174Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M91,135h112v88h-112Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M107,150h75v57h-75Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M213,232 L234,113 L268,98 L323,214 L300,227 L252,138 L244,238Z" fill="#FFFFFF"/>
+  <path id="bucket" data-label="ショベル" data-paintable="true" d="M295,211L337,200L365,250Q351,290 303,286L280,253Z" fill="#FFFFFF"/>
+</svg>

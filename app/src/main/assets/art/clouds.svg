@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふわふわ くもの おうち</title>
+  <path id="cloud" data-label="くも" data-paintable="true" d="M75,284Q19,263 48,216Q29,162 89,146Q110,92 165,122Q207,73 254,122Q316,100 329,161Q383,180 355,225Q378,280 318,286Z" fill="#FFFFFF"/>
+  <path id="door" data-label="ドア" data-paintable="true" d="M178,287V220Q200,195 222,220V287Z" fill="#FFFFFF"/>
+  <path id="window_l" data-label="まど" data-paintable="true" d="M89,204a26,26 0 1,0 52,0a26,26 0 1,0 -52,0Z" fill="#FFFFFF"/>
+  <path id="window_r" data-label="まど" data-paintable="true" d="M258,204a26,26 0 1,0 52,0a26,26 0 1,0 -52,0Z" fill="#FFFFFF"/>
+  <path id="star" data-label="おほしさま" data-paintable="true" d="M307.0,47.0 L313.88,63.53 L331.73,64.97 L318.13,76.62 L322.28,94.03 L307.0,84.7 L291.72,94.03 L295.87,76.62 L282.27,64.97 L300.12,63.53Z" fill="#FFFFFF"/>
+  <path id="windows" data-label="" data-paintable="false" d="M115,178V230M89,204H141M284,178V230M258,204H310" fill="none"/>
+  <path id="smoke" data-label="" data-paintable="false" d="M199,104Q177,81 202,64Q224,47 204,25" fill="none"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>はちみつ くま</title>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M90,108a35,35 0 1,0 70,0a35,35 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M240,108a35,35 0 1,0 70,0a35,35 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M117,284a83,65 0 1,0 166,0a83,65 0 1,0 -166,0Z" fill="#FFFFFF"/>
+  <path id="arm_l" data-label="て" data-paintable="true" d="M89,268a24,48 0 1,0 48,0a24,48 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="arm_r" data-label="て" data-paintable="true" d="M263,268a24,48 0 1,0 48,0a24,48 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M98,172a102,85 0 1,0 204,0a102,85 0 1,0 -204,0Z" fill="#FFFFFF"/>
+  <path id="muzzle" data-label="くちもと" data-paintable="true" d="M157,199a43,30 0 1,0 86,0a43,30 0 1,0 -86,0Z" fill="#FFFFFF"/>
+  <path id="pot" data-label="はちみつの つぼ" data-paintable="true" d="M160,279H240L251,334Q200,361 149,334Z" fill="#FFFFFF"/>
+  <path id="lid" data-label="つぼの ふち" data-paintable="true" d="M155,273h90v16h-90Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="" data-paintable="false" d="M188,189a12,7 0 1,0 24,0a12,7 0 1,0 -24,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,161a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,161a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,179Q200,191 212,179" fill="none"/>
+</svg>

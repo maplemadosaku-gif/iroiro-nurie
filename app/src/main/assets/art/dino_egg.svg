@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>たまごから こんにちは</title>
+  <path id="egg_back" data-label="たまご" data-paintable="true" d="M87,240a113,118 0 1,0 226,0a113,118 0 1,0 -226,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="からだ" data-paintable="true" d="M154,227a49,70 0 1,0 98,0a49,70 0 1,0 -98,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M132,152a68,59 0 1,0 136,0a68,59 0 1,0 -136,0Z" fill="#FFFFFF"/>
+  <path id="crest" data-label="とげ" data-paintable="true" d="M160,103 L170,73 L194,94 L213,70 L228,100Z" fill="#FFFFFF"/>
+  <path id="arm_l" data-label="て" data-paintable="true" d="M118,227a24,17 0 1,0 48,0a24,17 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="arm_r" data-label="て" data-paintable="true" d="M234,227a24,17 0 1,0 48,0a24,17 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="egg_front" data-label="たまごの から" data-paintable="true" d="M89,241L120,224L145,255L173,233L200,256L231,228L260,252L284,225L311,241Q310,358 200,358Q90,358 89,241Z" fill="#FFFFFF"/>
+  <path id="spot_l" data-label="たまごの もよう" data-paintable="true" d="M126,294a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="spot_r" data-label="たまごの もよう" data-paintable="true" d="M223,314a24,17 0 1,0 48,0a24,17 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,144a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,144a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,162Q200,174 212,162" fill="none"/>
+</svg>

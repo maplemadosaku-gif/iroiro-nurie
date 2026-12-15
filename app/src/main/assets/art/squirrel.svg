@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>どんぐりと りす</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M245,296Q358,308 344,176Q332,85 266,119Q226,161 273,200Q315,214 302,257L250,261Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M122,286a68,59 0 1,0 136,0a68,59 0 1,0 -136,0Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M119,111a18,36 0 1,0 36,0a18,36 0 1,0 -36,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M215,111a18,36 0 1,0 36,0a18,36 0 1,0 -36,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M108,177a77,65 0 1,0 154,0a77,65 0 1,0 -154,0Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M150,290a35,42 0 1,0 70,0a35,42 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="nut" data-label="どんぐり" data-paintable="true" d="M157,274H220Q220,320 189,338Q157,320 157,274Z" fill="#FFFFFF"/>
+  <path id="cap" data-label="ぼうし" data-paintable="true" d="M153,272a36,14 0 1,0 72,0a36,14 0 1,0 -72,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M156,165a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M206,165a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="nose" data-label="" data-paintable="false" d="M178,199a7,7 0 1,0 14,0a7,7 0 1,0 -14,0Z" fill="#494253"/>
+</svg>

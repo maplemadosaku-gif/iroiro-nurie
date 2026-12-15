@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>なかよし さくらんぼ</title>
+  <path id="stem_l" data-label="えだ" data-paintable="true" d="M130,240Q133,119 212,77L222,88Q151,146 146,241Z" fill="#FFFFFF"/>
+  <path id="stem_r" data-label="えだ" data-paintable="true" d="M218,85Q290,141 281,249L265,247Q271,157 208,95Z" fill="#FFFFFF"/>
+  <path id="leaf" data-label="はっぱ" data-paintable="true" d="M217,83Q296,48 296,73Q308,108 217,83Z" fill="#FFFFFF"/>
+  <path id="cherry_l" data-label="さくらんぼ" data-paintable="true" d="M60,272a65,65 0 1,0 130,0a65,65 0 1,0 -130,0Z" fill="#FFFFFF"/>
+  <path id="cherry_r" data-label="さくらんぼ" data-paintable="true" d="M209,280a65,65 0 1,0 130,0a65,65 0 1,0 -130,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M101,270a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M141,270a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M113,293Q125,310 137,293" fill="none"/>
+  <path id="eye2_l" data-label="" data-paintable="false" d="M251,278a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye2_r" data-label="" data-paintable="false" d="M289,278a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile2" data-label="" data-paintable="false" d="M262,300Q274,313 286,300" fill="none"/>
+</svg>

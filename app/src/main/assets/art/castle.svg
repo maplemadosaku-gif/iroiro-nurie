@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ゆめの おしろ</title>
+  <path id="center" data-label="おしろ" data-paintable="true" d="M124,188h152v160h-152Z" fill="#FFFFFF"/>
+  <path id="tower_l" data-label="ひだりの とう" data-paintable="true" d="M65,151h72v197h-72Z" fill="#FFFFFF"/>
+  <path id="tower_r" data-label="みぎの とう" data-paintable="true" d="M263,151h72v197h-72Z" fill="#FFFFFF"/>
+  <path id="roof_l" data-label="やね" data-paintable="true" d="M54,151 L101,75 L148,151Z" fill="#FFFFFF"/>
+  <path id="roof_r" data-label="やね" data-paintable="true" d="M252,151 L299,75 L346,151Z" fill="#FFFFFF"/>
+  <path id="roof" data-label="まんなかの やね" data-paintable="true" d="M115,188 L200,77 L285,188Z" fill="#FFFFFF"/>
+  <path id="door" data-label="ドア" data-paintable="true" d="M169,348V277Q200,237 231,277V348Z" fill="#FFFFFF"/>
+  <path id="window_l" data-label="まど" data-paintable="true" d="M87,192h28v40h-28Z" fill="#FFFFFF"/>
+  <path id="window_r" data-label="まど" data-paintable="true" d="M285,192h28v40h-28Z" fill="#FFFFFF"/>
+  <path id="flag" data-label="はた" data-paintable="true" d="M200,77 L200,37 L252,50 L200,62Z" fill="#FFFFFF"/>
+</svg>

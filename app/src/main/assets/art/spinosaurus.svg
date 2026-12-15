@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>せびれの スピノサウルス</title>
+  <path id="sail" data-label="せびれ" data-paintable="true" d="M140,212Q122,105 167,93Q199,52 229,97Q273,99 283,206Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M271,247Q328,265 359,219Q351,298 267,293Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M110,247a100,61 0 1,0 200,0a100,61 0 1,0 -200,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M136,174L106,232Q107,269 150,270L176,210Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M141,156Q120,122 84,144L40,161Q24,192 73,193L131,189Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M135,281h40v65h-40Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M239,281h40v65h-40Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="て" data-paintable="true" d="M149,216L110,242L119,258L166,240Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M109,155a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="sail_lines" data-label="" data-paintable="false" d="M176,113L183,187M218,111L224,187M44,179H85" fill="none"/>
+</svg>

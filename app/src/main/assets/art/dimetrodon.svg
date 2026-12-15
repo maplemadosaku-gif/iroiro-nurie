@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>せびれの ディメトロドン</title>
+  <path id="sail" data-label="せびれ" data-paintable="true" d="M102,231Q108,66 205,61Q289,59 302,233Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M285,249Q339,243 369,202L362,268L284,294Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M94,259a108,49 0 1,0 216,0a108,49 0 1,0 -216,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M29,251a48,33 0 1,0 96,0a48,33 0 1,0 -96,0Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M128,283L102,317L120,341L147,331L136,314L168,292Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M246,286L265,318L254,337L280,346L300,316L279,283Z" fill="#FFFFFF"/>
+  <path id="sail_lines" data-label="" data-paintable="false" d="M151,109L169,214M200,74V211M247,107L231,214" fill="none"/>
+  <path id="eye" data-label="" data-paintable="false" d="M60,241a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M32,259H68" fill="none"/>
+</svg>

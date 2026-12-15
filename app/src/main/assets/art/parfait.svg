@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>わくわく パフェ</title>
+  <path id="glass" data-label="グラス" data-paintable="true" d="M111,195H289L256,309H144Z" fill="#FFFFFF"/>
+  <path id="cream" data-label="クリーム" data-paintable="true" d="M112,189a88,42 0 1,0 176,0a88,42 0 1,0 -176,0Z" fill="#FFFFFF"/>
+  <path id="scoop_l" data-label="アイス" data-paintable="true" d="M107,139a44,44 0 1,0 88,0a44,44 0 1,0 -88,0Z" fill="#FFFFFF"/>
+  <path id="scoop_r" data-label="アイス" data-paintable="true" d="M200,139a44,44 0 1,0 88,0a44,44 0 1,0 -88,0Z" fill="#FFFFFF"/>
+  <path id="berry" data-label="いちご" data-paintable="true" d="M180,110Q160,78 184,62Q200,54 216,62Q240,78 220,110L200,129Z" fill="#FFFFFF"/>
+  <path id="stem" data-label="あし" data-paintable="true" d="M192,309h16v35h-16Z" fill="#FFFFFF"/>
+  <path id="base" data-label="だい" data-paintable="true" d="M134,351a66,12 0 1,0 132,0a66,12 0 1,0 -132,0Z" fill="#FFFFFF"/>
+  <path id="layer" data-label="くだもの" data-paintable="true" d="M126,249 L274,249 L266,275 L134,275Z" fill="#FFFFFF"/>
+  <path id="wafer" data-label="ウエハース" data-paintable="true" d="M256,118 L279,54 L298,61 L275,133Z" fill="#FFFFFF"/>
+</svg>

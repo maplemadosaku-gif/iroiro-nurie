@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>やまへ おでかけ</title>
+  <path id="back" data-label="うしろの やま" data-paintable="true" d="M197,306 L287,113 L374,306Z" fill="#FFFFFF"/>
+  <path id="mountain" data-label="やま" data-paintable="true" d="M32,327 L174,72 L316,327Z" fill="#FFFFFF"/>
+  <path id="snow" data-label="ゆき" data-paintable="true" d="M174,72 L224,162 L193,148 L175,173 L153,150 L126,159Z" fill="#FFFFFF"/>
+  <path id="sun" data-label="おひさま" data-paintable="true" d="M282,69a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="grass" data-label="くさ" data-paintable="true" d="M24,327Q200,304 376,327V356H24Z" fill="#FFFFFF"/>
+  <path id="cloud" data-label="くも" data-paintable="true" d="M43,113Q23,103 36,87Q29,66 50,62Q66,43 83,61Q109,53 113,75Q135,87 119,105Z" fill="#FFFFFF"/>
+</svg>

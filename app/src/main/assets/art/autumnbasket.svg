@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あきの かご</title>
+  <path id="handle" data-label="とって" data-paintable="true" d="M81,219Q70,63 200,63Q330,63 319,219H299Q307,84 200,84Q93,84 101,219Z" fill="#FFFFFF"/>
+  <path id="apple" data-label="りんご" data-paintable="true" d="M91,188a49,49 0 1,0 98,0a49,49 0 1,0 -98,0Z" fill="#FFFFFF"/>
+  <path id="pear" data-label="なし" data-paintable="true" d="M220,132Q246,110 262,136L272,173Q307,213 265,241H216Q179,210 210,174Z" fill="#FFFFFF"/>
+  <path id="basket" data-label="かご" data-paintable="true" d="M66,224H334L308,347H92Z" fill="#FFFFFF"/>
+  <path id="rim" data-label="かごの ふち" data-paintable="true" d="M57,216h286v24h-286Z" fill="#FFFFFF"/>
+  <path id="weave" data-label="" data-paintable="false" d="M80,269H320M87,308H313M130,240L141,347M196,240V347M263,240L252,347" fill="none"/>
+</svg>

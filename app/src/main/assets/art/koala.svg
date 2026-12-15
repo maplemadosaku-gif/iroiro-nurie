@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぎゅっと コアラ</title>
+  <path id="tree" data-label="きの えだ" data-paintable="true" d="M256,70h31v282h-31Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M128,285a74,61 0 1,0 148,0a74,61 0 1,0 -148,0Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M221,252L291,235L304,258L235,289Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="ひだりの あし" data-paintable="true" d="M117,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="みぎの あし" data-paintable="true" d="M219,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M56,135a49,49 0 1,0 98,0a49,49 0 1,0 -98,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M246,135a49,49 0 1,0 98,0a49,49 0 1,0 -98,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M110,182a90,75 0 1,0 180,0a90,75 0 1,0 -180,0Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="おはな" data-paintable="true" d="M178,189a22,36 0 1,0 44,0a22,36 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M156,162a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M236,162a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,231Q200,248 212,231" fill="none"/>
+</svg>

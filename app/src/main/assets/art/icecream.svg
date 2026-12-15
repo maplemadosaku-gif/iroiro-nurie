@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>さんだん アイス</title>
+  <path id="cone" data-label="コーン" data-paintable="true" d="M127,223 L273,223 L200,365Z" fill="#FFFFFF"/>
+  <path id="scoop_l" data-label="アイス" data-paintable="true" d="M94,200a51,51 0 1,0 102,0a51,51 0 1,0 -102,0Z" fill="#FFFFFF"/>
+  <path id="scoop_r" data-label="アイス" data-paintable="true" d="M202,200a51,51 0 1,0 102,0a51,51 0 1,0 -102,0Z" fill="#FFFFFF"/>
+  <path id="scoop_top" data-label="アイス" data-paintable="true" d="M142,124a58,58 0 1,0 116,0a58,58 0 1,0 -116,0Z" fill="#FFFFFF"/>
+  <path id="cherry" data-label="さくらんぼ" data-paintable="true" d="M182,55a18,18 0 1,0 36,0a18,18 0 1,0 -36,0Z" fill="#FFFFFF"/>
+  <path id="stem" data-label="" data-paintable="false" d="M200,37Q201,22 215,18" fill="none"/>
+  <path id="waffle" data-label="" data-paintable="false" d="M153,274L221,324M174,234L240,286M160,289L222,236M181,329L254,257" fill="none"/>
+</svg>

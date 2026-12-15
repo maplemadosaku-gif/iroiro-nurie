@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぐるぐる アンモナイト</title>
+  <path id="shell" data-label="から" data-paintable="true" d="M81,199a116,116 0 1,0 232,0a116,116 0 1,0 -232,0Z" fill="#FFFFFF"/>
+  <path id="ring" data-label="からの もよう" data-paintable="true" d="M119,199a78,78 0 1,0 156,0a78,78 0 1,0 -156,0Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M159,199a38,38 0 1,0 76,0a38,38 0 1,0 -76,0Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M267,267Q322,262 337,296L355,290Q364,321 337,326L307,309L323,338L303,344L284,311L293,348L271,350L259,295Z" fill="#FFFFFF"/>
+  <path id="ribs" data-label="" data-paintable="false" d="M97,167L123,178M112,119L139,145M167,88L173,121M223,87L216,121M274,115L251,143M307,169L273,178M308,227L272,217M273,278L248,254M220,312L216,277M160,310L173,275M111,275L137,251M83,218L120,214" fill="none"/>
+</svg>

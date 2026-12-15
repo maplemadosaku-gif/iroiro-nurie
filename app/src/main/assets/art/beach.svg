@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うみと かいがら</title>
+  <path id="sea" data-label="うみ" data-paintable="true" d="M25,213Q65,194 105,213Q145,194 185,213Q225,194 265,213Q305,194 375,213V322H25Z" fill="#FFFFFF"/>
+  <path id="sand" data-label="すなはま" data-paintable="true" d="M25,301Q168,270 375,310V370H25Z" fill="#FFFFFF"/>
+  <path id="sun" data-label="おひさま" data-paintable="true" d="M283,83a34,34 0 1,0 68,0a34,34 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="umbrella" data-label="パラソル" data-paintable="true" d="M44,177Q125,43 206,177Z" fill="#FFFFFF"/>
+  <path id="panel" data-label="パラソルの もよう" data-paintable="true" d="M125,77Q93,116 97,177H154Q157,117 125,77Z" fill="#FFFFFF"/>
+  <path id="pole" data-label="" data-paintable="false" d="M125,178V311" fill="none"/>
+  <path id="shell" data-label="かいがら" data-paintable="true" d="M246,338Q202,300 226,274Q245,252 259,275Q278,252 294,275Q320,303 272,338Z" fill="#FFFFFF"/>
+  <path id="shell_lines" data-label="" data-paintable="false" d="M260,331V282M254,330L235,287M267,330L285,288" fill="none"/>
+</svg>

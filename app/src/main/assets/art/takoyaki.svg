@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ころころ たこやき</title>
+  <path id="tray" data-label="おふね" data-paintable="true" d="M43,261L355,251L319,329L85,342Z" fill="#FFFFFF"/>
+  <path id="ball0" data-label="たこやき" data-paintable="true" d="M66,231a43,43 0 1,0 86,0a43,43 0 1,0 -86,0Z" fill="#FFFFFF"/>
+  <path id="ball1" data-label="たこやき" data-paintable="true" d="M159,226a43,43 0 1,0 86,0a43,43 0 1,0 -86,0Z" fill="#FFFFFF"/>
+  <path id="ball2" data-label="たこやき" data-paintable="true" d="M251,220a43,43 0 1,0 86,0a43,43 0 1,0 -86,0Z" fill="#FFFFFF"/>
+  <path id="sauce" data-label="ソース" data-paintable="true" d="M73,218Q107,182 143,218L136,236L116,225L97,240L78,233Z" fill="#FFFFFF"/>
+  <path id="sauce2" data-label="ソース" data-paintable="true" d="M166,213Q200,177 236,213L229,231L209,220L190,235L171,228Z" fill="#FFFFFF"/>
+  <path id="topping" data-label="" data-paintable="false" d="M269,204L311,226M268,219L307,204M87,224L127,215" fill="none"/>
+</svg>

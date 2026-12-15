@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>げんきな ティラノサウルス</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M230,268Q322,293 346,236Q353,318 237,327Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M152,168Q243,157 262,253Q267,305 217,319L146,282Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M128,168Q59,188 57,128Q54,85 128,86Q190,85 188,126L180,198Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M145,251a36,50 0 1,0 72,0a36,50 0 1,0 -72,0Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="ちいさな て" data-paintable="true" d="M167,201L121,215L123,236L178,226Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M145,283L151,329L118,330V350H186L194,288Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M219,288L233,330L208,333V350H269L258,287Z" fill="#FFFFFF"/>
+  <path id="teeth" data-label="は" data-paintable="true" d="M64,144H146L135,161L120,147L105,162L90,147L78,158Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M136,116a6,6 0 1,0 12,0a6,6 0 1,0 -12,0Z" fill="#494253"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふゆの ゆきだるま</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M111,274a89,89 0 1,0 178,0a89,89 0 1,0 -178,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M136,147a64,64 0 1,0 128,0a64,64 0 1,0 -128,0Z" fill="#FFFFFF"/>
+  <path id="hat" data-label="ぼうし" data-paintable="true" d="M147,93L155,45H242L250,93Z" fill="#FFFFFF"/>
+  <path id="brim" data-label="ぼうしの ふち" data-paintable="true" d="M133,90h134v17h-134Z" fill="#FFFFFF"/>
+  <path id="scarf" data-label="マフラー" data-paintable="true" d="M146,198H254V221H224V269H198V223H146Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="はな" data-paintable="true" d="M195,151 L245,163 L195,175Z" fill="#FFFFFF"/>
+  <path id="arms" data-label="" data-paintable="false" d="M115,259L54,215M68,225L60,192M286,259L347,215M333,225L341,192" fill="none"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,137a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,137a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="button" data-label="ボタン" data-paintable="true" d="M191,301a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+</svg>

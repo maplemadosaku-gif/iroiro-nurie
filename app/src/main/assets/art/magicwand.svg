@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>きらり まほうの つえ</title>
+  <path id="stick" data-label="つえ" data-paintable="true" d="M113,337 L100,324 L249,151 L266,168Z" fill="#FFFFFF"/>
+  <path id="star" data-label="ほし" data-paintable="true" d="M262.0,53.0 L282.37,101.97 L335.23,106.21 L294.95,140.71 L307.26,192.29 L262.0,164.65 L216.74,192.29 L229.05,140.71 L188.77,106.21 L241.63,101.97Z" fill="#FFFFFF"/>
+  <path id="ribbon_l" data-label="リボン" data-paintable="true" d="M225,193Q159,154 161,199Q166,232 225,193Z" fill="#FFFFFF"/>
+  <path id="ribbon_r" data-label="リボン" data-paintable="true" d="M225,193Q287,168 280,210Q270,237 225,193Z" fill="#FFFFFF"/>
+  <path id="tiny_l" data-label="ちいさな ほし" data-paintable="true" d="M83.0,96.0 L89.61,111.9 L106.78,113.27 L93.7,124.48 L97.69,141.23 L83.0,132.25 L68.31,141.23 L72.3,124.48 L59.22,113.27 L76.39,111.9Z" fill="#FFFFFF"/>
+  <path id="tiny_r" data-label="ちいさな ほし" data-paintable="true" d="M318.0,266.0 L325.41,283.81 L344.63,285.35 L329.98,297.89 L334.46,316.65 L318.0,306.6 L301.54,316.65 L306.02,297.89 L291.37,285.35 L310.59,283.81Z" fill="#FFFFFF"/>
+  <path id="sparkle" data-label="" data-paintable="false" d="M72,230H99M85,217V244M166,64H189M177,53V76" fill="none"/>
+</svg>

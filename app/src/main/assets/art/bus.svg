@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>まちの バス</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M57,119Q57,97 80,97H319Q342,97 342,119V291H57Z" fill="#FFFFFF"/>
+  <path id="bumper" data-label="バンパー" data-paintable="true" d="M49,279h301v24h-301Z" fill="#FFFFFF"/>
+  <path id="window0" data-label="まど" data-paintable="true" d="M74,123h46v67h-46Z" fill="#FFFFFF"/>
+  <path id="window1" data-label="まど" data-paintable="true" d="M134,123h46v67h-46Z" fill="#FFFFFF"/>
+  <path id="window2" data-label="まど" data-paintable="true" d="M194,123h46v67h-46Z" fill="#FFFFFF"/>
+  <path id="door" data-label="ドア" data-paintable="true" d="M262,123h62v153h-62Z" fill="#FFFFFF"/>
+  <path id="door_line" data-label="" data-paintable="false" d="M293,123V276" fill="none"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M79,301a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M259,301a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="hub_l" data-label="ホイール" data-paintable="true" d="M99,301a13,13 0 1,0 26,0a13,13 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="hub_r" data-label="ホイール" data-paintable="true" d="M279,301a13,13 0 1,0 26,0a13,13 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="sign" data-label="かんばん" data-paintable="true" d="M126,206h92v34h-92Z" fill="#FFFFFF"/>
+</svg>

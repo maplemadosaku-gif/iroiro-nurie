@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>きょうりゅうの あしあと</title>
+  <path id="ground" data-label="すな" data-paintable="true" d="M43,53h314v302h-314Z" fill="#FFFFFF"/>
+  <path id="print0" data-label="あしあと" data-paintable="true" d="M133,174L105,143L100,108L121,122L133,94L145,122L166,108L161,143Z" fill="#FFFFFF"/>
+  <path id="print1" data-label="あしあと" data-paintable="true" d="M261,250L233,219L228,184L249,198L261,170L273,198L294,184L289,219Z" fill="#FFFFFF"/>
+  <path id="print2" data-label="あしあと" data-paintable="true" d="M154,336L126,305L121,270L142,284L154,256L166,284L187,270L182,305Z" fill="#FFFFFF"/>
+  <path id="stone" data-label="いし" data-paintable="true" d="M247,100a33,21 0 1,0 66,0a33,21 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="grass" data-label="くさ" data-paintable="true" d="M59,333 L65,289 L78,321 L92,292 L95,333Z" fill="#FFFFFF"/>
+</svg>

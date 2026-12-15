@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ゆらり たつのおとしご</title>
+  <path id="fin" data-label="ひれ" data-paintable="true" d="M244,203L300,202L283,246L245,251Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M220,155Q276,172 261,233Q254,273 215,280Q178,284 188,316Q207,342 230,311L246,323Q213,375 167,338Q135,301 168,266Q211,235 183,200Z" fill="#FFFFFF"/>
+  <path id="spikes" data-label="せなかの とげ" data-paintable="true" d="M247,183 L270,155 L278,190 L295,204 L262,216Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M177,115Q224,77 250,119Q267,156 229,181L174,171L119,175L118,152L166,144Z" fill="#FFFFFF"/>
+  <path id="crest" data-label="とさか" data-paintable="true" d="M190,111 L183,75 L207,88 L222,65 L234,112Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M211,126a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="belly_lines" data-label="" data-paintable="false" d="M185,224L233,237M172,260L207,275" fill="none"/>
+</svg>

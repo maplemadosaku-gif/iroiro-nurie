@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うちゅうの おさんぽ</title>
+  <path id="backpack" data-label="リュック" data-paintable="true" d="M127,173h146v128h-146Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ふく" data-paintable="true" d="M144,173h112v138h-112Z" fill="#FFFFFF"/>
+  <path id="arm_l" data-label="うで" data-paintable="true" d="M145,190 L82,227 L98,254 L149,228Z" fill="#FFFFFF"/>
+  <path id="arm_r" data-label="うで" data-paintable="true" d="M255,190 L318,227 L302,254 L251,228Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M151,302h40v65h-40Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M209,302h40v65h-40Z" fill="#FFFFFF"/>
+  <path id="helmet" data-label="ヘルメット" data-paintable="true" d="M123,123a77,77 0 1,0 154,0a77,77 0 1,0 -154,0Z" fill="#FFFFFF"/>
+  <path id="visor" data-label="まど" data-paintable="true" d="M142,122a58,47 0 1,0 116,0a58,47 0 1,0 -116,0Z" fill="#FFFFFF"/>
+  <path id="panel" data-label="そうさばん" data-paintable="true" d="M162,211h76v49h-76Z" fill="#FFFFFF"/>
+  <path id="button" data-label="ボタン" data-paintable="true" d="M210,236a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="panel_lines" data-label="" data-paintable="false" d="M171,224H193M171,239H193" fill="none"/>
+</svg>

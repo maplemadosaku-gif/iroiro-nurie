@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うちゅうの ヘルメット</title>
+  <path id="helmet" data-label="ヘルメット" data-paintable="true" d="M68,193a132,124 0 1,0 264,0a132,124 0 1,0 -264,0Z" fill="#FFFFFF"/>
+  <path id="visor" data-label="まど" data-paintable="true" d="M100,187a100,83 0 1,0 200,0a100,83 0 1,0 -200,0Z" fill="#FFFFFF"/>
+  <path id="collar" data-label="くびの ところ" data-paintable="true" d="M118,291h164v43h-164Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみの ところ" data-paintable="true" d="M51,162h28v67h-28Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみの ところ" data-paintable="true" d="M321,162h28v67h-28Z" fill="#FFFFFF"/>
+  <path id="shine" data-label="ひかり" data-paintable="true" d="M131,143Q145,122 174,122L175,136Q152,137 144,153Z" fill="#FFFFFF"/>
+  <path id="star" data-label="マーク" data-paintable="true" d="M200.0,147.0 L210.32,171.8 L237.09,173.95 L216.69,191.42 L222.92,217.55 L200.0,203.55 L177.08,217.55 L183.31,191.42 L162.91,173.95 L189.68,171.8Z" fill="#FFFFFF"/>
+</svg>

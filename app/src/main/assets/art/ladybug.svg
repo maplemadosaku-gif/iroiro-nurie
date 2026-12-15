@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>てんとうむしの おさんぽ</title>
+  <path id="legs" data-label="" data-paintable="false" d="M108,189L63,168M101,237H51M117,280L74,312M292,189L337,168M299,237H349M283,280L326,312" fill="none"/>
+  <path id="body" data-label="はね" data-paintable="true" d="M98,234a102,108 0 1,0 204,0a102,108 0 1,0 -204,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M144,119a56,43 0 1,0 112,0a56,43 0 1,0 -112,0Z" fill="#FFFFFF"/>
+  <path id="spot_l1" data-label="もよう" data-paintable="true" d="M126,202a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="spot_r1" data-label="もよう" data-paintable="true" d="M234,202a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="spot_l2" data-label="もよう" data-paintable="true" d="M130,274a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="spot_r2" data-label="もよう" data-paintable="true" d="M230,274a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="seam" data-label="" data-paintable="false" d="M200,159V341" fill="none"/>
+  <path id="feelers" data-label="" data-paintable="false" d="M180,80L164,58M220,80L236,58" fill="none"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M175,115a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M217,115a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

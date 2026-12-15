@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あおい ちきゅう</title>
+  <path id="ocean" data-label="うみ" data-paintable="true" d="M72,211a128,128 0 1,0 256,0a128,128 0 1,0 -256,0Z" fill="#FFFFFF"/>
+  <path id="land1" data-label="りく" data-paintable="true" d="M101,129L141,103L181,113L174,146L203,162L186,188L155,185L143,215L111,199L96,166Z" fill="#FFFFFF"/>
+  <path id="land2" data-label="りく" data-paintable="true" d="M165,222L203,213L228,248L210,276L206,319L184,327L173,280L150,253Z" fill="#FFFFFF"/>
+  <path id="land3" data-label="りく" data-paintable="true" d="M240,103L282,119L314,166L303,201L267,191L258,222L235,203L242,174L221,145Z" fill="#FFFFFF"/>
+  <path id="land4" data-label="りく" data-paintable="true" d="M268,265L302,259L310,284L280,300L257,287Z" fill="#FFFFFF"/>
+  <path id="orbit" data-label="" data-paintable="false" d="M47,136Q22,75 96,74M314,337Q378,341 369,286" fill="none"/>
+</svg>

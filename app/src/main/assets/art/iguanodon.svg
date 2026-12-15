@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おやゆび イグアノドン</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M244,268Q314,296 352,246Q350,323 246,323Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M141,252a64,76 0 1,0 128,0a64,76 0 1,0 -128,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M162,150H203L224,219L160,235Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M102,138Q108,105 164,112L204,137L194,177L112,181Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M166,299L165,336H137V356H198L209,303Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M224,300L244,337H222V356H282L266,298Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M185,215L128,235L139,258L199,240Z" fill="#FFFFFF"/>
+  <path id="thumb" data-label="おやゆび" data-paintable="true" d="M136,229 L105,202 L114,244Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M180,264a30,44 0 1,0 60,0a30,44 0 1,0 -60,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M157,133a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M106,163H151" fill="none"/>
+</svg>

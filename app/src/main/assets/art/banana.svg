@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にっこり バナナ</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M95,86 L119,72 L140,104 L119,124Z" fill="#FFFFFF"/>
+  <path id="fruit" data-label="バナナ" data-paintable="true" d="M118,113Q148,281 311,192L337,205Q276,347 141,291Q63,245 90,125Z" fill="#FFFFFF"/>
+  <path id="peel" data-label="かわ" data-paintable="true" d="M109,137Q139,317 313,214Q245,331 142,291Q73,249 90,144Z" fill="#FFFFFF"/>
+  <path id="tip" data-label="さき" data-paintable="true" d="M310,192 L338,180 L352,197 L337,217Z" fill="#FFFFFF"/>
+  <path id="smile" data-label="" data-paintable="false" d="M170,236Q190,252 206,231" fill="none"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M155,222a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M203,215a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

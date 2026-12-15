@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>そらとぶ プテラノドン</title>
+  <path id="wing_l" data-label="ひだりの つばさ" data-paintable="true" d="M182,194L38,98L53,260L111,221L151,262L187,231Z" fill="#FFFFFF"/>
+  <path id="wing_r" data-label="みぎの つばさ" data-paintable="true" d="M218,194L362,98L347,260L289,221L249,262L213,231Z" fill="#FFFFFF"/>
+  <path id="crest" data-label="とさか" data-paintable="true" d="M215,148 L261,64 L236,166Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M172,236a28,62 0 1,0 56,0a28,62 0 1,0 -56,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M175,164a33,33 0 1,0 66,0a33,33 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="beak" data-label="くちばし" data-paintable="true" d="M184,153 L124,181 L186,185Z" fill="#FFFFFF"/>
+  <path id="feet" data-label="あし" data-paintable="true" d="M183,288 L171,321 L200,308 L229,321 L217,288Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M201,157a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="wing_lines" data-label="" data-paintable="false" d="M182,205L53,260M218,205L347,260" fill="none"/>
+</svg>

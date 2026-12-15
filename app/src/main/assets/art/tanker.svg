@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぴかぴか タンクローリー</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M53,208h200v76h-200Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M243,166H302L343,215V283H243Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M256,182 L294,182 L320,213 L256,213Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M79,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M95.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M265,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M281.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="tank" data-label="タンク" data-paintable="true" d="M73,123H214Q246,123 246,174Q246,224 214,224H73Q40,224 40,174Q40,123 73,123Z" fill="#FFFFFF"/>
+  <path id="hatch" data-label="ふた" data-paintable="true" d="M123,104h53v19h-53Z" fill="#FFFFFF"/>
+  <path id="bands" data-label="" data-paintable="false" d="M100,124V223M196,124V223" fill="none"/>
+  <path id="drop" data-label="マーク" data-paintable="true" d="M148,149Q119,181 148,196Q177,181 148,149Z" fill="#FFFFFF"/>
+</svg>

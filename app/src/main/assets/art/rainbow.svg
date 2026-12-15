@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にじと おひさま</title>
+  <path id="sun" data-label="おひさま" data-paintable="true" d="M275,87a34,34 0 1,0 68,0a34,34 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="rays" data-label="" data-paintable="false" d="M309,32 V20 M309,142 V154 M254,87 H242 M364,87 H376 M270,48 L260,38 M348,48 L358,38 M270,126 L260,136 M348,126 L358,136" fill="none"/>
+  <path id="outer" data-label="にじの そと" data-paintable="true" d="M49,279 A151,151 0 0,1 351,279 L324,279 A124,124 0 0,0 76,279Z" fill="#FFFFFF"/>
+  <path id="middle" data-label="にじの まんなか" data-paintable="true" d="M76,279 A124,124 0 0,1 324,279 L297,279 A97,97 0 0,0 103,279Z" fill="#FFFFFF"/>
+  <path id="inner" data-label="にじの うち" data-paintable="true" d="M103,279 A97,97 0 0,1 297,279 L270,279 A70,70 0 0,0 130,279Z" fill="#FFFFFF"/>
+  <path id="cloud_l" data-label="ひだりの くも" data-paintable="true" d="M39,308 Q12,295 28,273 Q22,250 46,244 Q55,216 79,231 Q104,218 117,241 Q146,240 142,265 Q160,282 143,300 Q135,313 115,308Z" fill="#FFFFFF"/>
+  <path id="cloud_r" data-label="みぎの くも" data-paintable="true" d="M285,308 Q261,305 265,282 Q245,261 269,245 Q274,222 299,231 Q322,216 338,240 Q366,239 365,266 Q390,289 366,306Z" fill="#FFFFFF"/>
+  <path id="hill" data-label="おか" data-paintable="true" d="M36,370 Q112,303 202,350 Q290,311 365,370Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="おはな" data-paintable="true" d="M178,341 Q152,319 173,307 Q169,283 192,290 Q211,271 220,296 Q247,293 241,317 Q256,339 231,346 Q215,367 202,348 Q181,363 178,341Z" fill="#FFFFFF"/>
+  <path id="center" data-label="おはなの まんなか" data-paintable="true" d="M194,321a13,13 0 1,0 26,0a13,13 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M294,85a3,3 0 1,0 6,0a3,3 0 1,0 -6,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M318,85a3,3 0 1,0 6,0a3,3 0 1,0 -6,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M300,99 Q309,108 318,99" fill="none"/>
+</svg>

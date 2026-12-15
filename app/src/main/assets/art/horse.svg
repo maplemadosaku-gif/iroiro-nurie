@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぱかぱか おうま</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M295,241Q350,238 344,325L314,317Q326,275 290,272Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M130,260a94,53 0 1,0 188,0a94,53 0 1,0 -188,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M132,156H177L193,245L139,268Z" fill="#FFFFFF"/>
+  <path id="mane" data-label="たてがみ" data-paintable="true" d="M176,119Q217,149 197,221L177,224L157,145Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M130,107Q176,102 180,147L161,178Q112,202 81,177Q62,152 88,133Z" fill="#FFFFFF"/>
+  <path id="ear" data-label="みみ" data-paintable="true" d="M133,92a13,30 0 1,0 26,0a13,30 0 1,0 -26,0Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M151,297h28v62h-28Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M263,297h28v62h-28Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="はなの もよう" data-paintable="true" d="M74,164a22,19 0 1,0 44,0a22,19 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M132,137a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+</svg>

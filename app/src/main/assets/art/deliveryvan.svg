@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おとどけ トラック</title>
+  <path id="box" data-label="にもついれ" data-paintable="true" d="M48,117h206v169h-206Z" fill="#FFFFFF"/>
+  <path id="label" data-label="かんばん" data-paintable="true" d="M96,156h110v76h-110Z" fill="#FFFFFF"/>
+  <path id="package" data-label="はこ" data-paintable="true" d="M119,175h64v39h-64Z" fill="#FFFFFF"/>
+  <path id="ribbon" data-label="" data-paintable="false" d="M151,175V214" fill="none"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M53,208h200v76h-200Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M243,166H302L343,215V283H243Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M256,182 L294,182 L320,213 L256,213Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M79,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M95.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M265,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M281.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+</svg>

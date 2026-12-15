@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふわふわ ききゅう</title>
+  <path id="balloon" data-label="ききゅう" data-paintable="true" d="M200,43Q342,43 327,170Q315,235 238,267H162Q85,235 73,170Q58,43 200,43Z" fill="#FFFFFF"/>
+  <path id="panel" data-label="まんなか" data-paintable="true" d="M200,43Q118,113 164,267H236Q282,113 200,43Z" fill="#FFFFFF"/>
+  <path id="basket" data-label="かご" data-paintable="true" d="M147,304H253L242,356H158Z" fill="#FFFFFF"/>
+  <path id="ropes" data-label="" data-paintable="false" d="M163,267L159,304M237,267L241,304" fill="none"/>
+  <path id="weave" data-label="" data-paintable="false" d="M149,319H251M154,336H246M181,304V356M219,304V356" fill="none"/>
+</svg>

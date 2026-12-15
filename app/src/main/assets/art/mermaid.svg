@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うみの にんぎょ</title>
+  <path id="hair" data-label="かみ" data-paintable="true" d="M139,172Q96,57 200,52Q304,57 261,194L277,266L222,258L200,178L165,258L121,242Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M175,243H225Q268,309 301,283Q336,260 350,291L324,314L354,337Q315,361 285,324Q201,366 167,299Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M172,169H228L242,246H158Z" fill="#FFFFFF"/>
+  <path id="face" data-label="かお" data-paintable="true" d="M154,128a46,51 0 1,0 92,0a46,51 0 1,0 -92,0Z" fill="#FFFFFF"/>
+  <path id="shell_l" data-label="むねの かいがら" data-paintable="true" d="M160,209a21,17 0 1,0 42,0a21,17 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="shell_r" data-label="むねの かいがら" data-paintable="true" d="M198,209a21,17 0 1,0 42,0a21,17 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="hairclip" data-label="かみかざり" data-paintable="true" d="M154.0,88.0 L159.82,101.99 L174.92,103.2 L163.42,113.06 L166.93,127.8 L154.0,119.9 L141.07,127.8 L144.58,113.06 L133.08,103.2 L148.18,101.99Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M179,125a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M213,125a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,149Q200,166 212,149" fill="none"/>
+  <path id="arms" data-label="" data-paintable="false" d="M165,188L123,223M235,188L277,223" fill="none"/>
+</svg>

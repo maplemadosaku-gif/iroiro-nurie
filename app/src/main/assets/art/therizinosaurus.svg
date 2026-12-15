@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ながい つめの テリジノサウルス</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M244,268Q314,296 352,246Q350,323 246,323Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M141,252a64,76 0 1,0 128,0a64,76 0 1,0 -128,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M162,150H203L224,219L160,235Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M118,119Q160,96 193,125L194,166L139,177L105,156Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M166,299L165,336H137V356H198L209,303Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M224,300L244,337H222V356H282L266,298Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M185,206L120,220L132,249L200,235Z" fill="#FFFFFF"/>
+  <path id="claws" data-label="ながい つめ" data-paintable="true" d="M121,226L72,284L94,273L91,304L112,279L111,309L141,252Z" fill="#FFFFFF"/>
+  <path id="feathers" data-label="むねの はね" data-paintable="true" d="M176,185L192,206L211,188L221,231L201,258L179,232L156,244L160,204Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M161,132a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M111,154L147,161" fill="none"/>
+</svg>

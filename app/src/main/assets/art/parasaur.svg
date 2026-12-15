@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>とさかの パラサウロロフス</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M257,259Q312,288 355,238Q346,317 257,307Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M128,259a84,63 0 1,0 168,0a84,63 0 1,0 -168,0Z" fill="#FFFFFF"/>
+  <path id="crest" data-label="とさか" data-paintable="true" d="M110,137Q104,61 181,65Q208,71 186,87Q132,83 142,147Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M117,151L102,245Q111,301 163,285L174,234L153,149Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M59,146a57,34 0 1,0 114,0a57,34 0 1,0 -114,0Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M159,293h38v52h-38Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M239,293h38v52h-38Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M165,266a42,34 0 1,0 84,0a42,34 0 1,0 -84,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M117,136a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M66,156L97,163" fill="none"/>
+</svg>

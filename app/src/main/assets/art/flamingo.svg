@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>すらり フラミンゴ</title>
+  <path id="leg1" data-label="あし" data-paintable="true" d="M209,277 L223,277 L223,355 L191,355 L191,344 L209,344Z" fill="#FFFFFF"/>
+  <path id="leg2" data-label="あし" data-paintable="true" d="M244,272 L257,277 L289,317 L267,355 L255,350 L273,318Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M148,244a79,45 0 1,0 158,0a79,45 0 1,0 -158,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M166,249Q94,220 115,155Q136,119 172,123L177,143Q136,145 136,172Q123,205 184,218Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M138,113a40,32 0 1,0 80,0a40,32 0 1,0 -80,0Z" fill="#FFFFFF"/>
+  <path id="beak" data-label="くちばし" data-paintable="true" d="M209,109Q257,117 249,160L225,148L210,133Z" fill="#FFFFFF"/>
+  <path id="wing" data-label="つばさ" data-paintable="true" d="M189,239a42,24 0 1,0 84,0a42,24 0 1,0 -84,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M182,105a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+</svg>

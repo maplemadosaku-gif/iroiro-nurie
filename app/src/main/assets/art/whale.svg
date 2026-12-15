@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>しおふき くじら</title>
+  <path id="tail" data-label="おびれ" data-paintable="true" d="M286,237Q311,187 352,196L347,227L375,244Q338,276 296,278Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M43,224Q41,153 141,151Q247,151 290,231L305,279Q240,338 119,308Q44,287 43,224Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M45,256Q159,306 298,264L305,279Q240,338 119,308Q67,292 45,256Z" fill="#FFFFFF"/>
+  <path id="flipper" data-label="ひれ" data-paintable="true" d="M156,263a35,21 0 1,0 70,0a35,21 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="spout" data-label="しお" data-paintable="true" d="M131,145Q87,108 109,84Q126,71 141,99Q152,56 173,75Q195,98 153,145Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M92,215a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M47,239Q76,258 98,240" fill="none"/>
+</svg>

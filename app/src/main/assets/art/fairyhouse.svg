@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>もりの ようせいの おうち</title>
+  <path id="house" data-label="おうち" data-paintable="true" d="M115,180h170v167h-170Z" fill="#FFFFFF"/>
+  <path id="roof" data-label="きのこの やね" data-paintable="true" d="M55,188Q76,51 200,51Q324,51 345,188Z" fill="#FFFFFF"/>
+  <path id="spot_l" data-label="やねの もよう" data-paintable="true" d="M99,142a21,21 0 1,0 42,0a21,21 0 1,0 -42,0Z" fill="#FFFFFF"/>
+  <path id="spot_m" data-label="やねの もよう" data-paintable="true" d="M175,97a23,23 0 1,0 46,0a23,23 0 1,0 -46,0Z" fill="#FFFFFF"/>
+  <path id="spot_r" data-label="やねの もよう" data-paintable="true" d="M259,147a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="door" data-label="ドア" data-paintable="true" d="M175,347V275Q200,240 225,275V347Z" fill="#FFFFFF"/>
+  <path id="window_l" data-label="まど" data-paintable="true" d="M126,236a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="window_r" data-label="まど" data-paintable="true" d="M234,236a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="windows" data-label="" data-paintable="false" d="M146,216V256M126,236H166M254,216V256M234,236H274" fill="none"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>にもつを はこぶ ピックアップ</title>
+  <path id="bed" data-label="にもつを のせる ところ" data-paintable="true" d="M52,185h158v79h-158Z" fill="#FFFFFF"/>
+  <path id="box1" data-label="にもつ" data-paintable="true" d="M68,143h64v42h-64Z" fill="#FFFFFF"/>
+  <path id="box2" data-label="にもつ" data-paintable="true" d="M141,126h51v59h-51Z" fill="#FFFFFF"/>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M53,208h200v76h-200Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M215,147H289L343,214V283H215Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M256,182 L294,182 L320,213 L256,213Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M79,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M95.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M265,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M281.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="rail" data-label="にだいの ふち" data-paintable="true" d="M46,181h166v17h-166Z" fill="#FFFFFF"/>
+</svg>

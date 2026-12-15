@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>たかく あげる クレーンしゃ</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M53,208h200v76h-200Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M243,166H302L343,215V283H243Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M256,182 L294,182 L320,213 L256,213Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M79,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M95.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M265,295a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M281.82,295a12.18,12.18 0 1,0 24.36,0a12.18,12.18 0 1,0 -24.36,0Z" fill="#FFFFFF"/>
+  <path id="boom" data-label="クレーンの うで" data-paintable="true" d="M121,215 L149,225 L283,65 L263,49Z" fill="#FFFFFF"/>
+  <path id="cable" data-label="" data-paintable="false" d="M274,68L315,68V193Q340,212 317,226Q298,226 298,209" fill="none"/>
+  <path id="base" data-label="うでの つけね" data-paintable="true" d="M117,224a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="load" data-label="つるされた はこ" data-paintable="true" d="M282,237h72v47h-72Z" fill="#FFFFFF"/>
+  <path id="ropes" data-label="" data-paintable="false" d="M318,222L284,237M318,222L352,237" fill="none"/>
+</svg>

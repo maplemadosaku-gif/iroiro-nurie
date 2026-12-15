@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>びゅーん レーシングカー</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M49,243L135,228L159,186H225L258,226L345,244V289H49Z" fill="#FFFFFF"/>
+  <path id="wing" data-label="うしろの ウイング" data-paintable="true" d="M54,198h42v22h-42Z" fill="#FFFFFF"/>
+  <path id="frontwing" data-label="まえの ウイング" data-paintable="true" d="M304,278h63v15h-63Z" fill="#FFFFFF"/>
+  <path id="window" data-label="うんてんせき" data-paintable="true" d="M168,202 L212,202 L234,230 L152,230Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M74,287a34,34 0 1,0 68,0a34,34 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M93.72,287a14.28,14.28 0 1,0 28.56,0a14.28,14.28 0 1,0 -28.56,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M251,287a34,34 0 1,0 68,0a34,34 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M270.72,287a14.28,14.28 0 1,0 28.56,0a14.28,14.28 0 1,0 -28.56,0Z" fill="#FFFFFF"/>
+  <path id="number" data-label="ゼッケン" data-paintable="true" d="M188,262a19,19 0 1,0 38,0a19,19 0 1,0 -38,0Z" fill="#FFFFFF"/>
+  <path id="one" data-label="" data-paintable="false" d="M205,250L210,246V277" fill="none"/>
+</svg>

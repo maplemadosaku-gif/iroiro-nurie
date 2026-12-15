@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>わんわん いぬ</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M124,286a76,68 0 1,0 152,0a76,68 0 1,0 -152,0Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="たれみみ" data-paintable="true" d="M130,110Q70,90 74,194Q89,243 124,195Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="たれみみ" data-paintable="true" d="M270,110Q330,90 326,194Q311,243 276,195Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M109,169a91,81 0 1,0 182,0a91,81 0 1,0 -182,0Z" fill="#FFFFFF"/>
+  <path id="patch" data-label="もよう" data-paintable="true" d="M129,156a25,33 0 1,0 50,0a25,33 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="paw_l" data-label="あし" data-paintable="true" d="M109,337a34,20 0 1,0 68,0a34,20 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="paw_r" data-label="あし" data-paintable="true" d="M223,337a34,20 0 1,0 68,0a34,20 0 1,0 -68,0Z" fill="#FFFFFF"/>
+  <path id="tongue" data-label="した" data-paintable="true" d="M185,209H215V226Q200,245 185,226Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="" data-paintable="false" d="M187,191a13,8 0 1,0 26,0a13,8 0 1,0 -26,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,164a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,164a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,182Q200,194 212,182" fill="none"/>
+</svg>

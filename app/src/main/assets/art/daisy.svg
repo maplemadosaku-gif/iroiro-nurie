@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>しろい マーガレット</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M192,188h16v168h-16Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M192,319Q124,239 124,264Q136,299 192,319Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M208,341Q275,267 275,292Q287,327 208,341Z" fill="#FFFFFF"/>
+  <path id="petals" data-label="はなびら" data-paintable="true" d="M184,112Q156,53 179,47Q202,43 209,104Q238,51 257,70Q276,88 227,124Q290,110 292,136Q294,163 231,159Q280,199 259,216Q236,231 214,178Q213,240 187,234Q164,228 179,174Q128,212 116,188Q103,166 167,145Q105,133 117,109Q129,87 184,112Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M176,150a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+</svg>

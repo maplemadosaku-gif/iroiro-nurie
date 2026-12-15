@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ならす ロードローラー</title>
+  <path id="body" data-label="ボディ" data-paintable="true" d="M86,208h191v66h-191Z" fill="#FFFFFF"/>
+  <path id="cab" data-label="うんてんせき" data-paintable="true" d="M103,119h100v89h-100Z" fill="#FFFFFF"/>
+  <path id="window" data-label="まど" data-paintable="true" d="M119,137h67v53h-67Z" fill="#FFFFFF"/>
+  <path id="roof" data-label="やね" data-paintable="true" d="M91,104h124v18h-124Z" fill="#FFFFFF"/>
+  <path id="wheel" data-label="タイヤ" data-paintable="true" d="M64,287a44,44 0 1,0 88,0a44,44 0 1,0 -88,0Z" fill="#FFFFFF"/>
+  <path id="wheel_hub" data-label="ホイール" data-paintable="true" d="M89.52,287a18.48,18.48 0 1,0 36.96,0a18.48,18.48 0 1,0 -36.96,0Z" fill="#FFFFFF"/>
+  <path id="arm" data-label="うで" data-paintable="true" d="M240,245 L307,265 L307,284 L233,267Z" fill="#FFFFFF"/>
+  <path id="roller" data-label="ローラー" data-paintable="true" d="M267,264H333Q357,264 357,304Q357,344 333,344H267Q242,344 242,304Q242,264 267,264Z" fill="#FFFFFF"/>
+  <path id="roller_side" data-label="ローラーの よこ" data-paintable="true" d="M309,304a24,40 0 1,0 48,0a24,40 0 1,0 -48,0Z" fill="#FFFFFF"/>
+</svg>

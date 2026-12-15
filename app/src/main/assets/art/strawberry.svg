@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>つぶつぶ いちご</title>
+  <path id="fruit" data-label="いちご" data-paintable="true" d="M93,144Q124,85 200,111Q276,85 307,144Q333,223 200,348Q67,223 93,144Z" fill="#FFFFFF"/>
+  <path id="leaf" data-label="はっぱ" data-paintable="true" d="M125,123L114,76L171,93L200,51L229,93L286,76L275,123L230,141L200,121L170,141Z" fill="#FFFFFF"/>
+  <path id="seed0" data-label="つぶ" data-paintable="true" d="M131,174a6,10 0 1,0 12,0a6,10 0 1,0 -12,0Z" fill="#FFFFFF"/>
+  <path id="seed1" data-label="つぶ" data-paintable="true" d="M194,165a6,10 0 1,0 12,0a6,10 0 1,0 -12,0Z" fill="#FFFFFF"/>
+  <path id="seed2" data-label="つぶ" data-paintable="true" d="M257,174a6,10 0 1,0 12,0a6,10 0 1,0 -12,0Z" fill="#FFFFFF"/>
+  <path id="seed3" data-label="つぶ" data-paintable="true" d="M154,231a6,10 0 1,0 12,0a6,10 0 1,0 -12,0Z" fill="#FFFFFF"/>
+  <path id="seed4" data-label="つぶ" data-paintable="true" d="M225,231a6,10 0 1,0 12,0a6,10 0 1,0 -12,0Z" fill="#FFFFFF"/>
+  <path id="seed5" data-label="つぶ" data-paintable="true" d="M191,283a6,10 0 1,0 12,0a6,10 0 1,0 -12,0Z" fill="#FFFFFF"/>
+</svg>

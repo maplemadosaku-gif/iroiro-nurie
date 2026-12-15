@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>たかい きと ブラキオサウルス</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M260,275Q325,293 366,252L354,298L272,315Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M125,273a91,51 0 1,0 182,0a91,51 0 1,0 -182,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="ながい くび" data-paintable="true" d="M133,116H170L185,265L138,279Z" fill="#FFFFFF"/>
+  <path id="head" data-label="あたま" data-paintable="true" d="M103,103a48,29 0 1,0 96,0a48,29 0 1,0 -96,0Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="まえあし" data-paintable="true" d="M144,295h33v67h-33Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="うしろあし" data-paintable="true" d="M254,300h33v62h-33Z" fill="#FFFFFF"/>
+  <path id="tree" data-label="き" data-paintable="true" d="M47,142H65V358H47Z" fill="#FFFFFF"/>
+  <path id="leaves" data-label="はっぱ" data-paintable="true" d="M56,98Q8,72 20,43Q60,23 87,57Q115,81 56,98Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M135,95a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M108,115L132,122" fill="none"/>
+</svg>

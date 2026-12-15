@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ちゅうちゅう ねずみ</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M259,303Q361,339 337,244L352,241Q386,351 260,328Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M136,288a64,61 0 1,0 128,0a64,61 0 1,0 -128,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="ひだりの あし" data-paintable="true" d="M117,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="みぎの あし" data-paintable="true" d="M219,335a32,19 0 1,0 64,0a32,19 0 1,0 -64,0Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M73,115a47,47 0 1,0 94,0a47,47 0 1,0 -94,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M233,115a47,47 0 1,0 94,0a47,47 0 1,0 -94,0Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M116,184a84,73 0 1,0 168,0a84,73 0 1,0 -168,0Z" fill="#FFFFFF"/>
+  <path id="inner_l" data-label="みみの なか" data-paintable="true" d="M91,110a27,27 0 1,0 54,0a27,27 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="inner_r" data-label="みみの なか" data-paintable="true" d="M255,110a27,27 0 1,0 54,0a27,27 0 1,0 -54,0Z" fill="#FFFFFF"/>
+  <path id="nose" data-label="おはな" data-paintable="true" d="M188,208a12,12 0 1,0 24,0a12,12 0 1,0 -24,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,168a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,168a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="whiskers" data-label="" data-paintable="false" d="M150,205L111,196M150,218L110,225M250,205L289,196M250,218L290,225" fill="none"/>
+</svg>

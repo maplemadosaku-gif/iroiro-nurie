@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>くるくる わくせい</title>
+  <path id="ring_back" data-label="わっか" data-paintable="true" d="M38,251Q43,202 183,156Q325,108 364,150Q377,203 238,250Q93,300 38,251Z" fill="#FFFFFF"/>
+  <path id="planet" data-label="ほし" data-paintable="true" d="M100,193a102,102 0 1,0 204,0a102,102 0 1,0 -204,0Z" fill="#FFFFFF"/>
+  <path id="ring_front" data-label="わっかの まえ" data-paintable="true" d="M38,251L56,224Q138,244 267,187Q328,163 345,140L364,150Q377,203 238,250Q93,300 38,251Z" fill="#FFFFFF"/>
+  <path id="spot" data-label="もよう" data-paintable="true" d="M149,135a30,16 0 1,0 60,0a30,16 0 1,0 -60,0Z" fill="#FFFFFF"/>
+  <path id="star" data-label="ちいさな ほし" data-paintable="true" d="M65.0,54.0 L71.88,70.53 L89.73,71.97 L76.13,83.62 L80.28,101.03 L65.0,91.7 L49.72,101.03 L53.87,83.62 L40.27,71.97 L58.12,70.53Z" fill="#FFFFFF"/>
+  <path id="star2" data-label="ちいさな ほし" data-paintable="true" d="M333.0,284.0 L339.88,300.53 L357.73,301.97 L344.13,313.62 L348.28,331.03 L333.0,321.7 L317.72,331.03 L321.87,313.62 L308.27,301.97 L326.12,300.53Z" fill="#FFFFFF"/>
+</svg>

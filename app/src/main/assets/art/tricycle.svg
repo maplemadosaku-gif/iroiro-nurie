@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ちいさな さんりんしゃ</title>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M44,290a48,48 0 1,0 96,0a48,48 0 1,0 -96,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M71.84,290a20.16,20.16 0 1,0 40.32,0a20.16,20.16 0 1,0 -40.32,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M258,290a48,48 0 1,0 96,0a48,48 0 1,0 -96,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M285.84,290a20.16,20.16 0 1,0 40.32,0a20.16,20.16 0 1,0 -40.32,0Z" fill="#FFFFFF"/>
+  <path id="frame" data-label="フレーム" data-paintable="true" d="M95,284L149,198H232L310,284L296,296L221,215H159L109,296Z" fill="#FFFFFF"/>
+  <path id="frame_lines" data-label="" data-paintable="false" d="M95,290H207L153,207M207,290L235,187" fill="none"/>
+  <path id="seat" data-label="サドル" data-paintable="true" d="M131,183h51v15h-51Z" fill="#FFFFFF"/>
+  <path id="handle" data-label="" data-paintable="false" d="M234,197L256,164H284" fill="none"/>
+  <path id="pedal" data-label="ペダル" data-paintable="true" d="M190,290a16,16 0 1,0 32,0a16,16 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="third" data-label="タイヤ" data-paintable="true" d="M173,311a25,25 0 1,0 50,0a25,25 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="third_hub" data-label="ホイール" data-paintable="true" d="M187.5,311a10.5,10.5 0 1,0 21.0,0a10.5,10.5 0 1,0 -21.0,0Z" fill="#FFFFFF"/>
+  <path id="basket" data-label="かご" data-paintable="true" d="M47,204h53v38h-53Z" fill="#FFFFFF"/>
+</svg>

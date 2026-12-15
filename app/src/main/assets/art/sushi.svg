@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ころんと おすし</title>
+  <path id="rice" data-label="ごはん" data-paintable="true" d="M82,205Q200,169 318,205V295Q200,337 82,295Z" fill="#FFFFFF"/>
+  <path id="topping" data-label="おさかな" data-paintable="true" d="M63,169Q195,115 337,169L324,227Q195,191 76,227Z" fill="#FFFFFF"/>
+  <path id="stripes" data-label="" data-paintable="false" d="M109,154L121,213M161,140L174,201M219,140L232,201M277,151L290,211" fill="none"/>
+  <path id="grains" data-label="" data-paintable="false" d="M112,262L122,256M169,286L180,280M240,270L250,276M280,251L289,245" fill="none"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ふわふわ オムライス</title>
+  <path id="plate" data-label="おさら" data-paintable="true" d="M40,293a160,58 0 1,0 320,0a160,58 0 1,0 -320,0Z" fill="#FFFFFF"/>
+  <path id="rice" data-label="ごはん" data-paintable="true" d="M72,283Q69,162 200,147Q331,162 328,283Q200,327 72,283Z" fill="#FFFFFF"/>
+  <path id="ketchup" data-label="ケチャップ" data-paintable="true" d="M126,211L143,193L165,208L188,188L212,207L237,189L270,207L260,226L238,212L215,232L189,213L166,231L144,216Z" fill="#FFFFFF"/>
+  <path id="leaf" data-label="パセリ" data-paintable="true" d="M320,306Q291,289 310,270Q312,247 334,261Q358,250 361,274Q378,298 350,307Z" fill="#FFFFFF"/>
+</svg>

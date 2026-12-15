@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>うみの プレシオサウルス</title>
+  <path id="flipper_l" data-label="ひれ" data-paintable="true" d="M152,262L99,322Q152,345 192,285Z" fill="#FFFFFF"/>
+  <path id="flipper_r" data-label="ひれ" data-paintable="true" d="M248,267L299,323Q329,299 281,249Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M281,240Q337,227 368,255L362,276L280,274Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M120,247a98,52 0 1,0 196,0a98,52 0 1,0 -196,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M142,254Q87,236 103,155L105,131H141L137,173Q124,216 162,224Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M65,123a51,33 0 1,0 102,0a51,33 0 1,0 -102,0Z" fill="#FFFFFF"/>
+  <path id="water1" data-label="なみ" data-paintable="true" d="M35,350Q60,330 85,350Q110,330 135,350L135,361H35Z" fill="#FFFFFF"/>
+  <path id="water2" data-label="なみ" data-paintable="true" d="M249,357Q274,337 299,357Q324,337 349,357V368H249Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M103,115a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M73,135L104,142" fill="none"/>
+</svg>

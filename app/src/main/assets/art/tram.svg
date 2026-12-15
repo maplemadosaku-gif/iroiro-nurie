@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>まちの ろめんでんしゃ</title>
+  <path id="body" data-label="しゃたい" data-paintable="true" d="M66,144H333V295H66Z" fill="#FFFFFF"/>
+  <path id="roof" data-label="やね" data-paintable="true" d="M57,128h285v20h-285Z" fill="#FFFFFF"/>
+  <path id="pantograph" data-label="パンタグラフ" data-paintable="true" d="M158,128 L187,87 L238,87 L267,128 L250,128 L226,102 L198,102 L176,128Z" fill="#FFFFFF"/>
+  <path id="window0" data-label="まど" data-paintable="true" d="M83,164h35v55h-35Z" fill="#FFFFFF"/>
+  <path id="window1" data-label="まど" data-paintable="true" d="M136,164h35v55h-35Z" fill="#FFFFFF"/>
+  <path id="window2" data-label="まど" data-paintable="true" d="M189,164h35v55h-35Z" fill="#FFFFFF"/>
+  <path id="door" data-label="ドア" data-paintable="true" d="M254,165h58v130h-58Z" fill="#FFFFFF"/>
+  <path id="stripe" data-label="しま" data-paintable="true" d="M66,243h175v21h-175Z" fill="#FFFFFF"/>
+  <path id="wheel_l" data-label="タイヤ" data-paintable="true" d="M92,297a23,23 0 1,0 46,0a23,23 0 1,0 -46,0Z" fill="#FFFFFF"/>
+  <path id="wheel_l_hub" data-label="ホイール" data-paintable="true" d="M105.34,297a9.66,9.66 0 1,0 19.32,0a9.66,9.66 0 1,0 -19.32,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r" data-label="タイヤ" data-paintable="true" d="M262,297a23,23 0 1,0 46,0a23,23 0 1,0 -46,0Z" fill="#FFFFFF"/>
+  <path id="wheel_r_hub" data-label="ホイール" data-paintable="true" d="M275.34,297a9.66,9.66 0 1,0 19.32,0a9.66,9.66 0 1,0 -19.32,0Z" fill="#FFFFFF"/>
+  <path id="track" data-label="" data-paintable="false" d="M39,333H361" fill="none"/>
+</svg>

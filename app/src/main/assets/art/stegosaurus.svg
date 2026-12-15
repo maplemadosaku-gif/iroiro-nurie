@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>とげとげ ステゴサウルス</title>
+  <path id="plates" data-label="せなかの いた" data-paintable="true" d="M91,211L73,156L111,132L136,174L151,108L190,98L209,162L240,105L279,124L266,187L316,161L332,195L298,244Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M273,229Q326,253 362,204L372,226Q347,300 272,279Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M85,238a113,65 0 1,0 226,0a113,65 0 1,0 -226,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くびと あたま" data-paintable="true" d="M110,226Q59,174 34,209Q15,247 98,274Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M117,279h37v62h-37Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M237,278h37v63h-37Z" fill="#FFFFFF"/>
+  <path id="spot" data-label="もよう" data-paintable="true" d="M164,236a39,23 0 1,0 78,0a39,23 0 1,0 -78,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M54,220a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M34,240L60,244" fill="none"/>
+</svg>

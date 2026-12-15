@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>かおりの ラベンダー</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M195,102h10v253h-10Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M195,314Q138,244 138,269Q150,304 195,314Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M205,337Q262,267 262,292Q274,327 205,337Z" fill="#FFFFFF"/>
+  <path id="bud0" data-label="おはな" data-paintable="true" d="M163,239a20,25 0 1,0 40,0a20,25 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="bud1" data-label="おはな" data-paintable="true" d="M197,223a20,25 0 1,0 40,0a20,25 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="bud2" data-label="おはな" data-paintable="true" d="M161,195a20,25 0 1,0 40,0a20,25 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="bud3" data-label="おはな" data-paintable="true" d="M197,178a20,25 0 1,0 40,0a20,25 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="bud4" data-label="おはな" data-paintable="true" d="M165,153a20,25 0 1,0 40,0a20,25 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="bud5" data-label="おはな" data-paintable="true" d="M195,131a20,25 0 1,0 40,0a20,25 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="bud6" data-label="おはな" data-paintable="true" d="M179,92a20,25 0 1,0 40,0a20,25 0 1,0 -40,0Z" fill="#FFFFFF"/>
+</svg>

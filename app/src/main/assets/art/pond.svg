@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>いけの おともだち</title>
+  <path id="pond" data-label="いけ" data-paintable="true" d="M36,263a164,85 0 1,0 328,0a164,85 0 1,0 -328,0Z" fill="#FFFFFF"/>
+  <path id="pad_l" data-label="はっぱ" data-paintable="true" d="M57,254Q62,215 115,224L138,243L119,253L143,267Q94,294 57,254Z" fill="#FFFFFF"/>
+  <path id="pad_r" data-label="はっぱ" data-paintable="true" d="M259,278Q264,239 317,248L340,267L321,277L345,291Q296,318 259,278Z" fill="#FFFFFF"/>
+  <path id="frog" data-label="かえる" data-paintable="true" d="M149,215a44,31 0 1,0 88,0a44,31 0 1,0 -88,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="め" data-paintable="true" d="M157,190a17,17 0 1,0 34,0a17,17 0 1,0 -34,0Z" fill="#FFFFFF"/>
+  <path id="eye_r" data-label="め" data-paintable="true" d="M195,190a17,17 0 1,0 34,0a17,17 0 1,0 -34,0Z" fill="#FFFFFF"/>
+  <path id="pupil_l" data-label="" data-paintable="false" d="M170,190a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="pupil_r" data-label="" data-paintable="false" d="M208,190a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M176,219Q193,234 210,219" fill="none"/>
+  <path id="reed" data-label="あし" data-paintable="true" d="M72,84h12v110h-12Z" fill="#FFFFFF"/>
+  <path id="reed_top" data-label="ほ" data-paintable="true" d="M61,91a17,37 0 1,0 34,0a17,37 0 1,0 -34,0Z" fill="#FFFFFF"/>
+</svg>

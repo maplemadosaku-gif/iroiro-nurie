@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>やさしい ドラゴン</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M257,300Q344,314 347,227L364,239Q370,337 273,341Z" fill="#FFFFFF"/>
+  <path id="wing" data-label="つばさ" data-paintable="true" d="M240,203L318,100L335,216L295,193L273,244Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M141,279a68,65 0 1,0 136,0a68,65 0 1,0 -136,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M153,146H201L225,259L161,276Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M105,141Q118,91 181,110Q228,119 202,166L137,187L92,173Z" fill="#FFFFFF"/>
+  <path id="horn" data-label="つの" data-paintable="true" d="M164,112 L176,64 L193,119Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M182,284a29,40 0 1,0 58,0a29,40 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="foot_l" data-label="あし" data-paintable="true" d="M133,340a33,19 0 1,0 66,0a33,19 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="foot_r" data-label="あし" data-paintable="true" d="M219,340a33,19 0 1,0 66,0a33,19 0 1,0 -66,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M160,134a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M99,163L138,171" fill="none"/>
+</svg>

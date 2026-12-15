@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぶくぶく せんすいかん</title>
+  <path id="body" data-label="せんすいかん" data-paintable="true" d="M97,173H292Q361,173 361,237Q361,301 292,301H97Q32,301 32,237Q32,173 97,173Z" fill="#FFFFFF"/>
+  <path id="tower" data-label="うえ" data-paintable="true" d="M145,125h77v48h-77Z" fill="#FFFFFF"/>
+  <path id="periscope" data-label="せんぼうきょう" data-paintable="true" d="M173,125V87Q173,67 193,67H239V87H196V125Z" fill="#FFFFFF"/>
+  <path id="propeller" data-label="スクリュー" data-paintable="true" d="M362,228L380,208V265L362,246Z" fill="#FFFFFF"/>
+  <path id="window0" data-label="まど" data-paintable="true" d="M87,234a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="window1" data-label="まど" data-paintable="true" d="M173,234a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+  <path id="window2" data-label="まど" data-paintable="true" d="M259,234a24,24 0 1,0 48,0a24,24 0 1,0 -48,0Z" fill="#FFFFFF"/>
+</svg>

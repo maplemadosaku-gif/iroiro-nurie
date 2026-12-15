@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ひらひら ようせい</title>
+  <path id="wing_l" data-label="はね" data-paintable="true" d="M169,194Q67,100 57,173Q50,226 142,242Q58,258 111,302L174,259Z" fill="#FFFFFF"/>
+  <path id="wing_r" data-label="はね" data-paintable="true" d="M231,194Q333,100 343,173Q350,226 258,242Q342,258 289,302L226,259Z" fill="#FFFFFF"/>
+  <path id="dress" data-label="ドレス" data-paintable="true" d="M176,197 L224,197 L254,310 L146,310Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M174,310h18v47h-18Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M208,310h18v47h-18Z" fill="#FFFFFF"/>
+  <path id="hair" data-label="かみ" data-paintable="true" d="M142,125a58,69 0 1,0 116,0a58,69 0 1,0 -116,0Z" fill="#FFFFFF"/>
+  <path id="face" data-label="かお" data-paintable="true" d="M157,137a43,45 0 1,0 86,0a43,45 0 1,0 -86,0Z" fill="#FFFFFF"/>
+  <path id="flower" data-label="おはな" data-paintable="true" d="M156.0,79.0 L162.08,93.63 L177.87,94.89 L165.84,105.2 L169.52,120.61 L156.0,112.35 L142.48,120.61 L146.16,105.2 L134.13,94.89 L149.92,93.63Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M180,133a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M212,133a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,155Q200,172 212,155" fill="none"/>
+  <path id="arms" data-label="" data-paintable="false" d="M172,211L127,243M228,211L273,243" fill="none"/>
+</svg>

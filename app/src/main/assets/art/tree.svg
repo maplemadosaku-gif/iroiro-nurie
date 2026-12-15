@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>もりの おおきな き</title>
+  <path id="trunk" data-label="みき" data-paintable="true" d="M172,211H228L243,347H157Z" fill="#FFFFFF"/>
+  <path id="crown" data-label="はっぱ" data-paintable="true" d="M96,245Q35,218 65,165Q46,110 105,96Q127,44 182,70Q221,33 256,76Q319,62 328,125Q377,155 346,207Q342,259 283,249Q243,282 201,251Q143,281 96,245Z" fill="#FFFFFF"/>
+  <path id="apple_l" data-label="きのみ" data-paintable="true" d="M102,169a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="apple_r" data-label="きのみ" data-paintable="true" d="M253,191a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="bark" data-label="" data-paintable="false" d="M192,288L187,333M211,270L216,306" fill="none"/>
+</svg>

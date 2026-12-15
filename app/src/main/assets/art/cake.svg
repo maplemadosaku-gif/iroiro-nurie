@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>いちごの カップケーキ</title>
+  <path id="cup" data-label="カップ" data-paintable="true" d="M108,234 H292 L271,342 Q200,365 129,342Z" fill="#FFFFFF"/>
+  <path id="stripe_l" data-label="ひだりの しま" data-paintable="true" d="M137,238 H161 L170,349 L148,346Z" fill="#FFFFFF"/>
+  <path id="stripe_r" data-label="みぎの しま" data-paintable="true" d="M239,238 H263 L252,346 L230,349Z" fill="#FFFFFF"/>
+  <path id="cream" data-label="クリーム" data-paintable="true" d="M99,233 Q70,205 106,180 Q94,149 137,137 Q143,100 181,113 Q209,71 231,114 Q269,102 276,142 Q313,153 300,184 Q334,209 301,233 Q283,249 262,234 Q240,253 218,237 Q195,253 173,237 Q149,252 129,235 Q112,247 99,233Z" fill="#FFFFFF"/>
+  <path id="berry" data-label="いちご" data-paintable="true" d="M172,103 Q150,72 176,56 Q200,43 224,56 Q250,72 228,103 Q201,139 172,103Z" fill="#FFFFFF"/>
+  <path id="leaf" data-label="いちごの はっぱ" data-paintable="true" d="M174,55 L171,39 L194,47 L202,28 L212,47 L232,39 L227,58 L204,66Z" fill="#FFFFFF"/>
+  <path id="sprinkle_l" data-label="ひだりの かざり" data-paintable="true" d="M127,171 L150,162 L154,174 L131,183Z" fill="#FFFFFF"/>
+  <path id="sprinkle_r" data-label="みぎの かざり" data-paintable="true" d="M254,164 L276,178 L269,189 L247,175Z" fill="#FFFFFF"/>
+  <path id="sprinkle_m" data-label="まんなかの かざり" data-paintable="true" d="M197,150 L209,153 L202,178 L190,175Z" fill="#FFFFFF"/>
+  <path id="seed1" data-label="" data-paintable="false" d="M179,77a2,2 0 1,0 4,0a2,2 0 1,0 -4,0Z" fill="#494253"/>
+  <path id="seed2" data-label="" data-paintable="false" d="M214,76a2,2 0 1,0 4,0a2,2 0 1,0 -4,0Z" fill="#494253"/>
+  <path id="seed3" data-label="" data-paintable="false" d="M198,98a2,2 0 1,0 4,0a2,2 0 1,0 -4,0Z" fill="#494253"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M179,295a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M213,295a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M190,311 Q200,321 210,311" fill="none"/>
+</svg>

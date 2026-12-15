@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>ぴょん ばった</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M106,240a101,39 0 1,0 202,0a101,39 0 1,0 -202,0Z" fill="#FFFFFF"/>
+  <path id="wing" data-label="はね" data-paintable="true" d="M129,217Q205,165 296,229L210,253Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M71,213a35,41 0 1,0 70,0a35,41 0 1,0 -70,0Z" fill="#FFFFFF"/>
+  <path id="hindleg" data-label="うしろの あし" data-paintable="true" d="M228,234 L296,170 L333,290 L314,298 L288,211 L246,257Z" fill="#FFFFFF"/>
+  <path id="legs" data-label="" data-paintable="false" d="M142,265L116,314H78M190,276L180,320H145M317,297L351,326" fill="none"/>
+  <path id="feelers" data-label="" data-paintable="false" d="M88,176L66,129M113,174L130,125" fill="none"/>
+  <path id="eye" data-label="" data-paintable="false" d="M91,204a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+</svg>

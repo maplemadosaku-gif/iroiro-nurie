@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>あきの もみじ</title>
+  <path id="leaf" data-label="はっぱ" data-paintable="true" d="M200,59L230,134L277,105L268,164L340,153L303,209L351,239L265,266L227,300L200,280L173,300L135,266L49,239L97,209L60,153L132,164L123,105L170,134Z" fill="#FFFFFF"/>
+  <path id="stem" data-label="えだ" data-paintable="true" d="M193,270H207V353H193Z" fill="#FFFFFF"/>
+  <path id="veins" data-label="" data-paintable="false" d="M200,91V280M200,227L141,147M200,227L259,147M200,248L102,204M200,248L298,204" fill="none"/>
+</svg>

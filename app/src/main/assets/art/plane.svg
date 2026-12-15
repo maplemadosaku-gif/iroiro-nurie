@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おそらの ひこうき</title>
+  <path id="wing_back" data-label="うしろの つばさ" data-paintable="true" d="M133,207 L90,101 L125,101 L211,215Z" fill="#FFFFFF"/>
+  <path id="body" data-label="きたい" data-paintable="true" d="M48,213L318,184Q363,187 365,212Q353,238 312,241H66Z" fill="#FFFFFF"/>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M64,216 L35,151 L67,151 L117,214Z" fill="#FFFFFF"/>
+  <path id="wing_front" data-label="つばさ" data-paintable="true" d="M185,221 L130,326 L171,326 L266,229Z" fill="#FFFFFF"/>
+  <path id="cockpit" data-label="まえの まど" data-paintable="true" d="M312,189Q343,190 351,206H312Z" fill="#FFFFFF"/>
+  <path id="window0" data-label="まど" data-paintable="true" d="M126,209a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="window1" data-label="まど" data-paintable="true" d="M164,209a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="window2" data-label="まど" data-paintable="true" d="M202,209a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+  <path id="window3" data-label="まど" data-paintable="true" d="M240,209a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>やまの ロープウェイ</title>
+  <path id="cable" data-label="" data-paintable="false" d="M26,61L377,114" fill="none"/>
+  <path id="hanger" data-label="つりぐ" data-paintable="true" d="M181,87H200V151H181Z" fill="#FFFFFF"/>
+  <path id="car" data-label="ゴンドラ" data-paintable="true" d="M93,152H306V318H93Z" fill="#FFFFFF"/>
+  <path id="roof" data-label="やね" data-paintable="true" d="M81,137h237v21h-237Z" fill="#FFFFFF"/>
+  <path id="window_l" data-label="まど" data-paintable="true" d="M112,176h67v77h-67Z" fill="#FFFFFF"/>
+  <path id="window_r" data-label="まど" data-paintable="true" d="M219,176h67v77h-67Z" fill="#FFFFFF"/>
+  <path id="door" data-label="ドア" data-paintable="true" d="M186,174h26v144h-26Z" fill="#FFFFFF"/>
+  <path id="mountain" data-label="やま" data-paintable="true" d="M30,367 L76,289 L123,367Z" fill="#FFFFFF"/>
+</svg>

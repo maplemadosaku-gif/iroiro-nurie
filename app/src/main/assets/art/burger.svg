@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おおきな ハンバーガー</title>
+  <path id="bun_top" data-label="うえの パン" data-paintable="true" d="M73,174Q83,77 200,77Q317,77 327,174Z" fill="#FFFFFF"/>
+  <path id="lettuce" data-label="レタス" data-paintable="true" d="M70,178L330,178L339,200L309,213L282,199L253,218L222,201L194,217L163,199L132,218L103,198L71,212Z" fill="#FFFFFF"/>
+  <path id="patty" data-label="ハンバーグ" data-paintable="true" d="M78,216H322Q347,243 322,267H78Q53,243 78,216Z" fill="#FFFFFF"/>
+  <path id="cheese" data-label="チーズ" data-paintable="true" d="M88,214 L304,214 L259,249 L221,223 L161,246 L122,224Z" fill="#FFFFFF"/>
+  <path id="bun_bottom" data-label="したの パン" data-paintable="true" d="M72,276H328Q321,326 278,326H122Q79,326 72,276Z" fill="#FFFFFF"/>
+  <path id="seeds" data-label="" data-paintable="false" d="M143,121L149,116M192,103L195,111M235,118L241,124M278,145L284,140" fill="none"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>もこもこ ひつじ</title>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M130,280h29v68h-29Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M240,280h29v68h-29Z" fill="#FFFFFF"/>
+  <path id="wool" data-label="けいと" data-paintable="true" d="M97,269Q58,245 87,214Q65,180 103,162Q95,118 140,118Q160,82 197,107Q235,80 257,116Q305,110 305,153Q346,169 319,203Q350,240 313,264Q301,305 262,286Q229,318 200,290Q164,313 141,285Q106,302 97,269Z" fill="#FFFFFF"/>
+  <path id="ear_l" data-label="みみ" data-paintable="true" d="M103,182a30,15 0 1,0 60,0a30,15 0 1,0 -60,0Z" fill="#FFFFFF"/>
+  <path id="ear_r" data-label="みみ" data-paintable="true" d="M237,182a30,15 0 1,0 60,0a30,15 0 1,0 -60,0Z" fill="#FFFFFF"/>
+  <path id="face" data-label="かお" data-paintable="true" d="M147,199a53,65 0 1,0 106,0a53,65 0 1,0 -106,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,190a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,190a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,223Q200,240 212,223" fill="none"/>
+</svg>

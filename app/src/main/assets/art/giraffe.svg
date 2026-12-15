@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>くびなが きりん</title>
+  <path id="body" data-label="からだ" data-paintable="true" d="M132,269a89,49 0 1,0 178,0a89,49 0 1,0 -178,0Z" fill="#FFFFFF"/>
+  <path id="neck" data-label="くび" data-paintable="true" d="M139,126h47v151h-47Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M93,119a58,34 0 1,0 116,0a58,34 0 1,0 -116,0Z" fill="#FFFFFF"/>
+  <path id="horn_l" data-label="つの" data-paintable="true" d="M123,65h13v36h-13Z" fill="#FFFFFF"/>
+  <path id="horn_r" data-label="つの" data-paintable="true" d="M168,63h13v39h-13Z" fill="#FFFFFF"/>
+  <path id="ear" data-label="みみ" data-paintable="true" d="M189,107Q221,66 234,98L196,123Z" fill="#FFFFFF"/>
+  <path id="leg_l" data-label="あし" data-paintable="true" d="M157,295h26v65h-26Z" fill="#FFFFFF"/>
+  <path id="leg_r" data-label="あし" data-paintable="true" d="M264,295h26v65h-26Z" fill="#FFFFFF"/>
+  <path id="spot1" data-label="もよう" data-paintable="true" d="M151,183a12,12 0 1,0 24,0a12,12 0 1,0 -24,0Z" fill="#FFFFFF"/>
+  <path id="spot2" data-label="もよう" data-paintable="true" d="M190,263a20,16 0 1,0 40,0a20,16 0 1,0 -40,0Z" fill="#FFFFFF"/>
+  <path id="spot3" data-label="もよう" data-paintable="true" d="M255,269a16,16 0 1,0 32,0a16,16 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M137,111a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M99,130Q118,143 133,132" fill="none"/>
+</svg>

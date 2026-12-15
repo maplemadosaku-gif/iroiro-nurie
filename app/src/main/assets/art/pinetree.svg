@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>もりの まつ</title>
+  <path id="trunk" data-label="みき" data-paintable="true" d="M181,281h38v77h-38Z" fill="#FFFFFF"/>
+  <path id="bottom" data-label="はっぱ" data-paintable="true" d="M200,126 L338,306 L62,306Z" fill="#FFFFFF"/>
+  <path id="middle" data-label="はっぱ" data-paintable="true" d="M200,89 L309,237 L91,237Z" fill="#FFFFFF"/>
+  <path id="top" data-label="はっぱ" data-paintable="true" d="M200,49 L278,165 L122,165Z" fill="#FFFFFF"/>
+  <path id="cone" data-label="まつぼっくり" data-paintable="true" d="M274,335a25,34 0 1,0 50,0a25,34 0 1,0 -50,0Z" fill="#FFFFFF"/>
+  <path id="scales" data-label="" data-paintable="false" d="M280,319L316,336M277,339L314,352M302,304L291,365" fill="none"/>
+</svg>

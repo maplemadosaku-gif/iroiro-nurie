@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>もこもこ ブロッコリー</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M173,197H227L251,348H149Z" fill="#FFFFFF"/>
+  <path id="branch_l" data-label="くき" data-paintable="true" d="M175,277L105,219L120,200L190,236Z" fill="#FFFFFF"/>
+  <path id="branch_r" data-label="くき" data-paintable="true" d="M225,277L295,219L280,200L210,236Z" fill="#FFFFFF"/>
+  <path id="floret_l" data-label="はな" data-paintable="true" d="M46,172a59,59 0 1,0 118,0a59,59 0 1,0 -118,0Z" fill="#FFFFFF"/>
+  <path id="floret_r" data-label="はな" data-paintable="true" d="M236,172a59,59 0 1,0 118,0a59,59 0 1,0 -118,0Z" fill="#FFFFFF"/>
+  <path id="floret_m" data-label="はな" data-paintable="true" d="M128,140a72,72 0 1,0 144,0a72,72 0 1,0 -144,0Z" fill="#FFFFFF"/>
+  <path id="floret_f" data-label="はな" data-paintable="true" d="M132,208a68,40 0 1,0 136,0a68,40 0 1,0 -136,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,204a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,204a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,230Q200,247 212,230" fill="none"/>
+</svg>

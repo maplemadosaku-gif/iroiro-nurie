@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>つのの トリケラトプス</title>
+  <path id="tail" data-label="しっぽ" data-paintable="true" d="M282,238 L362,206 L330,272 L276,278Z" fill="#FFFFFF"/>
+  <path id="legs_back" data-label="あし" data-paintable="true" d="M246,274h42v66h-42Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M121,244a102,69 0 1,0 204,0a102,69 0 1,0 -204,0Z" fill="#FFFFFF"/>
+  <path id="frill" data-label="えり" data-paintable="true" d="M149,155L118,111L91,136L54,137L61,174L35,201L62,226L62,259L101,266L132,287L159,256Z" fill="#FFFFFF"/>
+  <path id="head" data-label="かお" data-paintable="true" d="M151,164Q87,148 74,201Q38,211 55,244Q115,280 164,235Z" fill="#FFFFFF"/>
+  <path id="horn_l" data-label="つの" data-paintable="true" d="M88,182 L87,120 L108,173Z" fill="#FFFFFF"/>
+  <path id="horn_r" data-label="つの" data-paintable="true" d="M125,172 L142,119 L146,184Z" fill="#FFFFFF"/>
+  <path id="nose_horn" data-label="はなの つの" data-paintable="true" d="M58,216 L41,184 L76,207Z" fill="#FFFFFF"/>
+  <path id="leg" data-label="あし" data-paintable="true" d="M148,278h42v62h-42Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M109,201a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="mouth" data-label="" data-paintable="false" d="M57,241Q84,250 99,236" fill="none"/>
+</svg>

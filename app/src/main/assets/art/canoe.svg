@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>かわくだり カヌー</title>
+  <path id="boat" data-label="カヌー" data-paintable="true" d="M34,253Q200,301 366,253L324,312Q200,354 76,312Z" fill="#FFFFFF"/>
+  <path id="inside" data-label="のる ところ" data-paintable="true" d="M94,260a106,22 0 1,0 212,0a106,22 0 1,0 -212,0Z" fill="#FFFFFF"/>
+  <path id="paddle" data-label="オール" data-paintable="true" d="M91,131L103,122L256,285L244,297Z" fill="#FFFFFF"/>
+  <path id="blade" data-label="オールの さき" data-paintable="true" d="M240,275Q289,267 310,320Q274,340 244,301Z" fill="#FFFFFF"/>
+  <path id="water" data-label="なみ" data-paintable="true" d="M52,354Q85,334 118,354Q151,334 184,354V368H52Z" fill="#FFFFFF"/>
+</svg>

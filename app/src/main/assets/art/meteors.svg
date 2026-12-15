@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>そらの いんせき</title>
+  <path id="trail" data-label="ひかり" data-paintable="true" d="M96,232L281,62L251,155L350,122L202,286Z" fill="#FFFFFF"/>
+  <path id="rock" data-label="いんせき" data-paintable="true" d="M93,212L145,194L202,220L225,273L190,318L126,335L73,292Z" fill="#FFFFFF"/>
+  <path id="crater_l" data-label="くぼみ" data-paintable="true" d="M100,256a22,22 0 1,0 44,0a22,22 0 1,0 -44,0Z" fill="#FFFFFF"/>
+  <path id="crater_r" data-label="くぼみ" data-paintable="true" d="M161,292a16,16 0 1,0 32,0a16,16 0 1,0 -32,0Z" fill="#FFFFFF"/>
+  <path id="small" data-label="ちいさな いんせき" data-paintable="true" d="M294,291L330,260L354,281L350,321L314,333Z" fill="#FFFFFF"/>
+  <path id="star" data-label="ほし" data-paintable="true" d="M63.0,89.0 L69.08,103.63 L84.87,104.89 L72.84,115.2 L76.52,130.61 L63.0,122.35 L49.48,130.61 L53.16,115.2 L41.13,104.89 L56.92,103.63Z" fill="#FFFFFF"/>
+  <path id="speed" data-label="" data-paintable="false" d="M99,174L151,120M211,334L261,298" fill="none"/>
+</svg>

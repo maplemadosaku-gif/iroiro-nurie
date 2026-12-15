@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>じゃんぷ いるか</title>
+  <path id="tail" data-label="おびれ" data-paintable="true" d="M289,257Q343,229 365,254L338,276L360,301Q315,323 289,287Z" fill="#FFFFFF"/>
+  <path id="body" data-label="からだ" data-paintable="true" d="M73,206Q109,124 218,163Q299,199 311,278L285,290Q260,241 179,226L73,238Q37,228 73,206Z" fill="#FFFFFF"/>
+  <path id="fin_top" data-label="せびれ" data-paintable="true" d="M190,168L214,112Q251,142 246,189Z" fill="#FFFFFF"/>
+  <path id="fin" data-label="ひれ" data-paintable="true" d="M166,219L154,282Q194,280 213,233Z" fill="#FFFFFF"/>
+  <path id="belly" data-label="おなか" data-paintable="true" d="M74,226Q167,187 267,241L287,281Q227,234 179,226L73,238Z" fill="#FFFFFF"/>
+  <path id="eye" data-label="" data-paintable="false" d="M111,194a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M58,227Q91,243 108,221" fill="none"/>
+</svg>

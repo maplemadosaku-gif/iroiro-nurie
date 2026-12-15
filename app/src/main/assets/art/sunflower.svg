@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" stroke="#494253" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<title>おひさま ひまわり</title>
+  <path id="stem" data-label="くき" data-paintable="true" d="M191,220h18v134h-18Z" fill="#FFFFFF"/>
+  <path id="leaf_l" data-label="はっぱ" data-paintable="true" d="M191,303Q109,318 112,261Q171,248 191,303Z" fill="#FFFFFF"/>
+  <path id="leaf_r" data-label="はっぱ" data-paintable="true" d="M209,325Q291,340 288,283Q229,270 209,325Z" fill="#FFFFFF"/>
+  <path id="petal0" data-label="はなびら" data-paintable="true" d="M240.0,156.0a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="petal1" data-label="はなびら" data-paintable="true" d="M219.79036790187178,204.79036790187178a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="petal2" data-label="はなびら" data-paintable="true" d="M171.0,225.0a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="petal3" data-label="はなびら" data-paintable="true" d="M122.20963209812822,204.79036790187178a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="petal4" data-label="はなびら" data-paintable="true" d="M102.0,156.0a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="petal5" data-label="はなびら" data-paintable="true" d="M122.20963209812822,107.20963209812822a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="petal6" data-label="はなびら" data-paintable="true" d="M171.0,87.0a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="petal7" data-label="はなびら" data-paintable="true" d="M219.79036790187178,107.20963209812821a29,29 0 1,0 58,0a29,29 0 1,0 -58,0Z" fill="#FFFFFF"/>
+  <path id="center" data-label="まんなか" data-paintable="true" d="M146,156a54,54 0 1,0 108,0a54,54 0 1,0 -108,0Z" fill="#FFFFFF"/>
+  <path id="eye_l" data-label="" data-paintable="false" d="M171,149a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="eye_r" data-label="" data-paintable="false" d="M221,149a4,4 0 1,0 8,0a4,4 0 1,0 -8,0Z" fill="#494253"/>
+  <path id="smile" data-label="" data-paintable="false" d="M188,167Q200,179 212,167" fill="none"/>
+</svg>
