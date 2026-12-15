@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   run:
@@ -39,6 +39,19 @@ jobs:
           profile: pixel_5
           disable-animations: true
           script: bash .github/emulator-check.sh
+      - name: Publish screenshots
+        if: always()
+        run: |
+          mkdir -p shots
+          cp -f crash.txt runtime.txt selftest.txt taps.txt shots/ 2>/dev/null || true
+          cd shots
+          git init -q
+          git checkout -q -b ci-shots
+          git config user.name "ci"
+          git config user.email "ci@example.com"
+          git add -A
+          git commit -q -m "screenshots ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-shots
       - name: Report
         if: always()
         run: |
@@ -46,8 +59,4 @@ jobs:
             [ -f "$f" ] || continue
             body=$(head -c 5000 "$f" | sed -e 's/%/%25/g' | sed -e ':a;N;$!ba;s/\n/%0A/g')
             echo "::warning title=$f::${body:-（空）}"
-          done
-          for f in shot_*.b64; do
-            [ -f "$f" ] || continue
-            echo "::warning title=${f%.b64}::$(cat "$f")"
           done

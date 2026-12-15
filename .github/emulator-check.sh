@@ -6,13 +6,14 @@ pip install -q pillow >/dev/null 2>&1
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb logcat -c
 
+mkdir -p shots
 shot() {
   adb exec-out screencap -p > "$1.png" || return
   python3 -c "
 from PIL import Image
-im=Image.open('$1.png').convert('RGB'); w=320; im=im.resize((w,int(im.height*w/im.width)))
-im.save('$1.jpg',quality=45)
-" && base64 -w0 "$1.jpg" > "shot_$1.b64"
+im=Image.open('$1.png').convert('RGB'); w=540; im=im.resize((w,int(im.height*w/im.width)))
+im.save('shots/$1.jpg',quality=62)
+"
 }
 
 # 画面の文字から場所を探してタップする
