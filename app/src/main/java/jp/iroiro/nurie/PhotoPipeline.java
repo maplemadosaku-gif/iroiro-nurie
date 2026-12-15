@@ -21,7 +21,7 @@ public final class PhotoPipeline {
     /** 線の太さ（半径, px）。 1024px 中で 7px = 400 座標系でおよそ 2.7 */
     private static final int LINE_R = 3;
     /** この面積(px)より小さい領域は塗りにくいので隣の領域へ合体させる */
-    private static final int MIN_REGION = 520;
+    private static final int MIN_REGION_LINE = 160;
     private static final int MIN_REGION_PHOTO = 900;
     private static final int MIN_SEGMENT = 6000;
     private static final int MAX_REGIONS = 240;
@@ -70,32 +70,69 @@ public final class PhotoPipeline {
             for (int i = 0; i < n * n; i++) if (near[i]) ink[i] = false;
             removeSmall(ink, 70);
         } else {
-            removeSmall(ink, 26);
+            removeSmall(ink, 10);   // 細かい目・口も残す
         }
 
-        boolean[] closed = dilateSq(ink, 3, false);
-        closed = erodeSq(closed, 3, true);
-        fillHoles(closed, 110);
+        int closeR = photo ? 3 : 2;
+        boolean[] closed = dilateSq(ink, closeR, false);
+        closed = erodeSq(closed, closeR, true);
+        fillHoles(closed, photo ? 110 : 20);
 
         boolean[] thick = null;
         if (!photo) {
-            // 太い黒ベタ（ひとみ・髪など）はそのまま残す
-            thick = erodeSq(closed, 4, false);
-            thick = dilateSq(thick, 4, false);
+            // 太い黒ベタ（髪など）はそのまま残す
+            thick = erodeSq(closed, 5, false);
+            thick = dilateSq(thick, 5, false);
         }
 
         boolean[] skel = zhangSuen(closed);
-        removeSmall8(skel, photo ? 40 : 26);
+
+        // 元の線の太さをはかって、描き直す線の太さを決める
+        int lineR = LINE_R;
+        if (!photo) {
+            int inkArea = 0, skelLen = 0;
+            for (int i = 0; i < n * n; i++) {
+                if (closed[i]) inkArea++;
+                if (skel[i]) skelLen++;
+            }
+            float w = skelLen > 0 ? (float) inkArea / skelLen : 3f;
+            lineR = w <= 4.2f ? 1 : (w <= 6.5f ? 2 : 3);
+        }
+
+        // 短い線（目・口）は残し、ごみだけ消す
+        removeSmall8(skel, photo ? 40 : 5);
+        if (!photo) keepSmallBlobs(ink, skel);
         if (bnd != null) for (int i = 0; i < n * n; i++) if (bnd[i]) skel[i] = true;
 
         // 絵のまわりの枠
         drawFrame(skel, x0, y0, x1, y1);
-        bridgeGaps(skel, photo ? 16 : 34);
+        bridgeGaps(skel, photo ? 16 : 30, photo ? 3 : 14);
 
-        boolean[] line = dilateDisk(skel, LINE_R);
+        boolean[] line = dilateDisk(skel, lineR);
         if (thick != null) for (int i = 0; i < n * n; i++) if (thick[i]) line[i] = true;
+        if (smallBlobs != null) {
+            for (int i = 0; i < n * n; i++) if (smallBlobs[i]) line[i] = true;
+            smallBlobs = null;
+        }
 
-        return buildRegions(line, photo ? MIN_REGION_PHOTO : MIN_REGION, title);
+        return buildRegions(line, photo ? MIN_REGION_PHOTO : MIN_REGION_LINE, title);
+    }
+
+    private static boolean[] smallBlobs;
+
+    /** 骨格が消えてしまった小さな点（目など）を、そのままの形で残す */
+    private static void keepSmallBlobs(boolean[] ink, boolean[] skel) {
+        int[] comp = new int[N * N];
+        IntBuf areas = new IntBuf();
+        int cc = labelComponents(ink, true, true, comp, areas, null);
+        boolean[] has = new boolean[cc];
+        for (int i = 0; i < comp.length; i++) if (skel[i] && comp[i] >= 0) has[comp[i]] = true;
+        boolean[] out = new boolean[N * N];
+        for (int i = 0; i < comp.length; i++) {
+            int c = comp[i];
+            if (c >= 0 && !has[c] && areas.get(c) >= 10 && areas.get(c) < 160) out[i] = true;
+        }
+        smallBlobs = out;
     }
 
     // ------------------------------------------------------------------
@@ -608,7 +645,7 @@ public final class PhotoPipeline {
         return c;
     }
 
-    private static void bridgeGaps(boolean[] skel, int reach) {
+    private static void bridgeGaps(boolean[] skel, int reach, int minBranch) {
         int n = N;
         IntBuf ends = new IntBuf();
         for (int y = 2; y < n - 2; y++) {
@@ -654,7 +691,7 @@ public final class PhotoPipeline {
                     diry = ey - cy;
                 }
             }
-            if (back < 3) continue;
+            if (back < minBranch) continue;
             if (back < 10) {
                 dirx = ex - cx;
                 diry = ey - cy;
