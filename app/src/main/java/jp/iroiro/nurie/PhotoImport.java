@@ -16,6 +16,7 @@ import java.io.InputStream;
 final class PhotoImport {
 
     static final class Decoded {
+        Bitmap src;          // 向きをなおした元画像
         int[] gray;
         int[] rgb;
         int x0, y0, x1, y1;
@@ -69,21 +70,41 @@ final class PhotoImport {
             src = r;
         }
 
-        float sc = Math.min((float) box / src.getWidth(), (float) box / src.getHeight());
-        int w = Math.max(8, Math.round(src.getWidth() * sc)), h = Math.max(8, Math.round(src.getHeight() * sc));
+        Decoded d = new Decoded();
+        d.src = src;
+        return d;
+    }
+
+    /** 作業用の 1024x1024 に収める。線画のときは、まわりの白いところを切り落として絵を大きく使う */
+    private static void prepare(Decoded d, boolean crop) {
+        final int n = PhotoPipeline.N;
+        final int margin = 32;
+        final int box = n - margin * 2;
+        Bitmap src = d.src;
+        int sx0 = 0, sy0 = 0, sw = src.getWidth(), sh = src.getHeight();
+        if (crop) {
+            int[] bb = darkBounds(src);
+            if (bb != null) {
+                sx0 = bb[0];
+                sy0 = bb[1];
+                sw = bb[2] - bb[0] + 1;
+                sh = bb[3] - bb[1] + 1;
+            }
+        }
+        float sc = Math.min((float) box / sw, (float) box / sh);
+        int w = Math.max(8, Math.round(sw * sc)), h = Math.max(8, Math.round(sh * sc));
         int x0 = (n - w) / 2, y0 = (n - h) / 2;
 
         Bitmap canvasBmp = Bitmap.createBitmap(n, n, Bitmap.Config.ARGB_8888);
         Canvas c = new Canvas(canvasBmp);
         c.drawColor(Color.WHITE);
         Paint p = new Paint(Paint.FILTER_BITMAP_FLAG | Paint.ANTI_ALIAS_FLAG);
-        c.drawBitmap(src, null, new android.graphics.Rect(x0, y0, x0 + w, y0 + h), p);
-        src.recycle();
+        c.drawBitmap(src, new android.graphics.Rect(sx0, sy0, sx0 + sw, sy0 + sh),
+                new android.graphics.Rect(x0, y0, x0 + w, y0 + h), p);
 
         int[] px = new int[n * n];
         canvasBmp.getPixels(px, 0, n, 0, 0, n, n);
         canvasBmp.recycle();
-        Decoded d = new Decoded();
         d.gray = new int[n * n];
         d.rgb = new int[n * n];
         for (int i = 0; i < px.length; i++) {
@@ -96,11 +117,42 @@ final class PhotoImport {
         d.y0 = y0;
         d.x1 = x0 + w;
         d.y1 = y0 + h;
-        return d;
+    }
+
+    /** 暗い画素がある範囲（[左,上,右,下]）。ほぼ全体なら null */
+    private static int[] darkBounds(Bitmap src) {
+        int w = src.getWidth(), h = src.getHeight();
+        int step = Math.max(1, Math.max(w, h) / 700);
+        int x0 = w, y0 = h, x1 = -1, y1 = -1;
+        int[] row = new int[w];
+        for (int y = 0; y < h; y += step) {
+            src.getPixels(row, 0, w, 0, y, w, 1);
+            for (int x = 0; x < w; x += step) {
+                int v = row[x];
+                int g = (int) (0.299f * ((v >> 16) & 255) + 0.587f * ((v >> 8) & 255) + 0.114f * (v & 255));
+                if (Color.alpha(v) > 128 && g < 170) {
+                    if (x < x0) x0 = x;
+                    if (x > x1) x1 = x;
+                    if (y < y0) y0 = y;
+                    if (y > y1) y1 = y;
+                }
+            }
+        }
+        if (x1 < 0) return null;
+        int mx = (int) ((x1 - x0) * 0.02f) + step * 2, my = (int) ((y1 - y0) * 0.02f) + step * 2;
+        x0 = Math.max(0, x0 - mx);
+        y0 = Math.max(0, y0 - my);
+        x1 = Math.min(w - 1, x1 + mx);
+        y1 = Math.min(h - 1, y1 + my);
+        if ((x1 - x0 + 1) > w * 0.97f && (y1 - y0 + 1) > h * 0.97f) return null;
+        return new int[]{x0, y0, x1, y1};
     }
 
     static String convert(Decoded d, int mode, int strength, String title) {
-        PhotoPipeline.Result r = PhotoPipeline.run(d.gray, d.rgb, d.x0, d.y0, d.x1, d.y1, mode, strength, title);
-        return r.svg;
+        synchronized (d) {
+            prepare(d, mode == PhotoPipeline.MODE_LINE);
+            PhotoPipeline.Result r = PhotoPipeline.run(d.gray, d.rgb, d.x0, d.y0, d.x1, d.y1, mode, strength, title);
+            return r.svg;
+        }
     }
 }

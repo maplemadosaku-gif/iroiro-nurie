@@ -56,7 +56,7 @@ sleep 1
 shot editor1
 
 # 写真から作る（写真モード・線画モード）
-for T in "photo.jpg 1" "line.jpg 0" "photo_big.jpg 1"; do
+for T in "photo.jpg 1" "line.jpg 0" "photo_big.jpg 1" "kuromi.jpg 0" "sumikko.jpg 0"; do
   set -- $T
   adb push ".github/testdata/$1" /data/local/tmp/$1 >/dev/null
   adb shell "run-as $PKG sh -c 'cat /data/local/tmp/$1 > files/$1'"

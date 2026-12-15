@@ -21,7 +21,7 @@ public final class PhotoPipeline {
     /** 線の太さ（半径, px）。 1024px 中で 7px = 400 座標系でおよそ 2.7 */
     private static final int LINE_R = 3;
     /** この面積(px)より小さい領域は塗りにくいので隣の領域へ合体させる */
-    private static final int MIN_REGION_LINE = 160;
+    private static final int MIN_REGION_LINE = 60;
     private static final int MIN_REGION_PHOTO = 900;
     private static final int MIN_SEGMENT = 6000;
     private static final int MAX_REGIONS = 240;
@@ -73,7 +73,7 @@ public final class PhotoPipeline {
             removeSmall(ink, 10);   // 細かい目・口も残す
         }
 
-        int closeR = photo ? 3 : 2;
+        int closeR = photo ? 3 : 1;
         boolean[] closed = dilateSq(ink, closeR, false);
         closed = erodeSq(closed, closeR, true);
         fillHoles(closed, photo ? 110 : 20);
@@ -92,11 +92,11 @@ public final class PhotoPipeline {
         if (!photo) {
             int inkArea = 0, skelLen = 0;
             for (int i = 0; i < n * n; i++) {
-                if (closed[i]) inkArea++;
+                if (ink[i]) inkArea++;
                 if (skel[i]) skelLen++;
             }
             float w = skelLen > 0 ? (float) inkArea / skelLen : 3f;
-            lineR = w <= 4.2f ? 1 : (w <= 6.5f ? 2 : 3);
+            lineR = w <= 3.8f ? 1 : (w <= 6.5f ? 2 : 3);
         }
 
         // 短い線（目・口）は残し、ごみだけ消す
